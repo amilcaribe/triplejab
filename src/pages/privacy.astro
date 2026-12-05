@@ -1,0 +1,32 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { SITE } from '../data/site';
+---
+<Layout title="Privacy Policy" description="How TripleJab handles cookies, advertising and your data.">
+  <article class="mx-auto max-w-3xl px-5 pt-12 md:pt-16">
+    <h1 class="text-4xl font-bold tracking-tight md:text-5xl">Privacy Policy</h1>
+    <p class="label mt-4">Last updated December 5, 2026</p>
+    <div class="prose-guide mt-8">
+      <p>TripleJab (www.triplejab.com) is a boxing news, video and podcast directory with gear guides. This page explains what happens to your information when you visit.</p>
+
+      <h2>What we collect</h2>
+      <p>We don't ask you to create an account, and we don't collect your name or email just by you browsing. If you sign up for a newsletter, we collect the email address you give us for that purpose only. Our hosting provider, GitHub Pages, may keep standard server logs such as IP addresses.</p>
+
+      <h2>Advertising and cookies</h2>
+      <p>We may show ads served by Google AdSense. Google and its partners use cookies and similar technologies to show ads based on your visits to this and other websites, and to measure how ads perform. Google's use of advertising cookies lets it and its partners serve ads to you based on your visit to our site and other sites on the internet.</p>
+      <p>You can manage personalized advertising in <a href="https://adssettings.google.com" rel="noopener">Google's Ads Settings</a>, or opt out through <a href="https://www.aboutads.info" rel="noopener">aboutads.info</a>. Visitors in the European Economic Area, the UK and Switzerland will be asked for consent before personalized ads are shown. You can read more in <a href="https://policies.google.com/technologies/ads" rel="noopener">Google's advertising policies</a>.</p>
+
+      <h2>Links to other sites</h2>
+      <p>Headlines, videos and episodes on this site link to the original publishers. Those sites have their own privacy practices, and we don't control them. The same goes for our shop at <a href={SITE.shop}>shop.triplejab.com</a>, which runs on Shopify and has its own checkout and privacy terms.</p>
+
+      <h2>Affiliate links</h2>
+      <p>Some links may be affiliate links. If you buy through one, we may earn a commission at no extra cost to you.</p>
+
+      <h2>Changes</h2>
+      <p>If we change how we handle information, we'll update this page and the date above.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy? Reach us through the contact options at <a href={SITE.shop}>shop.triplejab.com</a>.</p>
+    </div>
+  </article>
+</Layout>

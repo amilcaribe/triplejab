@@ -10,3 +10,12 @@ export const EXCLUDE_KEYWORDS = [
 export const ALWAYS_KEEP_KEYWORDS = [
   'boxing', 'boxer', 'bout', 'title fight', 'undisputed', 'WBC', 'WBA', 'IBF', 'WBO',
 ];
+
+// Hard blocks. Anything matching these in the title or summary is dropped, even if it also
+// contains a keep word like "boxing" (so "bare-knuckle boxing" stories never get through).
+export const BLOCKED_KEYWORDS = [
+  'bare knuckle', 'bare-knuckle', 'bareknuckle', 'bare knuckles', 'BKFC', 'BKB',
+];
+
+// Sources that are never shown (matched against the source name in sources.json).
+export const BLOCKED_SOURCES = ['Boxing Social'];

@@ -4,7 +4,6 @@
     {"name": "Boxing News", "url": "https://www.boxingnewsonline.net/feed/", "tag": "International"},
     {"name": "ESPN Boxing", "url": "https://www.espn.com/espn/rss/boxing/news", "tag": "Fight News"},
     {"name": "Boxing News 24", "url": "https://www.boxingnews24.com/feed/", "tag": "Fight News"},
-    {"name": "Boxing Social", "url": "https://boxing-social.com/feed/", "tag": "International"},
     {"name": "Fightnews", "url": "https://fightnews.com/feed", "tag": "Fight News"},
     {"name": "Big Fight Weekend", "url": "https://bigfightweekend.com/feed/", "tag": "Fight News"},
     {"name": "CBS Sports Boxing", "url": "https://www.cbssports.com/rss/headlines/boxing", "tag": "Fight News"},

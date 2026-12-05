@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths-ignore:
       - 'src/data/feed-cache.json'
+      - 'src/data/highlights.json'
       - 'src/data/rankings.json'
       - 'src/data/schedule.json'
       - 'README.md'
@@ -53,7 +54,7 @@ jobs:
         run: |
           git config user.name "triplejab-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add src/data/feed-cache.json src/data/rankings.json src/data/schedule.json
+          git add src/data/feed-cache.json src/data/highlights.json src/data/rankings.json src/data/schedule.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No new content"

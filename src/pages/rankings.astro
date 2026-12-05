@@ -1,0 +1,102 @@
+---
+import Layout from '../layouts/Layout.astro';
+import GearRail from '../components/GearRail.astro';
+import { rankings, BODIES, RANKINGS_SOURCE } from '../data/boards';
+
+const divisions = rankings.divisions;
+const bodyOrder = (b: string) => {
+  const i = (BODIES as readonly string[]).indexOf(b);
+  return i < 0 ? 99 : i;
+};
+---
+<Layout title="Boxing Rankings" description="Top 15 boxing rankings in every weight class from the WBC, WBA, IBF and WBO, with the current champions.">
+  <section class="mx-auto max-w-7xl px-5 pt-12 md:pt-16">
+    <p class="label">Rankings</p>
+    <h1 class="mt-2 text-4xl font-bold tracking-tight md:text-6xl">Boxing Rankings</h1>
+    <p class="mt-3 max-w-2xl text-lg leading-7 text-muted">
+      The top 15 in every weight class from the four major sanctioning bodies, plus who holds each belt.
+      {rankings.updated && <> Updated {rankings.updated}.</>}
+    </p>
+
+    {divisions.length > 0 ? (
+      <>
+        <div id="rank-tabs" class="mt-10 flex gap-2 overflow-x-auto pb-2" role="tablist" aria-label="Weight class">
+          {divisions.map((d, i) => (
+            <button type="button" role="tab" data-div={d.id} aria-selected={i === 0 ? 'true' : 'false'} class="tj-chip shrink-0 whitespace-nowrap">{d.name}</button>
+          ))}
+        </div>
+
+        <div class="mt-8">
+          {divisions.map((d, i) => (
+            <section id={`div-${d.id}`} data-panel={d.id} hidden={i !== 0} aria-label={d.name}>
+              <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                <h2 class="section-title">{d.name}</h2>
+                <p class="text-sm text-muted">{d.weight}</p>
+              </div>
+
+              {d.holders.length > 0 && (
+                <div class="mt-5">
+                  <p class="label">Champions</p>
+                  <ul class="mt-3 flex flex-wrap gap-3">
+                    {d.holders.map((h) => (
+                      <li class="rounded-2xl bg-black px-4 py-3 text-white">
+                        <p class="text-[11px] font-semibold uppercase tracking-[0.08em] text-white/60">{h.bodies.join(' · ')}</p>
+                        <p class="mt-0.5 text-[15px] font-semibold">{h.name}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              <div class="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+                {[...d.lists].sort((a, b) => bodyOrder(a.body) - bodyOrder(b.body)).map((l) => (
+                  <div class="rounded-2xl bg-mist p-5">
+                    <div class="flex items-baseline justify-between">
+                      <h3 class="text-base font-bold tracking-tight">{l.body}</h3>
+                      {l.updated && <p class="text-xs text-muted">List of {l.updated}</p>}
+                    </div>
+                    <ol class="mt-3 divide-y divide-line">
+                      {l.fighters.map((f, idx) => (
+                        <li class="flex items-baseline gap-3 py-2 text-[14px]">
+                          <span class="w-5 shrink-0 text-right text-xs font-semibold tabular-nums text-muted">{idx + 1}</span>
+                          {f ? <span class="font-medium">{f}</span> : <span class="text-muted">Not rated</span>}
+                        </li>
+                      ))}
+                    </ol>
+                  </div>
+                ))}
+              </div>
+            </section>
+          ))}
+        </div>
+
+        <p class="mt-10 text-sm text-muted">
+          Rankings from <a href={RANKINGS_SOURCE} target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-ink">BoxingScene</a>.
+          Each sanctioning body publishes its list on its own schedule, so the dates above differ.
+        </p>
+      </>
+    ) : (
+      <p class="mt-12 rounded-2xl bg-mist p-8 text-muted">
+        Rankings will appear here after the next update. In the meantime, see them at
+        <a href={RANKINGS_SOURCE} target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-ink">BoxingScene</a>.
+      </p>
+    )}
+  </section>
+  <div class="mt-20"><GearRail /></div>
+</Layout>
+
+<script>
+  const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('#rank-tabs [data-div]'));
+  const panels = Array.from(document.querySelectorAll<HTMLElement>('[data-panel]'));
+  const show = (id: string) => {
+    tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.div === id)));
+    panels.forEach((p) => { p.hidden = p.dataset.panel !== id; });
+  };
+  tabs.forEach((t) => t.addEventListener('click', () => { show(t.dataset.div!); history.replaceState(null, '', `#${t.dataset.div}`); }));
+  const fromHash = location.hash.replace('#', '');
+  if (fromHash && panels.some((p) => p.dataset.panel === fromHash)) show(fromHash);
+</script>
+
+<style is:global>
+  #rank-tabs [aria-selected='true'] { background: #000; color: #fff; }
+</style>

@@ -1,0 +1,111 @@
+---
+import Layout from '../layouts/Layout.astro';
+import GearRail from '../components/GearRail.astro';
+import { schedule, SCHEDULE_SOURCE } from '../data/boards';
+import type { FightCard } from '../data/boards';
+
+// Date-only strings are compared in New York time so a card doesn't vanish early on the evening of the fight.
+const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
+const upcoming = schedule.events.filter((e) => e.date >= today).sort((a, b) => a.date.localeCompare(b.date));
+
+const parts = (iso: string) => {
+  const d = new Date(`${iso}T12:00:00Z`);
+  return {
+    weekday: d.toLocaleDateString('en-US', { weekday: 'short', timeZone: 'UTC' }),
+    month: d.toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' }),
+    day: d.toLocaleDateString('en-US', { day: 'numeric', timeZone: 'UTC' }),
+    monthLong: d.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }),
+  };
+};
+const months: { label: string; cards: FightCard[] }[] = [];
+for (const e of upcoming) {
+  const label = parts(e.date).monthLong;
+  const last = months[months.length - 1];
+  if (last && last.label === label) last.cards.push(e);
+  else months.push({ label, cards: [e] });
+}
+const boutLine = (b: { a: string; b: string }) => `${b.a} vs. ${b.b}`;
+---
+<Layout title="Boxing Schedule" description="Upcoming boxing fights and full cards: dates, venues, TV and streaming, and title fights.">
+  <section class="mx-auto max-w-7xl px-5 pt-12 md:pt-16">
+    <p class="label">Schedule</p>
+    <h1 class="mt-2 text-4xl font-bold tracking-tight md:text-6xl">Boxing Schedule</h1>
+    <p class="mt-3 max-w-2xl text-lg leading-7 text-muted">
+      Upcoming fight cards with the main event, venue and where to watch. Tap a card for the full undercard.
+    </p>
+
+    {months.length > 0 ? (
+      <div id="schedule" class="mt-10 space-y-12">
+        {months.map((m) => (
+          <div data-month>
+            <h2 class="section-title">{m.label}</h2>
+            <div class="mt-5 grid gap-5 lg:grid-cols-2">
+              {m.cards.map((c) => {
+                const p = parts(c.date);
+                const [main, ...rest] = c.bouts;
+                return (
+                  <article data-date={c.date} class="rounded-2xl bg-mist p-6">
+                    <div class="flex items-start gap-4">
+                      <div class="w-14 shrink-0 rounded-xl bg-black py-2 text-center text-white">
+                        <p class="text-[10px] font-semibold uppercase tracking-[0.08em] text-white/60">{p.weekday}</p>
+                        <p class="text-xl font-bold leading-none">{p.day}</p>
+                        <p class="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-white/60">{p.month}</p>
+                      </div>
+                      <div class="min-w-0 flex-1">
+                        <p class="label">{c.venue}{c.network && <> · {c.network}</>}</p>
+                        {main.title && <p class="mt-2 inline-block rounded-full bg-black px-2.5 py-0.5 text-[11px] font-semibold text-white">Title fight</p>}
+                        <h3 class="mt-1.5 text-xl font-bold leading-snug tracking-tight">{boutLine(main)}</h3>
+                        <p class="mt-1 text-sm leading-6 text-muted">{[main.rounds, main.detail].filter(Boolean).join(' · ')}</p>
+                      </div>
+                    </div>
+                    {rest.length > 0 && (
+                      <details class="mt-5 border-t border-line pt-4">
+                        <summary class="cursor-pointer text-sm font-medium">Full card ({rest.length} more {rest.length === 1 ? 'bout' : 'bouts'})</summary>
+                        <ul class="mt-3 divide-y divide-line">
+                          {rest.map((b) => (
+                            <li class="py-2.5">
+                              <p class="text-[14px] font-semibold">
+                                {b.title && <span class="mr-2 rounded-full bg-black px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">Title</span>}
+                                {boutLine(b)}
+                              </p>
+                              <p class="text-xs text-muted">{[b.rounds, b.detail].filter(Boolean).join(' · ')}</p>
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    )}
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        ))}
+      </div>
+    ) : null}
+
+    <p data-empty class:list={['mt-12 rounded-2xl bg-mist p-8 text-muted', months.length > 0 && 'hidden']}>
+      The schedule will appear here after the next update. In the meantime, see it at
+      <a href={SCHEDULE_SOURCE} target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-ink">ESPN</a>.
+    </p>
+
+    <p class="mt-10 text-sm text-muted">
+      Schedule from <a href={SCHEDULE_SOURCE} target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-ink">ESPN</a>.
+      Dates, cards and broadcast details can change.
+    </p>
+  </section>
+  <div class="mt-20"><GearRail /></div>
+</Layout>
+
+<script>
+  // The page is rebuilt only when content changes, so hide cards that have passed since the last build.
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
+  document.querySelectorAll<HTMLElement>('[data-date]').forEach((el) => {
+    if ((el.dataset.date ?? '') < today) el.hidden = true;
+  });
+  document.querySelectorAll<HTMLElement>('[data-month]').forEach((m) => {
+    if (!m.querySelector('[data-date]:not([hidden])')) m.hidden = true;
+  });
+  if (document.querySelector('[data-date]') && !document.querySelector('[data-date]:not([hidden])')) {
+    document.querySelector('[data-empty]')?.classList.remove('hidden');
+  }
+</script>

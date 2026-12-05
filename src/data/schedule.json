@@ -1,0 +1,845 @@
+{
+ "generatedAt": "2026-12-05T22:00:58.372Z",
+ "events": [
+  {
+   "date": "2026-12-05",
+   "venue": "Glendale, Arizona",
+   "network": "DAZN and Prime Video PPV",
+   "bouts": [
+    {
+     "a": "David Benavidez",
+     "b": "Michal Cieslak",
+     "rounds": "12 rounds",
+     "detail": "for Benavidez's WBA and WBO cruiserweight titles and Cieslak's WBC cruiserweight title",
+     "title": true
+    },
+    {
+     "a": "Vergil Ortiz Jr.",
+     "b": "Brian Mendoza",
+     "rounds": "12 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Emiliano Vargas",
+     "b": "Omar Juarez",
+     "rounds": "10 rounds",
+     "detail": "junior welterweights",
+     "title": false
+    },
+    {
+     "a": "Nikita Tszyu",
+     "b": "Robert Valenzuela Jr.",
+     "rounds": "8 rounds",
+     "detail": "junior middleweights",
+     "title": false
+    },
+    {
+     "a": "Marco Romero",
+     "b": "Cruse Stewart",
+     "rounds": "8 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Elijah Garcia",
+     "b": "Thomas O'Toole",
+     "rounds": "10 rounds",
+     "detail": "super middleweights",
+     "title": false
+    },
+    {
+     "a": "Luis Nunez",
+     "b": "Toshiki Shimomachi",
+     "rounds": "12 rounds",
+     "detail": "featherweights",
+     "title": false
+    },
+    {
+     "a": "Eric Priest",
+     "b": "Eronim Aradoaie",
+     "rounds": "8 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Julio Ocampo Hernandez",
+     "b": "Efrain Cruz",
+     "rounds": "6 rounds",
+     "detail": "junior welterweights",
+     "title": false
+    },
+    {
+     "a": "Naomy Valle",
+     "b": "Ashley Roxana Felix Guadarrama",
+     "rounds": "6 rounds",
+     "detail": "women's junior flyweights",
+     "title": false
+    },
+    {
+     "a": "Brayan Gonzalez",
+     "b": "Victor Torres",
+     "rounds": "4 rounds",
+     "detail": "featherweights",
+     "title": false
+    },
+    {
+     "a": "Aldo Blancas",
+     "b": "Ralie Gulley",
+     "rounds": "4 rounds",
+     "detail": "junior welterweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "Bayamon, Puerto Rico",
+   "network": "Wynn Records Network",
+   "bouts": [
+    {
+     "a": "Litzy Vazquez",
+     "b": "Stephanie Pineiro",
+     "rounds": "10 rounds",
+     "detail": "for the vacant WBA and WBC women's junior welterweight titles",
+     "title": true
+    },
+    {
+     "a": "Joshua Pagan",
+     "b": "Orlando Gonzalez",
+     "rounds": "10 rounds",
+     "detail": "lightweights",
+     "title": false
+    },
+    {
+     "a": "Ashleyann Lozada",
+     "b": "Veronica Tosi",
+     "rounds": "10 rounds",
+     "detail": "women's junior featherweights",
+     "title": false
+    },
+    {
+     "a": "Curmel Moton",
+     "b": "Andres Reyes",
+     "rounds": "10 rounds",
+     "detail": "junior welterweights",
+     "title": false
+    },
+    {
+     "a": "Olajuwon Acosta",
+     "b": "Andres Oswaldo Olivas Alvarez",
+     "rounds": "10 rounds",
+     "detail": "junior bantamweights",
+     "title": false
+    },
+    {
+     "a": "William Adrian Ortiz Rivera",
+     "b": "Jaime Alonso Cordoba",
+     "rounds": "8 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Yandiel Lozano",
+     "b": "Ellison J. Rivera-Gonzalez",
+     "rounds": "6 rounds",
+     "detail": "featherweights",
+     "title": false
+    },
+    {
+     "a": "Caleb Tirado",
+     "b": "Angel Munoz",
+     "rounds": "6 rounds",
+     "detail": "bantamweights",
+     "title": false
+    },
+    {
+     "a": "Manuel E. Febus-Matos",
+     "b": "Andres Caraballo",
+     "rounds": "6 rounds",
+     "detail": "junior lightweights",
+     "title": false
+    },
+    {
+     "a": "Juliam Gabriel Ortiz Rivera",
+     "b": "Julio Perez",
+     "rounds": "4 rounds",
+     "detail": "lightweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "venue": "Wolverhampton, England",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Conah Walker",
+     "b": "Alexis Rocha",
+     "rounds": "10 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Tiah Mai Ayton",
+     "b": "Tori-Ellis Willetts",
+     "rounds": "10 rounds",
+     "detail": "women's featherweights",
+     "title": false
+    },
+    {
+     "a": "William Crolla",
+     "b": "Billy Stanbury",
+     "rounds": "10 rounds",
+     "detail": "junior middleweights",
+     "title": false
+    },
+    {
+     "a": "Galal Yafai",
+     "b": "Eduardo Ajito",
+     "rounds": "10 rounds",
+     "detail": "flyweights",
+     "title": false
+    },
+    {
+     "a": "Pat McCormack",
+     "b": "TBA",
+     "rounds": "8 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Connor Mitchell",
+     "b": "Fernando Morillo",
+     "rounds": "6 rounds",
+     "detail": "featherweights",
+     "title": false
+    },
+    {
+     "a": "Harley Burrows",
+     "b": "Giulio Fiorillo",
+     "rounds": "6 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Adam Maca",
+     "b": "Alejandro Morales Chazaro",
+     "rounds": "6 rounds",
+     "detail": "featherweights",
+     "title": false
+    },
+    {
+     "a": "Louie Ward",
+     "b": "James Francis",
+     "rounds": "6 rounds",
+     "detail": "junior lightweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "Cardiff, Wales",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Jeamie Tshikeva",
+     "b": "Justis Huni",
+     "rounds": "12 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Sam Gilley",
+     "b": "Brad Pauls",
+     "rounds": "10 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Simon Ibekwe",
+     "b": "Tom Schwarz",
+     "rounds": "8 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Garan Croft",
+     "b": "Harley Collison",
+     "rounds": "8 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Ioan Croft",
+     "b": "Dmitri Protkunas",
+     "rounds": "8 rounds",
+     "detail": "super middleweights",
+     "title": false
+    },
+    {
+     "a": "Arlo Stephens",
+     "b": "Lamah Griggs",
+     "rounds": "6 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Ellis Panter",
+     "b": "Christian Lopez Flores",
+     "rounds": "4 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Juan David Cuervo",
+     "b": "Ezequiel Gregores",
+     "rounds": "4 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Ryan Jones",
+     "b": "Cesar Ignacio Paredes",
+     "rounds": "4 rounds",
+     "detail": "lightweights",
+     "title": false
+    },
+    {
+     "a": "Isa Akram",
+     "b": "Jorge Luis Huerta Balleza",
+     "rounds": "4 rounds",
+     "detail": "junior lightweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "Cardiff, Wales",
+   "network": "Netflix",
+   "bouts": [
+    {
+     "a": "Tyson Fury",
+     "b": "Anthony Joshua",
+     "rounds": "12 rounds",
+     "detail": "for the vacant WBA \"super\" heavyweight title",
+     "title": true
+    },
+    {
+     "a": "Deontay Wilder",
+     "b": "Martin Bakole",
+     "rounds": "10 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Moses Jolly",
+     "b": "Igor Adiel Macedo",
+     "rounds": "10 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Da'Mazion Vanhouter",
+     "b": "Michael Essomba",
+     "rounds": "10 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Joe Cordina",
+     "b": "Mauricio Lara",
+     "rounds": "rounds TBA",
+     "detail": "lightweights",
+     "title": false
+    },
+    {
+     "a": "Hayato Tsutsumi",
+     "b": "Victor Pasillas",
+     "rounds": "rounds TBA",
+     "detail": "featherweights",
+     "title": false
+    },
+    {
+     "a": "Constantino Nanga",
+     "b": "Lerrone Richards",
+     "rounds": "rounds TBA",
+     "detail": "light heavyweights",
+     "title": false
+    },
+    {
+     "a": "Reito Tsutsumi",
+     "b": "Muheeb Fazeldin",
+     "rounds": "rounds TBA",
+     "detail": "junior lightweights",
+     "title": false
+    },
+    {
+     "a": "Mikie Tallon",
+     "b": "Sean Bruce",
+     "rounds": "rounds TBA",
+     "detail": "junior bantamweights",
+     "title": false
+    },
+    {
+     "a": "Mohammed Alakel",
+     "b": "Rogger Rivera",
+     "rounds": "rounds TBA",
+     "detail": "junior lightweights",
+     "title": false
+    },
+    {
+     "a": "Odel Kamara",
+     "b": "Patrik Matejcek",
+     "rounds": "rounds TBA",
+     "detail": "junior middleweights",
+     "title": false
+    },
+    {
+     "a": "Roman Fury",
+     "b": "Adam Kolarik",
+     "rounds": "rounds TBA",
+     "detail": "heavyweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "venue": "Yekaterinburg, Russia",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Dmitry Bivol",
+     "b": "Callum Smith",
+     "rounds": "12 rounds",
+     "detail": "for Bivol's WBA, IBF and WBO light heavyweight titles",
+     "title": true
+    },
+    {
+     "a": "Albert Ramirez",
+     "b": "Sharabutdin Ataev",
+     "rounds": "12 rounds",
+     "detail": "light heavyweights",
+     "title": false
+    },
+    {
+     "a": "Vadim Tukov",
+     "b": "Lucas Bastida",
+     "rounds": "10 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Bakhram Murtazaliev",
+     "b": "Johan Gonzalez",
+     "rounds": "10 rounds",
+     "detail": "junior middleweights",
+     "title": false
+    },
+    {
+     "a": "Denis Savitsky",
+     "b": "Keivan Safari",
+     "rounds": "8 rounds",
+     "detail": "light heavyweights",
+     "title": false
+    },
+    {
+     "a": "Almaz Orozbekov",
+     "b": "TBA",
+     "rounds": "6 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Ruslan Nikitin",
+     "b": "Dmitry Gulevsky",
+     "rounds": "4 rounds",
+     "detail": "lightweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "venue": "Gold Coast, Australia",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Erislandy Lara",
+     "b": "Tim Tszyu",
+     "rounds": "12 rounds",
+     "detail": "for Lara's WBA middleweight title",
+     "title": true
+    },
+    {
+     "a": "Jermell Charlo",
+     "b": "Brock Jarvis",
+     "rounds": "10 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Elnur Samedov",
+     "b": "Liam Wilson",
+     "rounds": "12 rounds",
+     "detail": "for Samedov's WBA interim junior lightweight title",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "venue": "Monte Carlo, Monaco",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Michel Soro",
+     "b": "George Liddard",
+     "rounds": "12 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Josh Padley",
+     "b": "Moussa Gholam",
+     "rounds": "12 rounds",
+     "detail": "junior lightweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "venue": "Kissimmee, Florida",
+   "network": "",
+   "bouts": [
+    {
+     "a": "Luis Alberto Lopez",
+     "b": "Angel Daniel Garcia",
+     "rounds": "10 rounds",
+     "detail": "junior lightweights",
+     "title": false
+    },
+    {
+     "a": "Dominic Valle",
+     "b": "Frency Fortunato Saya",
+     "rounds": "10 rounds",
+     "detail": "lightweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "venue": "San Francisco",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Devin Haney",
+     "b": "Liam Paro",
+     "rounds": "12 rounds",
+     "detail": "for Haney's WBO welterweight title and Paro's IBF welterweight title",
+     "title": true
+    },
+    {
+     "a": "Jesus Ramos Jr.",
+     "b": "Francis Hogan",
+     "rounds": "12 rounds",
+     "detail": "for Ramos' WBC interim middleweight title",
+     "title": false
+    },
+    {
+     "a": "Brian Norman Jr.",
+     "b": "Abel Ramos",
+     "rounds": "10 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Delante Johnson",
+     "b": "Julio Luna Avila",
+     "rounds": "10 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Benjamin Johnson",
+     "b": "Juan Aranda",
+     "rounds": "8 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Jordan Roach",
+     "b": "Guillermo Gutierrez",
+     "rounds": "8 rounds",
+     "detail": "junior bantamweights",
+     "title": false
+    },
+    {
+     "a": "Julius Ballo",
+     "b": "Luis Hernandez",
+     "rounds": "8 rounds",
+     "detail": "featherweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "venue": "Belfast, Northern Ireland",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Anthony Cacace",
+     "b": "Nick Ball",
+     "rounds": "12 rounds",
+     "detail": "for Cacace's WBA junior lightweight title",
+     "title": true
+    },
+    {
+     "a": "Lewis Crocker",
+     "b": "Owen Cooper",
+     "rounds": "10 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Henry Turner",
+     "b": "Tyrone McKenna",
+     "rounds": "10 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Steven Cairns",
+     "b": "Josh Blenkiron",
+     "rounds": "10 rounds",
+     "detail": "lightweights",
+     "title": false
+    },
+    {
+     "a": "Eoghan Lavin",
+     "b": "Graham McCormack",
+     "rounds": "8 rounds",
+     "detail": "middleweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "venue": "Accra, Ghana",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Jarrell Miller",
+     "b": "Tony Yoka",
+     "rounds": "10 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Odel Kamara",
+     "b": "TBA",
+     "rounds": "4 rounds",
+     "detail": "junior middleweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "venue": "Dubai, United Arab Emirates",
+   "network": "Prime Video and DAZN",
+   "bouts": [
+    {
+     "a": "Jake Paul",
+     "b": "Cedric Doumbe",
+     "rounds": "8 rounds",
+     "detail": "cruiserweights",
+     "title": false
+    },
+    {
+     "a": "Chantelle Cameron",
+     "b": "Mikaela Mayer",
+     "rounds": "10 rounds",
+     "detail": "for Cameron's WBO, WBA and WBC women's junior middleweight titles",
+     "title": false
+    },
+    {
+     "a": "Alistair Overeem",
+     "b": "Jimi Manuwa",
+     "rounds": "6 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Jahmal Harvey",
+     "b": "Craig Morgan",
+     "rounds": "8 rounds",
+     "detail": "lightweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "venue": "San Juan, Puerto Rico",
+   "network": "TNT and DAZN",
+   "bouts": [
+    {
+     "a": "Amanda Serrano",
+     "b": "Skye Falzon",
+     "rounds": "12 rounds",
+     "detail": "for Serrano's WBA and WBO women's featherweight titles",
+     "title": true
+    },
+    {
+     "a": "Oscar Collazo",
+     "b": "Joey Canoy",
+     "rounds": "12 rounds",
+     "detail": "for Collazo's WBA strawweight title",
+     "title": true
+    },
+    {
+     "a": "Jan Paul Rivera",
+     "b": "TBA",
+     "rounds": "10 rounds",
+     "detail": "featherweights",
+     "title": false
+    },
+    {
+     "a": "Shurretta Metcalf",
+     "b": "Krystal Rosado",
+     "rounds": "8 rounds",
+     "detail": "bantamweights",
+     "title": false
+    },
+    {
+     "a": "Juanmita Lopez",
+     "b": "TBA",
+     "rounds": "8 rounds",
+     "detail": "junior bantamweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "venue": "Bournemouth, England",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Ryan Garner",
+     "b": "James Dickens",
+     "rounds": "12 rounds",
+     "detail": "for Garner's WBC interim junior lightweight title",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "venue": "Tokyo",
+   "network": "",
+   "bouts": [
+    {
+     "a": "Shokichi Iwata",
+     "b": "Rene Santiago",
+     "rounds": "12 rounds",
+     "detail": "for Iwata's WBC junior lightweight title and Santiago's WBA and WBO junior lightweight titles",
+     "title": true
+    },
+    {
+     "a": "Mikito Nakano",
+     "b": "Cristobal Lorente",
+     "rounds": "10 rounds",
+     "detail": "featherweights",
+     "title": false
+    },
+    {
+     "a": "Tenshin Nasukawa",
+     "b": "Antonio Vargas",
+     "rounds": "10 rounds",
+     "detail": "bantamweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "venue": "Anaheim, California",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Arnold Barboza Jr.",
+     "b": "Oscar Duarte",
+     "rounds": "12 rounds",
+     "detail": "welterweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "venue": "Horsens, Denmark",
+   "network": "",
+   "bouts": [
+    {
+     "a": "Jacob Bank",
+     "b": "Zhanibek Alimkhanuly",
+     "rounds": "12 rounds",
+     "detail": "for the vacant WBO super middleweight title",
+     "title": true
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "venue": "Manchester, England",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Daniel Dubois",
+     "b": "Joseph Parker",
+     "rounds": "12 rounds",
+     "detail": "for Dubois' WBO heavyweight title",
+     "title": true
+    }
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "venue": "El Paso, Texas",
+   "network": "ESPN",
+   "bouts": [
+    {
+     "a": "Caroline Dubois",
+     "b": "Stephanie Han",
+     "rounds": "10 rounds",
+     "detail": "for Dubois' WBC and WBO women's lightweight titles and Han's WBA women's lightweight title",
+     "title": true
+    }
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "venue": "Atlanta, Georgia",
+   "network": "TNT and DAZN",
+   "bouts": [
+    {
+     "a": "Jaron Ennis",
+     "b": "Josh Kelly",
+     "rounds": "12 rounds",
+     "detail": "for Ennis' WBO and WBA junior middleweight titles and Kelly's IBF junior middleweight title",
+     "title": true
+    }
+   ]
+  }
+ ]
+}

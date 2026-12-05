@@ -14,7 +14,7 @@ export const SITE = {
  * Leave empty until AdSense approves the site; ads and ads.txt switch on automatically once it is set.
  * Ads only load on gear guide pages (original content), never on the news listings.
  */
-export const ADSENSE_CLIENT = '';
+export const ADSENSE_CLIENT = 'ca-pub-8266307883402730';
 
 export const NAV = [
   { label: 'The Wire', href: '/' },

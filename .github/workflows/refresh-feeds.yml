@@ -1,23 +1,31 @@
-name: Refresh feeds
+name: Refresh feeds and deploy
 
 on:
   schedule:
     - cron: '*/10 * * * *'   # every 10 minutes (UTC). GitHub may delay runs by a few minutes at peak times.
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'src/data/feed-cache.json'
+      - 'README.md'
   workflow_dispatch: {}      # "Run workflow" button in the Actions tab
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: refresh-feeds
   cancel-in-progress: false
 
 jobs:
-  refresh:
+  refresh-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
-    env:
-      DEPLOY_HOOK_URL: ${{ secrets.DEPLOY_HOOK_URL }}
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -33,8 +41,7 @@ jobs:
       - name: Fetch feeds
         run: npm run fetch-feeds
 
-      # Commit only when there is new content. If Vercel/Cloudflare is connected to this repo,
-      # the push itself triggers a rebuild of the live site.
+      # Commit only when there is new content.
       - name: Commit updated feed cache
         id: commit
         run: |
@@ -42,17 +49,29 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add src/data/feed-cache.json
           if git diff --cached --quiet; then
-            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No new content"
           else
             git commit -m "chore: refresh feed cache"
             git pull --rebase --autostash || true
             git push
-            echo "pushed=true" >> "$GITHUB_OUTPUT"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      # Optional: also call a deploy hook (repo secret DEPLOY_HOOK_URL), e.g. if the host
-      # isn't connected to the repo. Only fires when there is new content.
-      - name: Trigger deploy hook
-        if: ${{ steps.commit.outputs.pushed == 'true' && env.DEPLOY_HOOK_URL != '' }}
-        run: curl -fsS -X POST "$DEPLOY_HOOK_URL" > /dev/null && echo "Deploy triggered"
+      # Rebuild + publish only when something changed, or when triggered by a code push / manual run.
+      - name: Build site
+        if: ${{ steps.commit.outputs.changed == 'true' || github.event_name != 'schedule' }}
+        run: npx astro build
+
+      - uses: actions/configure-pages@v5
+        if: ${{ steps.commit.outputs.changed == 'true' || github.event_name != 'schedule' }}
+
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ steps.commit.outputs.changed == 'true' || github.event_name != 'schedule' }}
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        if: ${{ steps.commit.outputs.changed == 'true' || github.event_name != 'schedule' }}
+        uses: actions/deploy-pages@v4

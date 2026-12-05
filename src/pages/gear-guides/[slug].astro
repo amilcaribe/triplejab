@@ -15,7 +15,7 @@ const { title, description, publishDate, updatedDate, heroImage, products } = gu
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 const rel = (kind: 'shop' | 'affiliate') => (kind === 'affiliate' ? 'sponsored noopener noreferrer' : 'noopener');
 ---
-<Layout title={title} description={description} image={heroImage} type="article">
+<Layout title={title} description={description} image={heroImage} type="article" ads>
   <article class="mx-auto max-w-3xl px-5 pt-12 md:pt-16">
     <a href="/gear-guides" class="text-sm font-medium text-muted hover:text-ink">← Gear Guides</a>
     <h1 class="mt-4 text-4xl font-bold leading-tight tracking-tight md:text-5xl">{title}</h1>

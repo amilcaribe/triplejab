@@ -201,7 +201,10 @@ async function main() {
   console.log(summary.join('\n'));
 }
 
-main().catch((err) => {
-  // Never fail the build because of feeds.
-  console.warn('[feeds] WARN unexpected error, keeping existing cache:', err);
-});
+main()
+  .catch((err) => {
+    // Never fail the build because of feeds.
+    console.warn('[feeds] WARN unexpected error, keeping existing cache:', err);
+  })
+  // Exit explicitly: lingering keep-alive sockets can otherwise keep the process (and CI) hanging.
+  .finally(() => process.exit(0));

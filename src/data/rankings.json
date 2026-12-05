@@ -1,0 +1,1924 @@
+{
+ "generatedAt": "2026-12-05T22:02:18.909Z",
+ "updated": "December 3, 2026",
+ "divisions": [
+  {
+   "id": "heavyweight",
+   "name": "Heavyweight",
+   "weight": "Over 200 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "IBF"
+     ],
+     "name": "Filip Hrgovic"
+    },
+    {
+     "bodies": [
+      "WBA"
+     ],
+     "name": "Murat Gassiev"
+    },
+    {
+     "bodies": [
+      "WBC"
+     ],
+     "name": "Agit Kabayel"
+    },
+    {
+     "bodies": [
+      "WBO"
+     ],
+     "name": "Daniel Dubois"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      "Frank Sanchez",
+      null,
+      "Anthony Joshua",
+      "Bakhodir Jalolov",
+      "Tyson Fury",
+      "Deontay Wilder",
+      "Moses Itauma",
+      "Richard Riakporhe",
+      "Richard Torrez Jr.",
+      "Justis Huni",
+      "Efe Ajagba",
+      "Jarrell Miller",
+      "Guido Vianello",
+      "Petar Milas",
+      "Teremoana Jnr"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Jarrell Miller",
+      "Tyson Fury",
+      "Anthony Joshua",
+      "Vartan Arutyunyan",
+      "Dainier Pero",
+      "Deontae Pettigrew",
+      "Moses Itauma",
+      "Gurgen Hovhannisyan",
+      "Artem Suslenkov",
+      "Efe Ajagba",
+      "Kingsley Ibeh",
+      "Kacper Meyna",
+      "Kem Ljungquist",
+      "Temur Mamoyan",
+      "Viktor Vykhryst"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Lawrence Okolie",
+      "Deontay Wilder",
+      "Moses Itauma",
+      "Efe Ajagba",
+      "Mourad Aliev",
+      "Fabio Wardley",
+      "Joseph Parker",
+      "Justis Huni",
+      "Richard Riakporhe",
+      "Bakhodir Jalolov",
+      "Rico Verhoeven",
+      "Labinot Xhoxhaj",
+      "Andrii Novytskyi",
+      "Kingsley Ibeh",
+      "Kacper Meyna"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Oleksandr Usyk",
+      "Tyson Fury",
+      "Anthony Joshua",
+      "Bakhodir Jalolov",
+      "Moses Itauma",
+      "Frank Sanchez",
+      "Joseph Parker",
+      "Deontay Wilder",
+      "Nelson Hysa",
+      "Viktor Vykhryst",
+      "Brandon Moore",
+      "Alexis Barriere",
+      "Gustavo Trujillo",
+      "Richard Riakporhe",
+      "Justis Huni"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cruiserweight",
+   "name": "Cruiserweight",
+   "weight": "200 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "WBA",
+      "WBO"
+     ],
+     "name": "David Benavidez"
+    },
+    {
+     "bodies": [
+      "WBC",
+      "IBF"
+     ],
+     "name": "Michal Cieslak"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      "David Nyika",
+      "Viddal Riley",
+      "Jai Opetaia",
+      "Pat Brown",
+      "Chris Billam-Smith",
+      "Leonardo Mosquea",
+      "Lenar Perez",
+      "Umar Salamov",
+      "Gilberto Ramirez",
+      "Yunier Dorticos",
+      "Juergen Uldedaj",
+      "Mateusz Masternak",
+      "Floyd Masson",
+      "Luke Modini",
+      "Tristan Kalkreuth"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Leonardo Mosquea",
+      "Cheavon Clarke",
+      "Lenar Perez",
+      "Muslim Gadzhimagomedov",
+      "Gilberto Ramirez",
+      "Pat Brown",
+      "Julio Cesar La Cruz",
+      "Aloys Youmbi",
+      "Emanuel Odiase",
+      "Leon Harth",
+      "Robin Sirwan Safar",
+      "Mitsuro Brandon Tajima",
+      "Efetobor Apochi",
+      "Yunier Dorticos",
+      "Lucas Pontes Da Silva"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "David Benavidez",
+      "Jai Opetaia",
+      "Cheavon Clarke",
+      "Robin Sirwan Safar",
+      "Viddal Riley",
+      "Kevin Lerena",
+      "Yunier Dorticos",
+      "Noel Mikaelyan",
+      "Leonardo Mosquea",
+      "Gilberto Ramirez",
+      "Yamil Peralta",
+      "Jonathan Kogasso",
+      "Chris Billam-Smith",
+      "Badou Jack",
+      "Lenar Perez"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Roman Fress",
+      "Robin Sirwan Safar",
+      "Gilberto Ramirez",
+      "David Nyika",
+      "Umar Salamov",
+      "Chris Billam-Smith",
+      "Mike Perez",
+      "Leonardo Mosquea",
+      "Yunier Dorticos",
+      "Armend Xhoxhaj",
+      "Viddal Riley",
+      "Lenar Perez",
+      "Lucas Pontes Da Silva",
+      "Luke Modini",
+      "Kevin Ramirez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "light-heavyweight",
+   "name": "Light Heavyweight",
+   "weight": "175 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "IBF",
+      "WBA",
+      "WBO"
+     ],
+     "name": "Dmitry Bivol"
+    },
+    {
+     "bodies": [
+      "WBC"
+     ],
+     "name": "Willy Hutchinson"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      "Ben Whittaker",
+      null,
+      "Imam Khataev",
+      "Sharabutdin Ataev",
+      "Najee Lopez",
+      "Atif Oberlton",
+      "Paulo Aokuso",
+      "Ali Ismailov",
+      "Gradus Kraus",
+      "Benjamin Mendes",
+      "Conor Wallace",
+      "Luca D'Ortenzi",
+      "Pablo Ezequiel Corzo",
+      "Kirra Ruston",
+      "Zak Chelli"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Sharabutdin Ataev",
+      "Arlen Lopez",
+      "Najee Lopez",
+      "Radivoje Kalajdzic",
+      "Atif Oberlton",
+      "Bradley Rea",
+      "Benjamin Mendes",
+      "Lerrone Richards",
+      "Lewis Edmondson",
+      "Mehmet Nadir Unal",
+      "Umar Dzambekov",
+      "Oleksandr Khyzhniak",
+      "Ardian Krasniqi",
+      "Charles Shinima",
+      "Denis Savitskiy"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Artur Beterbiev",
+      "Ben Whittaker",
+      "Imam Khataev",
+      "Radivoje Kalajdzic",
+      "Najee Lopez",
+      "Umar Dzambekov",
+      "Joshua Buatsi",
+      "Mehmet Nadir Unal",
+      "Anthony Yarde",
+      "Atif Oberlton",
+      "Conor Wallace",
+      "Arlen Lopez",
+      "Zak Chelli",
+      "Lewis Edmondson",
+      "Austin Aokuso"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Ben Whittaker",
+      "Radivoje Kalajdzic",
+      "Zak Chelli",
+      "Imam Khataev",
+      "Ardian Krasniqi",
+      "Najee Lopez",
+      "Adam Deines",
+      "Artur Reis",
+      "Conor Wallace",
+      "Zach Parker",
+      "Yair Gallardo",
+      "Benjamin Mendes",
+      "Paulo Aokuso",
+      "Ali Izmailov",
+      "Atif Oberlton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "super-middleweight",
+   "name": "Super Middleweight",
+   "weight": "168 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "IBF"
+     ],
+     "name": "Osleys Iglesias"
+    },
+    {
+     "bodies": [
+      "WBA"
+     ],
+     "name": "Jaime Munguia"
+    },
+    {
+     "bodies": [
+      "WBC",
+      "WBO"
+     ],
+     "name": "Saul \"Canelo\" Alvarez"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      null,
+      null,
+      "Kevin Lele Sadjo",
+      "Malik Zinad",
+      "Bek Nurmaganbet",
+      "Bektemir Melikuziev",
+      "Hamzah Sheeraz",
+      "Edin Avdic",
+      "Jacob Bank",
+      "Callum Simpson",
+      "Diego Pacheco",
+      "Wilkens Mathieu",
+      "William Scull",
+      "Jose Armando Resendiz",
+      "Dzhambulat Bizhamov"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Bektemir Melikuziev",
+      "Darius Fulghum",
+      "Hamzah Sheeraz",
+      "Jose Armando Resendiz",
+      "Edgar Berlanga",
+      "Edin Avdic",
+      "Diego Pacheco",
+      "Jermall Charlo",
+      "Kevin Lele Sadjo",
+      "Marco Romero",
+      "Jose Luis Navarro",
+      "Thomas O'Toole",
+      "Junior Younan",
+      "Nikita Zon",
+      "Wilkens Mathieu"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Diego Pacheco",
+      "Hamzah Sheeraz",
+      "Christian Mbilli",
+      "Kevin Lele Sadjo",
+      "Luka Plantic",
+      "Wilkens Mathieu",
+      "Bektemir Melikuziev",
+      "Callum Simpson",
+      "Bek Nurmaganbet",
+      "Jose Armando Resendiz",
+      "Daniel Blancas",
+      "Moreno Fendero",
+      "Edgar Berlanga",
+      "Ihovsany Rafael Garcia",
+      "Jose Luis Navarro"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Janibek Alimkhanuly",
+      "Diego Pacheco",
+      "Jacob Bank",
+      "Kevin Lele Sadjo",
+      "Jose Armando Resendiz",
+      "Bektemir Melikuziev",
+      "Edgar Berlanga",
+      "Hebert Conceicao Sousa",
+      "Milorad Zizic",
+      "Callum Simpson",
+      "Bernardin Jakaj",
+      "Simon Zachenhuber",
+      "Jack Bowen",
+      "Max Reeves",
+      "Wilkens Mathieu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "middleweight",
+   "name": "Middleweight",
+   "weight": "160 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "IBF"
+     ],
+     "name": "Aaron McKenna"
+    },
+    {
+     "bodies": [
+      "WBA"
+     ],
+     "name": "Erislandy Lara"
+    },
+    {
+     "bodies": [
+      "WBC",
+      "WBO"
+     ],
+     "name": "Carlos Adames"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      "Amari Jones",
+      null,
+      "Jahi Tucker",
+      "Vadim Tukov",
+      "George Liddard",
+      "Vito Mielnicki Jr.",
+      "Callum Walsh",
+      "Yoenli Hernandez",
+      "Michel Soro",
+      "Bradley Goldsmith",
+      "Etinosa Oliha",
+      "Jevgenijs Aleksejevs",
+      "Bilel Jkitou",
+      "Hebert Conceicao Sousa",
+      "Callum Peters"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Vadim Tukov",
+      "Tim Tszyu",
+      "Denzel Bentley",
+      "Vito Mielnicki Jr.",
+      "Andreas Katzourakis",
+      "Jalil Hackett",
+      "Lucas Bastida",
+      "Joel Camilleri",
+      "Shane Mosley Jr.",
+      "Gerome Warburton",
+      "Sam Gilley",
+      "Alan Graves",
+      "Karol Welter",
+      "Nikita Kuzmin",
+      "Armat Armanuly"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Meiirim Nursultanov",
+      "Vergil Ortiz Jr.",
+      "Yoenli Hernandez",
+      "Fiodor Czerkaszyn",
+      "Denzel Bentley",
+      "Vito Mielnicki Jr.",
+      "Amari Jones",
+      "Xander Zayas",
+      "Dylan Biggs",
+      "Bilel Jkitou",
+      "George Liddard",
+      "Troy Isley",
+      "Francis Hogan",
+      "Jahi Tucker",
+      "Shane Mosley Jr."
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Yoenli Hernandez",
+      "Vito Mielnicki Jr.",
+      "Tim Tszyu",
+      "Michael Zerafa",
+      "Fiodor Czerkaszyn",
+      "Shane Mosley Jr.",
+      "Jahi Tucker",
+      "Giovanni Sarchioto",
+      "Ismael Flores",
+      "Callum Walsh",
+      "Euri Cedeño",
+      "Troy Isley",
+      "Brad Pauls",
+      "Stevie McKenna",
+      "George Liddard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "junior-middleweight",
+   "name": "Junior Middleweight",
+   "weight": "154 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "WBA",
+      "WBO"
+     ],
+     "name": "Jaron Ennis"
+    },
+    {
+     "bodies": [
+      "IBF"
+     ],
+     "name": "Josh Kelly"
+    },
+    {
+     "bodies": [
+      "WBC"
+     ],
+     "name": "Sebastian Fundora"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      null,
+      null,
+      "Bakhram Murtazaliev",
+      "Milan Prat",
+      "Nikita Tszyu",
+      "Israil Madrimov",
+      "Ben Mahoney",
+      "Xander Zayas",
+      "Abass Baraou",
+      "Yan Marcos",
+      "Pavel Sosulin",
+      "Bilal Fawaz",
+      "Ibrahima Diallo",
+      "Caoimhin Agyarko",
+      "Richard Johnson"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Pavel Sosulin",
+      "Yoenis Tellez",
+      "Ismael Flores",
+      "Piergiulio Ruhe",
+      "Abass Baraou",
+      "Xander Zayas",
+      "Israil Madrimov",
+      "Magomed Kurbanov",
+      "Alex Bray",
+      "Jeremy Alvarez",
+      "Mykal Fox",
+      "Yan Marcos",
+      "Joey Spencer",
+      "Slawa Spomer",
+      "Carlos Sinisterra"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Brandon Adams",
+      "Bakhram Murtazaliev",
+      "Ermal Hadribeaj",
+      "Bakary Samake",
+      "Abass Baraou",
+      "Ismael Flores",
+      "Israil Madrimov",
+      "Joshua Kevin Anton",
+      "Francisco Veron",
+      "Alejandro Silva",
+      "Mario Barrios",
+      "Charles Conwell",
+      "Milan Prat",
+      "Ryota Toyoshima",
+      "Uisma Lima"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Abass Baraou",
+      "Nikita Tszyu",
+      "Xander Zayas",
+      "Bakhram Murtazaliev",
+      "Israil Madrimov",
+      "Giovani Santillan",
+      "Rashidi Ellis",
+      "Freddy Kiwitt",
+      "Ryota Toyoshima",
+      "Alex Bray",
+      "Bakari Diallo",
+      "Charles Conwell",
+      "Yuri Sakunts",
+      "Mykal Fox",
+      "Yoenis Tellez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "welterweight",
+   "name": "Welterweight",
+   "weight": "147 lbs",
+   "updated": "3 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "IBF"
+     ],
+     "name": "Liam Paro"
+    },
+    {
+     "bodies": [
+      "WBA"
+     ],
+     "name": "Teofimo Lopez"
+    },
+    {
+     "bodies": [
+      "WBC"
+     ],
+     "name": "Ryan Garcia"
+    },
+    {
+     "bodies": [
+      "WBO"
+     ],
+     "name": "Devin Haney"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "30 Nov",
+     "fighters": [
+      "Paddy Donovan",
+      null,
+      "Richardson Hitchins",
+      "Lewis Crocker",
+      "Brian Norman Jr.",
+      "Conah Walker",
+      "Rohan Polanco",
+      "Vadim Musaev",
+      "Delante Johnson",
+      "David Papot",
+      "Kieran Molloy",
+      "Jack Rafferty",
+      "Karen Chukhadzhian",
+      "Jin Sasaki",
+      "Michael Ramirez Santos"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "31 Oct",
+     "fighters": [
+      "Raul Curiel",
+      "Rolando Romero",
+      "Conah Walker",
+      "Richardson Hitchins",
+      "Julian Rodriguez",
+      "Brian Norman Jr.",
+      "Arnold Barboza",
+      "Shakhram Giyasov",
+      "Alexis Rocha",
+      "Abel Ramos",
+      "Leonardo Sanchez",
+      "Ruslan Madiyev",
+      "Greg Outlaw",
+      "Joel Iriarte",
+      "Ilyas Can Kali"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Souleymane Cissokho",
+      "Raul Curiel",
+      "Alberto Puello",
+      "Brian Norman Jr.",
+      "Rolando Romero",
+      "Samuel Molina",
+      "Richardson Hitchins",
+      "Arnold Barboza",
+      "Rohan Polanco",
+      "Jin Sasaki",
+      "Jack Rafferty",
+      "Conah Walker",
+      "Jose Angel Rosa",
+      "Lewis Crocker",
+      "Delante Johnson"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Brian Norman Jr.",
+      "Richardson Hitchins",
+      "Arnold Barboza",
+      "Oscar Duarte",
+      "Alexis Rocha",
+      "Rohan Polanco",
+      "Delante Johnson",
+      "Raul Curiel",
+      "Paddy Donovan",
+      "Taras Shelestyuk",
+      "Ben Crocker",
+      "Eduardo Zuleta",
+      "Jin Sasaki",
+      "Willy Gilheaney",
+      "Ignacio David Iribarren"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "junior-welterweight",
+   "name": "Junior Welterweight",
+   "weight": "140 lbs",
+   "updated": "3 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "WBA"
+     ],
+     "name": "Gary Antuanne Russell"
+    },
+    {
+     "bodies": [
+      "WBC"
+     ],
+     "name": "Dalton Smith"
+    },
+    {
+     "bodies": [
+      "WBO",
+      "IBF"
+     ],
+     "name": "Shakur Stevenson"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "30 Nov",
+     "fighters": [
+      "Lindolfo Delgado",
+      null,
+      "Arthur Biyarslanov",
+      "Adam Azim",
+      "Ernesto Mercado",
+      "Gabriel Valenzuela",
+      "Raymond Muratalla",
+      "Emiliano Vargas",
+      "Jhon Orobio",
+      "Keyshawn Davis",
+      "Subriel Matias",
+      "Mark Chamberlain",
+      "Oscar Duarte",
+      "Sean McComb",
+      "Valery Oganisyan"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Jose Nunez",
+      "Jhon Orobio",
+      "Kevin Brown",
+      "Oscar Duarte",
+      "Andy Hiraoka",
+      "Kurt Scoby",
+      "Hovhannes Bachkov",
+      "Frank Martin",
+      "Israel Mercado",
+      "Ivan Kozlovsky",
+      "Nicky Tejada",
+      "Ruslan Abdullaev",
+      "Carlos Utria",
+      "Ben Marksby",
+      "Feudri Franco"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Sandor Martin",
+      "Adam Azim",
+      "Jhon Orobio",
+      "Raymond Muratalla",
+      "Subriel Matias",
+      "Mark Chamberlain",
+      "Arthur Biyarslanov",
+      "Bryan Flores",
+      "Emiliano Vargas",
+      "Frank Martin",
+      "Kuntae Lee",
+      "Carlos Utria",
+      "Elvis Rodriguez",
+      "Hiroki Horiike",
+      "Jamaine Ortiz"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Raymond Muratalla",
+      "Emiliano Vargas",
+      "Frank Martin",
+      "Ernesto Mercado",
+      "Adam Azim",
+      "Yaser Al Ghena",
+      "Jack Rafferty",
+      "Arthur Biyarslanov",
+      "Subriel Matias",
+      "Matias Rueda",
+      "Kuntae Lee",
+      "Jhon Orobio",
+      "Lindolfo Delgado",
+      "Aram Faniian",
+      "Balihenbieke Balihenbieke"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lightweight",
+   "name": "Lightweight",
+   "weight": "135 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "WBA"
+     ],
+     "name": "Floyd Schofield"
+    },
+    {
+     "bodies": [
+      "WBC"
+     ],
+     "name": "William Zepeda"
+    },
+    {
+     "bodies": [
+      "WBO",
+      "IBF"
+     ],
+     "name": "Abdullah Mason"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      "VACANT",
+      "Artur Subkhankulov",
+      "Andy Cruz",
+      "Dzmitry Asanau",
+      "Sam Noakes",
+      "Joe Cordina",
+      "Jordan White",
+      "Reito Takahashi",
+      "Shuma Nakazato",
+      "Mikhail Grigoryan",
+      "Eridson Garcia",
+      "Siro Choi",
+      "Chriztian Pitt Laurente",
+      "Alan Chaves",
+      "Taiga Imanaga"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Jose Valenzuela",
+      "Armando Rabi",
+      "Eridson Garcia",
+      "Lucas Bahdi",
+      "Josue Francisco Aguero",
+      "Corey Marksman",
+      "Lazaro Alvarez",
+      "Reito Takahashi",
+      "Andres Cortes",
+      "Steven Cairns",
+      "Zelfa Barrett",
+      "Jose Gabriel Carfunjol",
+      "Vildan Minasov",
+      "Nahuel Alexander Espindola",
+      "Abel Mendoza"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Dzmitry Asanau",
+      "Lamont Roach Jr.",
+      "Sam Noakes",
+      "Jordan White",
+      "Justin Pauldo",
+      "Andres Cortes",
+      "Reito Takahashi",
+      "Joe Cordina",
+      "Ricardo Nunez",
+      "Lazaro Alvarez",
+      "Albert Bell",
+      "Eridson Garcia",
+      "Taiga Imanaga",
+      "Lucas Bahdi",
+      "Michael Magnesi"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Joe Cordina",
+      "Sam Noakes",
+      "Joshua Pagan",
+      "Corey Marksman",
+      "Eridson Garcia",
+      "Alan Abel Chaves",
+      "Reito Takahashi",
+      "Albert Bell",
+      "Andres Cortes",
+      "Justin Pauldo",
+      "Rene Tellez Giron",
+      "Mark Magsayo",
+      "Mitchell Smith",
+      "Cameron Vuong",
+      "Orlando Gonzalez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "junior-lightweight",
+   "name": "Junior Lightweight",
+   "weight": "130 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "IBF",
+      "WBC",
+      "WBO"
+     ],
+     "name": "O'Shaquie Foster"
+    },
+    {
+     "bodies": [
+      "WBA"
+     ],
+     "name": "Anthony Cacace"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      "Sultan Zaurbek",
+      null,
+      "Henry Lebron",
+      "Hayato Tsutsumi",
+      "Royston Barney-Smith",
+      "Emanuel Navarrete",
+      "Masanori Rikiishi",
+      "Eduardo Nunez",
+      "Jackson Jon England",
+      "Josh Padley",
+      "Mauricio Lara",
+      "Luis Alberto Lopez",
+      "Moussa Gholam",
+      "Tsendbaatar Erdenebat",
+      "Yamato Hata"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Moussa Gholam",
+      "Hayato Tsutsumi",
+      "Masanori Rikiishi",
+      "Liam Wilson",
+      "Josh Padley",
+      "Victor Pasillas",
+      "Kaipo Gallegos",
+      "Kenichi Ogawa",
+      "Otar Eranosyan",
+      "Deonte Brown",
+      "Yevgeniy Pavlov",
+      "Yamato Hata",
+      "Nick Ball",
+      "Henry Lebron",
+      "Sofiane Oumiha"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Emanuel Navarrete",
+      "Khalil El Hadri",
+      "Raymond Ford",
+      "Yamato Hata",
+      "Jazza Dickens",
+      "Eduardo Nunez",
+      "Muhammadkhuja Yaqubov",
+      "Hayato Tsutsumi",
+      "Kenichi Ogawa",
+      "Charly Suarez",
+      "Tsendbaatar Erdenebat",
+      "Mauricio Lara",
+      "Sultan Zaurbek",
+      "Henry Lebron",
+      "Keisuke Matsumoto"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Charly Suarez",
+      "Liam Wilson",
+      "Kenichi Ogawa",
+      "Emanuel Navarrete",
+      "Royston Barney-Smith",
+      "Henry Lebron",
+      "Raymond Ford",
+      "Alberto Mora",
+      "Pete Apolinar",
+      "Jong Seon Kang",
+      "Luis Alberto Lopez",
+      "Hayato Tsutsumi",
+      "Jan Paul Rivera-Pizarro",
+      "Ayrton Osmar Gimenez",
+      "Eduardo Nunez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "featherweight",
+   "name": "Featherweight",
+   "weight": "126 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "IBF"
+     ],
+     "name": "Angelo Leo"
+    },
+    {
+     "bodies": [
+      "WBC"
+     ],
+     "name": "Bruce Carrington"
+    },
+    {
+     "bodies": [
+      "WBO",
+      "WBA"
+     ],
+     "name": "Rafael Espinoza"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      null,
+      "Omar Trinidad",
+      "Luis Reynaldo Nunez",
+      "Toshiki Shimomachi",
+      "Shabaz Masoud",
+      "Liam Davies",
+      "Mikito Nakano",
+      "Albert Gonzalez",
+      "Cristobal Lorente",
+      "Lienard Sarcon",
+      "Carl Jammes Martin",
+      "Lorenzo Parra",
+      "Yan Carlos Santana",
+      "Kevin Walsh",
+      "Kyosuke Okamoto"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Mirco Cuello",
+      "Tomoki Kameda",
+      "Brandon Figueroa",
+      "Mikito Nakano",
+      "Ivan Chirkov",
+      "Adrian Maximiliano Robledo",
+      "Luis Reynaldo Nunez",
+      "Reito Tsutsumi",
+      "Omar Trinidad",
+      "Jan Paul Rivera-Pizarro",
+      "Vsevolod Shumkov",
+      "Jonathan Cabrera Sanchez",
+      "Shabaz Masoud",
+      "Rhys Edwards",
+      "Ryota Muto"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Cristobal Lorente",
+      "Sebastian Hernandez Reyes",
+      "Albert Gonzalez",
+      "Liam Davies",
+      "Omar Trinidad",
+      "Alan David Picasso",
+      "Mikito Nakano",
+      "Toshiki Shimomachi",
+      "Brandon Mosqueda",
+      "Shabaz Masoud",
+      "John Riel Casimero",
+      "Marlon Tapales",
+      "Kevin Walsh",
+      "Yan Carlos Santana",
+      "Rene Palacios"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Lorenzo Parra",
+      "Liam Davies",
+      "Ryota Muto",
+      "Mikito Nakano",
+      "Albert Gonzalez",
+      "Toshiki Shimomachi",
+      "Yan Carlos Santana",
+      "Omar Trinidad",
+      "Sebastian Hernandez Reyes",
+      "Nick Ball",
+      "Angel Talavera Carrillo",
+      "Mateus Heita",
+      "Felix Parrilla",
+      "Brandon Mosqueda",
+      "Cristobal Lorente"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "junior-featherweight",
+   "name": "Junior Featherweight",
+   "weight": "122 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "Undisputed"
+     ],
+     "name": "Naoya Inoue"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      null,
+      null,
+      "Bryan Mercado Vazquez",
+      "Murodjon Akhmadaliev",
+      "Junto Nakatani",
+      "Ryosuke Nishida",
+      "Yoshiki Takei",
+      "Mukhammad Shekhov",
+      "Kenneth Llover",
+      "Ramon Cardenas",
+      "John Riel Casimero",
+      "Jose 'Tito' Sanchez",
+      "Mirazizbek Mirzakhalilov",
+      "Francesco De Rosa",
+      "Jun Ikegawa"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Mukhammad Shekhov",
+      "Ramon Cardenas",
+      "Murodjon Akhmadaliev",
+      "Victor Santillan",
+      "Junto Nakatani",
+      "Toshiki Shimomachi",
+      "Angel Barrientes",
+      "Kevin Gonzalez",
+      "Joe McGrail",
+      "Alex Vallecillo",
+      "Yerny Betancourt",
+      "Yukinori Oguni",
+      "Kevin Ayala",
+      "Jose 'Tito' Sanchez",
+      "Arturo Cardenas"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Junto Nakatani",
+      "Ramon Cardenas",
+      "Murodjon Akhmadaliev",
+      "Ryosuke Nishida",
+      "Kazuki Nakajima",
+      "Carl Jammes Martin",
+      "Fillipus Nghitumbwa",
+      "Jun Ikegawa",
+      "Arturo Cardenas",
+      "Mukhammad Shekhov",
+      "Jose 'Tito' Sanchez",
+      "Toshiya Ishii",
+      "Jose Ramirez Maciel",
+      "Yerny Betancourt",
+      "Alex Santisima Jr."
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Carl Jammes Martin",
+      "Junto Nakatani",
+      "Ramon Cardenas",
+      "John Riel Casimero",
+      "Mukhammad Shekhov",
+      "Shabaz Masoud",
+      "Gabriel Santisima",
+      "Murodjon Akhmadaliev",
+      "Alex Santisima Jr.",
+      "Fillipus Nghitumbwa",
+      "Jose 'Tito' Sanchez",
+      "Jorge Ascanio Martinez",
+      "Tyrone Buttigieg",
+      "Alex Vallecillo",
+      "Angel Barrientes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bantamweight",
+   "name": "Bantamweight",
+   "weight": "118 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "IBF"
+     ],
+     "name": "Jose Salas Reyes"
+    },
+    {
+     "bodies": [
+      "WBA"
+     ],
+     "name": "Jesse Rodriguez"
+    },
+    {
+     "bodies": [
+      "WBC"
+     ],
+     "name": "Takuma Inoue"
+    },
+    {
+     "bodies": [
+      "WBO"
+     ],
+     "name": "Christian Medina"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      "Michael Angeletti",
+      null,
+      "Tenshin Nasukawa",
+      "Jason Moloney",
+      "Andrew Cain",
+      "Kazuto Ioka",
+      "Yuta Sakai",
+      "Dominique Crowder",
+      "Emmanuel Rodriguez",
+      "Landi Ngxeke",
+      "Sento Ito",
+      "Reymart Gaballo",
+      "Keita Nakayama",
+      "Rex Tso",
+      "Ayumu Sano"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Tenshin Nasukawa",
+      "Jason Moloney",
+      "Seiya Tsutsumi",
+      "Nonito Donaire",
+      "Jordan Orozco Hernandez",
+      "Daigo Higa",
+      "Yuta Sakai",
+      "Yoshiki Takei",
+      "Andrey Bonilla",
+      "Antonio Vargas",
+      "Kazuto Ioka",
+      "Katsuma Akitsugi",
+      "Junior Andres Narvaes",
+      "Yonnaiquer Rondon",
+      "Andres Teran"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Andrew Cain",
+      "Jason Moloney",
+      "Tenshin Nasukawa",
+      "Juan Francisco Estrada",
+      "Alejandro Jair Gonzalez",
+      "Michael Angeletti",
+      "Kazuto Ioka",
+      "Andrey Bonilla",
+      "Antonio Vargas",
+      "Jose Calderon Cervantes",
+      "Emmanuel Rodriguez",
+      "Jeyvier Cintron",
+      "Daigo Higa",
+      "Katsuma Akitsugi",
+      "Charlton Malajika"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Yoshiki Takei",
+      "Jason Moloney",
+      "Andrew Cain",
+      "Tenshin Nasukawa",
+      "Rubens Diego Dos Santos",
+      "Katsuma Akitsugi",
+      "Sento Ito",
+      "Jordy Cardona Adames",
+      "Jordan Orozco Hernandez",
+      "Emmanuel Rodriguez",
+      "Michael Angeletti",
+      "Julio Cabrera",
+      "Alejandro Jair Gonzalez",
+      "Jonathan Kasheeta",
+      "Daigo Higa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "junior-bantamweight",
+   "name": "Junior Bantamweight",
+   "weight": "115 lbs",
+   "updated": "3 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "IBF"
+     ],
+     "name": "Andrew Moloney"
+    },
+    {
+     "bodies": [
+      "WBA"
+     ],
+     "name": "David Jimenez"
+    },
+    {
+     "bodies": [
+      "WBC"
+     ],
+     "name": "Ricardo Malajika"
+    },
+    {
+     "bodies": [
+      "WBO"
+     ],
+     "name": "Kenshiro Teraji"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "30 Nov",
+     "fighters": [
+      "Sikho Nqothole",
+      null,
+      "Angel Ayala",
+      "Kyosuke Takami",
+      "Ryusei Kawaura",
+      "Kenta Nakagawa",
+      "Ryang Ho Han",
+      "Rene Calixto Bibiano",
+      "Theophilous Kpakpo Allotey",
+      "Jack Turner",
+      "Phumelele Cafu",
+      "Charlie Edwards",
+      "Hayate Hanada",
+      "Ari Bonilla",
+      "John Ramirez"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "John Ramirez",
+      "Tomoya Tsuboi",
+      "Ryusei Kawaura",
+      "Jack Turner",
+      "Seigo Yuri Akui",
+      "Taku Kuwahara",
+      "Andres Gregorio",
+      "Theophilous Kpakpo Allotey",
+      "Ari Bonilla",
+      "Olajuwon Acosta",
+      "Fernando Martinez",
+      "Yoel Finol",
+      "Rene Calixto Bibiano",
+      "Francisco Mendivil Perez",
+      "Michael Abban"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Angel Ayala",
+      "Tomoya Tsuboi",
+      "Gohan Rodriguez",
+      "Pedro Guevara",
+      "Yahir Frank",
+      "Willibaldo Garcia",
+      "Sikho Nqothole",
+      "John Ramirez",
+      "Israel Gonzalez",
+      "Ryusei Kawaura",
+      "Theophilous Kpakpo Allotey",
+      "Ari Bonilla",
+      "Phumelele Cafu",
+      "Namchai Dilokpraphuek",
+      "Ryang Ho Han"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Ryusei Kawaura",
+      "Tomoya Tsuboi",
+      "Olajuwon Acosta",
+      "John Ramirez",
+      "Kenta Nakagawa",
+      "Jassiel Ramon Amador Gamez",
+      "Sikho Nqothole",
+      "Angel Ayala",
+      "Israel Gonzalez",
+      "Pedro Guevara",
+      "Theophilous Kpakpo Allotey",
+      "Jack Turner",
+      "Brandon Gael Rodriguez Hernandez",
+      "Yahir Frank",
+      "Michael Abban"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flyweight",
+   "name": "Flyweight",
+   "weight": "112 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "WBA",
+      "WBC"
+     ],
+     "name": "Sergio Mendoza"
+    },
+    {
+     "bodies": [
+      "IBF"
+     ],
+     "name": "Masamichi Yabuki"
+    },
+    {
+     "bodies": [
+      "WBO"
+     ],
+     "name": "Anthony Olascuaga"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      "Miel Fajardo",
+      null,
+      "Kosuke Tomioka",
+      "Joselito Velazquez",
+      "Arvin Jhon Paciones",
+      "Ryoma Morimoto",
+      "Yuberjen Martinez",
+      "Rene Calixto Bibiano",
+      "Kyosuke Takami",
+      "Nkosingiphile Sibisi",
+      "Shogo Tanaka",
+      "Leonard Pores III",
+      "Anthony Johns",
+      "Ryo Mandokoro",
+      "Ayumu Hanada"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      "Kyosuke Takami",
+      "Jonathan Gonzalez",
+      "Samuel Carmona",
+      "Jean Carlos Vargas",
+      "Yuberjen Martinez",
+      "Ricardo Sandoval",
+      "Kosuke Tomioka",
+      "Yankiel Rivera",
+      "Enkhmandakh Kharkhuu",
+      "Joel Agustin Contreras",
+      "Yoali Mejia Mosqueda",
+      "David Alonso Sanchez Estralla",
+      "Hamza Uddin",
+      "Geremy Vera",
+      "Joselito Velazquez"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Francisco Rodriguez Jr.",
+      "Thananchai Charunphak",
+      "Yoali Mejia Mosqueda",
+      "Ricardo Sandoval",
+      "Joselito Velazquez",
+      "Angelino Cordova",
+      "Kyosuke Takami",
+      "Ndabezinhle Phiri",
+      "Samuel Carmona",
+      "Arvin Jhon Paciones",
+      "Andy Dominguez",
+      "Jesse Espinas",
+      "Rene Calixto Bibiano",
+      "Damian Arce",
+      "Shogo Tanaka"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Yoali Mejia Mosqueda",
+      "Yuberjen Martinez",
+      "Kosuke Tomioka",
+      "Joselito Velazquez",
+      "Arvin Jhon Paciones",
+      "Kyosuke Takami",
+      "Tobias Jeremias Reyes",
+      "Fillemon Nghutenanye",
+      "Rene Calixto Bibiano",
+      "Shogo Tanaka",
+      "Andy Dominguez",
+      "Anthony Johns",
+      "Brandon Daord",
+      "Ricardo Sandoval",
+      "Jose Luis Russell Regalado"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "junior-flyweight",
+   "name": "Junior Flyweight",
+   "weight": "108 lbs",
+   "updated": "3 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "WBA",
+      "WBO"
+     ],
+     "name": "Rene Santiago"
+    },
+    {
+     "bodies": [
+      "IBF"
+     ],
+     "name": "Thanongsak Simsri"
+    },
+    {
+     "bodies": [
+      "WBC"
+     ],
+     "name": "Shokichi Iwata"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "30 Nov",
+     "fighters": [
+      "Regie Suganob",
+      null,
+      "Erick Rosa",
+      "Siseko Teyisi",
+      "Yuga Ozaki",
+      "Aaron de la Cruz Escobedo",
+      "Arvin Magramo",
+      "Raito Kataoka",
+      "Shane Gentallan",
+      "Masataka Taniguchi",
+      "Terry Washington",
+      "Thammanoon Niyomtrong",
+      "Jayson Vayson",
+      "Daniel Valladares",
+      "Akizumi Nagashima"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "31 Oct",
+     "fighters": [
+      null,
+      "Erick Rosa",
+      "Aaron de la Cruz Escobedo",
+      "Ronald Chacon",
+      "Carlos Canizales",
+      "Jairo Noriega",
+      "Azael Villar",
+      "Rodrigo Ramirez",
+      "Raito Kataoka",
+      "Jeifry Juan",
+      "Masataka Taniguchi",
+      "Terry Washington",
+      "Siseko Teyisi",
+      "Tayvien Alpough",
+      "Sanzhar Tashkenbay"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Thammanoon Niyomtrong",
+      "Arvin Magramo",
+      "Regie Suganob",
+      "Erick Rosa",
+      "Aaron de la Cruz Escobedo",
+      "Erik Badillo",
+      "Yuga Ozaki",
+      "Daniel Valladares",
+      "Masataka Taniguchi",
+      "Terry Washington",
+      "Jayson Vayson",
+      "David Alonso Sanchez Estralla",
+      "Siseko Teyisi",
+      "Raito Kataoka",
+      "Azael Villar"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Regie Suganob",
+      "Yuga Ozaki",
+      "Daniel Valladares",
+      "Jesse Espinas",
+      "Erik Badillo",
+      "Masataka Taniguchi",
+      "Arvin Magramo",
+      "Terry Washington",
+      "Azael Villar",
+      "Edwin Cano Hernandez",
+      "Gerardo Sanchez",
+      "Aaron de la Cruz Escobedo",
+      "Thammanoon Niyomtrong",
+      "Siseko Teyisi",
+      "Mark Vicelles"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strawweight",
+   "name": "Strawweight",
+   "weight": "105 lbs",
+   "updated": "1 Dec",
+   "holders": [
+    {
+     "bodies": [
+      "IBF"
+     ],
+     "name": "Pedro Taduran"
+    },
+    {
+     "bodies": [
+      "WBA"
+     ],
+     "name": "Oscar Collazo"
+    },
+    {
+     "bodies": [
+      "WBC"
+     ],
+     "name": "Siyakholwa Kuse"
+    },
+    {
+     "bodies": [
+      "WBO"
+     ],
+     "name": "Ryusei Matsumoto"
+    }
+   ],
+   "lists": [
+    {
+     "body": "IBF",
+     "updated": "31 Oct",
+     "fighters": [
+      "Dianxing Zhu",
+      null,
+      "Aaron de la Cruz Escobedo",
+      "Brandon Moreno",
+      "Christian Balunan",
+      "Melvin Jerusalem",
+      "Ian Abne",
+      "Katsuki Mori",
+      "Vic Saludar",
+      "Takero Kitano",
+      "Joseph Sumabong",
+      "Masatora Okada",
+      "Joey Canoy",
+      "Yoshi Sugiura",
+      "Ryuta Tokoro"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "30 Nov",
+     "fighters": [
+      null,
+      "Vic Saludar",
+      "Dianxing Zhu",
+      "Katsuki Mori",
+      "Joseph Sumabong",
+      "Joey Canoy",
+      "Jayson Vayson",
+      "Wilfredo Mendez",
+      "Issa Sakata",
+      "Yoshi Sugiura",
+      "Takero Kitano",
+      "Edmond Khudoyan",
+      "Zyvyr John Medecilo",
+      "Mpendulo Msimanga",
+      "Beaven Sibanda"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Melvin Jerusalem",
+      "Joey Canoy",
+      "Beaven Sibanda",
+      "Joseph Sumabong",
+      "Dianxing Zhu",
+      "Junior Zarate",
+      "Vic Saludar",
+      "Takero Kitano",
+      "Shane Gentallan",
+      "Yuni Takada",
+      "Russell Acosta Silveira",
+      "Katsuki Mori",
+      "Ian Abne",
+      "Pedro Villegas",
+      "Andre Rodriguez Rayon"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "28 Oct",
+     "fighters": [
+      "Vic Saludar",
+      "Melvin Jerusalem",
+      "Ronald Chacon",
+      "Dianxing Zhu",
+      "Joseph Sumabong",
+      "Joey Canoy",
+      "Samuel Salva",
+      "Junior Zarate",
+      "Russell Acosta Silveira",
+      "Katsuki Mori",
+      "Yoshi Sugiura",
+      "Jayson Vayson",
+      "Takero Kitano",
+      "Beaven Sibanda",
+      "Angelo Hapin"
+     ]
+    }
+   ]
+  }
+ ]
+}

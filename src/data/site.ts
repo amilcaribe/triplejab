@@ -9,6 +9,13 @@ export const SITE = {
     'Boxing news, fight breakdowns, video and podcasts from across the sport, plus gear guides for boxers.',
 };
 
+/**
+ * Google AdSense publisher ID, e.g. 'ca-pub-1234567890123456'.
+ * Leave empty until AdSense approves the site; ads and ads.txt switch on automatically once it is set.
+ * Ads only load on gear guide pages (original content), never on the news listings.
+ */
+export const ADSENSE_CLIENT = '';
+
 export const NAV = [
   { label: 'The Wire', href: '/' },
   { label: 'Articles', href: '/articles' },

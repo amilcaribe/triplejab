@@ -1,0 +1,28 @@
+---
+import type { FeedItem } from '../data/types';
+import RelTime from './RelTime.astro';
+interface Props { item: FeedItem; variant?: 'card' | 'row' }
+const { item, variant = 'card' } = Astro.props;
+---
+{variant === 'row' ? (
+  <a href={item.url} target="_blank" rel="noopener noreferrer" class="group block py-3.5">
+    <p class="label">{item.source} · <RelTime iso={item.publishedAt} /></p>
+    <h3 class="mt-1 text-[15px] font-semibold leading-snug group-hover:underline underline-offset-2">{item.title}</h3>
+  </a>
+) : (
+  <a href={item.url} target="_blank" rel="noopener noreferrer" class="group flex h-full flex-col overflow-hidden rounded-2xl bg-mist transition hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)]">
+    {item.image ? (
+      <img src={item.image} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="aspect-[16/9] w-full object-cover bg-line/40" />
+    ) : (
+      <div class="flex aspect-[16/9] w-full items-end bg-gradient-to-br from-[#e8e8ed] to-[#d2d2d7] p-4">
+        <span class="text-lg font-bold tracking-tight text-ink/70">{item.source}</span>
+      </div>
+    )}
+    <div class="flex flex-1 flex-col p-5">
+      <p class="label">{item.source}</p>
+      <h3 class="mt-1.5 text-[17px] font-semibold leading-snug">{item.title}</h3>
+      {item.summary && <p class="mt-2 line-clamp-2 text-sm leading-6 text-muted">{item.summary}</p>}
+      <p class="mt-auto pt-4 text-xs text-muted"><RelTime iso={item.publishedAt} /> · Read on {item.source} ↗</p>
+    </div>
+  </a>
+)}

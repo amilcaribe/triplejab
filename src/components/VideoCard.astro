@@ -1,0 +1,19 @@
+---
+import type { FeedItem } from '../data/types';
+import RelTime from './RelTime.astro';
+import 'lite-youtube-embed/src/lite-yt-embed.css';
+interface Props { item: FeedItem; class?: string }
+const { item, class: cls = '' } = Astro.props;
+---
+<article class:list={['flex flex-col', cls]}>
+  <div class="overflow-hidden rounded-2xl bg-black">
+    <lite-youtube videoid={item.videoId} playlabel={`Play: ${item.title}`} style={`background-image:url('${item.thumbnail}')`}></lite-youtube>
+  </div>
+  <p class="label mt-3">{item.source} · <RelTime iso={item.publishedAt} /></p>
+  <h3 class="mt-1 line-clamp-2 text-[15px] font-semibold leading-snug">
+    <a href={item.url} target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-2">{item.title}</a>
+  </h3>
+</article>
+<script>
+  import 'lite-youtube-embed';
+</script>

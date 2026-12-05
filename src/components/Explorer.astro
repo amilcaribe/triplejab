@@ -1,0 +1,121 @@
+---
+/**
+ * Searchable, filterable list of feed items (client-side, no framework).
+ * Format tabs are shown only when `formats` has more than one entry.
+ */
+import type { FeedItem, FeedType } from '../data/types';
+import { TAGS } from '../data/types';
+import ArticleCard from './ArticleCard.astro';
+import VideoCard from './VideoCard.astro';
+import AudioCard from './AudioCard.astro';
+
+interface Props {
+  items: FeedItem[];
+  formats?: FeedType[];
+  pageSize?: number;
+  id?: string;
+}
+const { items, formats = ['article', 'video', 'audio'], pageSize = 24, id = 'explorer' } = Astro.props;
+const FORMAT_LABEL: Record<FeedType, string> = { article: 'Articles', video: 'Video', audio: 'Audio' };
+const showFormats = formats.length > 1;
+---
+<div class="tj-explorer" id={id} data-page-size={pageSize}>
+  <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+    <div class="flex flex-wrap gap-2" role="group" aria-label="Filter">
+      {showFormats && (
+        <>
+          <button type="button" data-format="all" aria-pressed="true" class="tj-chip">All formats</button>
+          {formats.map((f) => <button type="button" data-format={f} aria-pressed="false" class="tj-chip">{FORMAT_LABEL[f]}</button>)}
+          <span class="mx-1 hidden w-px self-stretch bg-line md:block" aria-hidden="true"></span>
+        </>
+      )}
+      {TAGS.map((t, i) => (
+        <button type="button" data-tag={t} aria-pressed={i === 0 ? 'true' : 'false'} class="tj-chip">{t === 'All' && showFormats ? 'All topics' : t}</button>
+      ))}
+    </div>
+    <label class="relative block md:w-72">
+      <span class="sr-only">Search</span>
+      <svg class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-muted" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" data-search placeholder="Search fighters, fights, sources…"
+        class="w-full rounded-full bg-mist py-2.5 pl-10 pr-4 text-sm outline-none ring-1 ring-transparent focus:ring-ink/20" />
+    </label>
+  </div>
+
+  <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-grid>
+    {items.map((item) => (
+      <div data-item data-type={item.type} data-tag={item.tag}
+        data-text={`${item.title} ${item.source} ${item.summary}`.toLowerCase()}>
+        {item.type === 'article' && <ArticleCard item={item} />}
+        {item.type === 'video' && <VideoCard item={item} />}
+        {item.type === 'audio' && <AudioCard item={item} />}
+      </div>
+    ))}
+  </div>
+
+  <p data-empty class="hidden py-16 text-center text-muted">
+    {items.length === 0 ? 'New stories are on the way. Check back shortly.' : 'Nothing matches that search yet.'}
+  </p>
+  <div class="mt-10 text-center">
+    <button type="button" data-more class="btn-ghost hidden">Show more</button>
+  </div>
+</div>
+
+<style is:global>
+  .tj-chip {
+    border-radius: 9999px;
+    padding: 0.4rem 0.9rem;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-ink);
+    background: var(--color-mist);
+    transition: background 0.15s, color 0.15s;
+  }
+  .tj-chip:hover { background: #e8e8ed; }
+  .tj-chip[aria-pressed='true'] { background: #000; color: #fff; }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.tj-explorer').forEach((root) => {
+    const pageSize = Number(root.dataset.pageSize || 24);
+    const cards = Array.from(root.querySelectorAll<HTMLElement>('[data-item]'));
+    const search = root.querySelector<HTMLInputElement>('[data-search]')!;
+    const more = root.querySelector<HTMLButtonElement>('[data-more]')!;
+    const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+    let format = 'all';
+    let tag = 'All';
+    let limit = pageSize;
+
+    const press = (attr: string, value: string) =>
+      root.querySelectorAll<HTMLButtonElement>(`button[${attr}]`).forEach((b) =>
+        b.setAttribute('aria-pressed', String(b.getAttribute(attr) === value)),
+      );
+
+    const render = () => {
+      const q = search.value.trim().toLowerCase();
+      let shown = 0;
+      let matches = 0;
+      for (const c of cards) {
+        const ok =
+          (format === 'all' || c.dataset.type === format) &&
+          (tag === 'All' || c.dataset.tag === tag) &&
+          (!q || (c.dataset.text ?? '').includes(q));
+        if (ok) matches++;
+        const visible = ok && shown < limit;
+        if (visible) shown++;
+        c.hidden = !visible;
+      }
+      empty.classList.toggle('hidden', matches > 0);
+      more.classList.toggle('hidden', matches <= limit);
+    };
+
+    root.querySelectorAll<HTMLButtonElement>('button[data-format]').forEach((b) =>
+      b.addEventListener('click', () => { format = b.dataset.format!; limit = pageSize; press('data-format', format); render(); }),
+    );
+    root.querySelectorAll<HTMLButtonElement>('button[data-tag]').forEach((b) =>
+      b.addEventListener('click', () => { tag = b.dataset.tag!; limit = pageSize; press('data-tag', tag); render(); }),
+    );
+    search.addEventListener('input', () => { limit = pageSize; render(); });
+    more.addEventListener('click', () => { limit += pageSize; render(); });
+    render();
+  });
+</script>

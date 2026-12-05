@@ -1,0 +1,37 @@
+---
+import type { FeedItem } from '../data/types';
+import RelTime from './RelTime.astro';
+interface Props { item: FeedItem }
+const { item } = Astro.props;
+
+const fmtDuration = (d?: string) => {
+  if (!d) return '';
+  if (d.includes(':')) {
+    const p = d.split(':').map(Number);
+    const secs = p.reduce((a, b) => a * 60 + b, 0);
+    return `${Math.round(secs / 60)} min`;
+  }
+  const n = Number(d);
+  return Number.isFinite(n) ? `${Math.round(n / 60)} min` : '';
+};
+const dur = fmtDuration(item.duration);
+---
+<article class="flex h-full flex-col rounded-2xl bg-mist p-5">
+  <div class="flex gap-4">
+    {item.image ? (
+      <img src={item.image} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="size-16 shrink-0 rounded-xl object-cover" />
+    ) : (
+      <div class="grid size-16 shrink-0 place-items-center rounded-xl bg-black text-white" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a4 4 0 0 0-4 4v5a4 4 0 0 0 8 0V7a4 4 0 0 0-4-4Zm7 9a7 7 0 0 1-6 6.93V21h-2v-2.07A7 7 0 0 1 5 12h2a5 5 0 0 0 10 0h2Z"/></svg>
+      </div>
+    )}
+    <div class="min-w-0">
+      <p class="label truncate">{item.source}</p>
+      <h3 class="mt-1 line-clamp-2 text-[15px] font-semibold leading-snug">{item.title}</h3>
+      <p class="mt-1 text-xs text-muted"><RelTime iso={item.publishedAt} />{dur && ` · ${dur}`}</p>
+    </div>
+  </div>
+  <audio controls preload="none" class="mt-4 w-full" src={item.audioUrl}>
+    <a href={item.audioUrl}>Download episode</a>
+  </audio>
+</article>

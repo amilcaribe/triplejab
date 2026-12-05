@@ -1,0 +1,7 @@
+---
+interface Props { iso: string; class?: string }
+const { iso, class: cls = '' } = Astro.props;
+const d = new Date(iso);
+const fallback = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+---
+<time datetime={iso} data-reltime class={cls}>{fallback}</time>

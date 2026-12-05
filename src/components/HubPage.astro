@@ -1,0 +1,25 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Explorer from './Explorer.astro';
+import GearRail from './GearRail.astro';
+import type { FeedItem, FeedType } from '../data/types';
+interface Props {
+  title: string;
+  kicker: string;
+  intro: string;
+  items: FeedItem[];
+  format: FeedType;
+}
+const { title, kicker, intro, items, format } = Astro.props;
+---
+<Layout title={title} description={intro}>
+  <section class="mx-auto max-w-7xl px-5 pt-12 md:pt-16">
+    <p class="label">{kicker}</p>
+    <h1 class="mt-2 text-4xl font-bold tracking-tight md:text-6xl">{title}</h1>
+    <p class="mt-3 max-w-2xl text-lg leading-7 text-muted">{intro}</p>
+    <div class="mt-10">
+      <Explorer items={items} formats={[format]} id={`${format}-explorer`} pageSize={format === 'audio' ? 12 : 24} />
+    </div>
+  </section>
+  <div class="mt-20"><GearRail /></div>
+</Layout>

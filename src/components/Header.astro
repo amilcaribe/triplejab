@@ -1,0 +1,45 @@
+---
+import { NAV, SITE } from '../data/site';
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+---
+<header class="sticky top-0 z-50 bg-black">
+  <div class="mx-auto flex h-14 max-w-7xl items-center gap-6 px-5">
+    <a href="/" class="shrink-0 text-[17px] font-extrabold tracking-tight text-white" aria-label="TripleJab home">
+      TRIPLE<span class="text-white/60">JAB</span>
+    </a>
+    <nav class="hidden flex-1 items-center gap-1 md:flex" aria-label="Main">
+      {NAV.map((n) => (
+        <a
+          href={n.href}
+          class:list={[
+            'rounded-full px-3 py-1.5 text-[13px] transition',
+            isActive(n.href) ? 'bg-white/15 text-white' : 'text-white/70 hover:text-white',
+          ]}
+          aria-current={isActive(n.href) ? 'page' : undefined}
+        >{n.label}</a>
+      ))}
+    </nav>
+    <a
+      href={SITE.shop}
+      class="ml-auto hidden rounded-full bg-white px-4 py-1.5 text-[13px] font-semibold text-black transition hover:bg-white/85 md:inline-flex"
+    >Shop Gear ↗</a>
+    <button id="menu-btn" class="ml-auto text-white md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobile-nav" class="hidden border-t border-white/10 px-5 pb-4 md:hidden" aria-label="Mobile">
+    {NAV.map((n) => (
+      <a href={n.href} class:list={['block py-2.5 text-[15px]', isActive(n.href) ? 'text-white' : 'text-white/70']}>{n.label}</a>
+    ))}
+    <a href={SITE.shop} class="mt-2 inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-black">Shop Gear ↗</a>
+  </nav>
+</header>
+<script>
+  const btn = document.getElementById('menu-btn');
+  const nav = document.getElementById('mobile-nav');
+  btn?.addEventListener('click', () => {
+    const open = nav?.classList.toggle('hidden') === false;
+    btn.setAttribute('aria-expanded', String(open));
+  });
+</script>

@@ -5,7 +5,7 @@ Boxing news, video and podcast directory built with Astro 5 and Tailwind CSS v4.
 ## How it works
 
 - `src/data/sources.json` lists every article, YouTube and podcast feed.
-- `scripts/fetch-feeds.ts` downloads them all and writes `src/data/feed-cache.json`. It runs automatically before every build (`prebuild`) and every 4 hours via GitHub Actions (`.github/workflows/refresh-feeds.yml`). A feed that fails only logs a warning and keeps its last saved items.
+- `scripts/fetch-feeds.ts` downloads them all and writes `src/data/feed-cache.json`. It runs automatically before every build (`prebuild`) and every 10 minutes via GitHub Actions (`.github/workflows/refresh-feeds.yml`). A feed that fails only logs a warning and keeps its last saved items.
 - The site is fully static: `npm run build` outputs to `dist/`.
 
 ## Editing content

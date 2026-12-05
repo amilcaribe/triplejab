@@ -1,0 +1,26 @@
+{
+  "articles": [
+    {"name": "BoxingScene", "url": "https://www.boxingscene.com/feed", "tag": "Fight News"},
+    {"name": "Boxing News", "url": "https://www.boxingnewsonline.net/feed/", "tag": "International"},
+    {"name": "ESPN Boxing", "url": "https://www.espn.com/espn/rss/boxing/news", "tag": "Fight News"},
+    {"name": "Boxing News 24", "url": "https://www.boxingnews24.com/feed/", "tag": "Fight News"},
+    {"name": "Boxing Social", "url": "https://boxing-social.com/feed/", "tag": "International"},
+    {"name": "Fightnews", "url": "https://fightnews.com/feed", "tag": "Fight News"},
+    {"name": "Big Fight Weekend", "url": "https://bigfightweekend.com/feed/", "tag": "Fight News"},
+    {"name": "CBS Sports Boxing", "url": "https://www.cbssports.com/rss/headlines/boxing", "tag": "Fight News"},
+    {"name": "Sky Sports Boxing", "url": "https://www.skysports.com/rss/12183", "tag": "International"}
+  ],
+  "videos": [
+    {"name": "Maestro", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIz98JD0gst0PY20u8DcMcA", "handleUrl": "https://www.youtube.com/@Maestroa", "tag": "Technical"},
+    {"name": "Blue Blood Sports TV", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8yqK7LlTAhSICDXlkSpANg", "handleUrl": "https://www.youtube.com/@bluebloodsportstv9175", "tag": "Fight News"},
+    {"name": "BoxingWave", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCK0fEBrEuhNQmeHMuXZuB4w", "handleUrl": "https://www.youtube.com/@BoxingWave", "tag": "Fight News"},
+    {"name": "talkSPORT Boxing", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVIoIHQIuIL5_ec2W3C9BAw", "handleUrl": "https://www.youtube.com/@talkSPORTBoxing", "tag": "International"},
+    {"name": "Pro Boxing Fans", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCh-tgR7B-1jXvMZOE7ebiQ", "handleUrl": "https://www.youtube.com/@ProBoxingFans", "tag": "Fight News"},
+    {"name": "Punchlines (Maestro A)", "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLI_Yj2QhgsKeNl_sscFSb64Dw6Rd5uub7", "tag": "Technical"},
+    {"name": "The Ring Podcast", "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLGihrTFnFlJ75eJggai69Bn5RROSJsSNT", "tag": "Fight News"}
+  ],
+  "podcasts": [
+    {"name": "Boxing with Mannix and Mora", "url": "https://feeds.megaphone.fm/GEMINIMEDIA8912957151", "tag": "Fight News"},
+    {"name": "Maestro A Boxing", "url": "https://anchor.fm/s/4ded5740/podcast/rss", "tag": "Technical"}
+  ]
+}

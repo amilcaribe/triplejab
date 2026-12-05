@@ -53,8 +53,12 @@ jobs:
             echo "No new content"
           else
             git commit -m "chore: refresh feed cache"
-            git pull --rebase --autostash || true
-            git push
+            # A code push can land while this run is fetching; if so, replay our (newer) cache on top.
+            for attempt in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push && break
+              git rebase --abort 2>/dev/null || true
+              sleep 3
+            done
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 

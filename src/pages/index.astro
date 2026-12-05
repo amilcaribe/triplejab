@@ -1,0 +1,111 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import VideoCard from '../components/VideoCard.astro';
+import AudioCard from '../components/AudioCard.astro';
+import GearRail from '../components/GearRail.astro';
+import Newsletter from '../components/Newsletter.astro';
+import Explorer from '../components/Explorer.astro';
+import RelTime from '../components/RelTime.astro';
+import { FEATURED, articles, videos, audio, items } from '../data/site';
+
+// Lead story: your pinned breakdown if set, otherwise the newest article (preferring one with an image).
+const leadArticle = FEATURED ? null : (articles.slice(0, 6).find((a) => a.image) ?? articles[0]);
+const headlines = articles.filter((a) => a !== leadArticle).slice(0, 8);
+const watch = videos.slice(0, 10);
+const listen = audio.slice(0, 4);
+---
+<Layout>
+  <!-- Lead + Top Headlines -->
+  <section class="mx-auto max-w-7xl px-5 pt-8 md:pt-12">
+    <div class="grid gap-10 lg:grid-cols-[1.6fr_1fr]">
+      <div>
+        {FEATURED ? (
+          <a href={FEATURED.url} class="group block">
+            {FEATURED.image && <img src={FEATURED.image} alt="" class="aspect-[16/9] w-full rounded-3xl object-cover" />}
+            <p class="label mt-5">{FEATURED.label ?? 'Featured Breakdown'}</p>
+            <h1 class="mt-2 text-3xl font-bold leading-tight tracking-tight md:text-5xl group-hover:underline underline-offset-4 decoration-2">{FEATURED.title}</h1>
+            <p class="mt-3 max-w-2xl text-lg leading-7 text-muted">{FEATURED.summary}</p>
+          </a>
+        ) : leadArticle ? (
+          <a href={leadArticle.url} target="_blank" rel="noopener noreferrer" class="group block">
+            {leadArticle.image ? (
+              <img src={leadArticle.image} alt="" referrerpolicy="no-referrer" class="aspect-[16/9] w-full rounded-3xl bg-mist object-cover" />
+            ) : (
+              <div class="flex aspect-[16/9] w-full items-end rounded-3xl bg-black p-8">
+                <span class="text-4xl font-extrabold tracking-tight text-white/90">The Wire</span>
+              </div>
+            )}
+            <p class="label mt-5">Top Story · {leadArticle.source} · <RelTime iso={leadArticle.publishedAt} /></p>
+            <h1 class="mt-2 text-3xl font-bold leading-tight tracking-tight md:text-[44px] md:leading-[1.1] group-hover:underline underline-offset-4 decoration-2">{leadArticle.title}</h1>
+            {leadArticle.summary && <p class="mt-3 max-w-2xl text-lg leading-7 text-muted">{leadArticle.summary}</p>}
+          </a>
+        ) : (
+          <div class="rounded-3xl bg-black px-8 py-16 text-white">
+            <p class="label !text-white/60">The Wire</p>
+            <h1 class="mt-2 text-4xl font-bold tracking-tight md:text-5xl">Boxing, all in one place.</h1>
+            <p class="mt-3 max-w-xl text-lg text-white/70">News, fight film and podcasts from across the sport. Updated every four hours.</p>
+          </div>
+        )}
+      </div>
+
+      <aside aria-labelledby="top-headlines">
+        <h2 id="top-headlines" class="text-lg font-bold tracking-tight">Top Headlines</h2>
+        {headlines.length > 0 ? (
+          <ol class="mt-2 divide-y divide-line">
+            {headlines.map((h) => <li><ArticleCard item={h} variant="row" /></li>)}
+          </ol>
+        ) : (
+          <p class="mt-3 text-sm text-muted">Headlines will appear here after the next update.</p>
+        )}
+        <a href="/articles" class="mt-4 inline-block text-sm font-medium hover:underline underline-offset-2">All articles →</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Watch -->
+  {watch.length > 0 && (
+    <section class="mt-20" aria-labelledby="watch">
+      <div class="mx-auto max-w-7xl px-5">
+        <div class="flex items-end justify-between">
+          <div>
+            <p class="label">Video</p>
+            <h2 id="watch" class="section-title mt-1">Watch</h2>
+          </div>
+          <a href="/video" class="text-sm font-medium hover:underline underline-offset-2">All video →</a>
+        </div>
+        <div class="rail mt-6">
+          {watch.map((v) => <VideoCard item={v} class="w-[300px] shrink-0 snap-start md:w-[360px]" />)}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- Listen -->
+  {listen.length > 0 && (
+    <section class="mx-auto mt-16 max-w-7xl px-5" aria-labelledby="listen">
+      <div class="flex items-end justify-between">
+        <div>
+          <p class="label">Podcasts</p>
+          <h2 id="listen" class="section-title mt-1">Listen</h2>
+        </div>
+        <a href="/audio" class="text-sm font-medium hover:underline underline-offset-2">All episodes →</a>
+      </div>
+      <div class="mt-6 grid gap-6 md:grid-cols-2">
+        {listen.map((a) => <AudioCard item={a} />)}
+      </div>
+    </section>
+  )}
+
+  <!-- Gear -->
+  <div class="mt-20"><GearRail /></div>
+
+  <!-- Latest -->
+  <section class="mx-auto mt-20 max-w-7xl px-5" aria-labelledby="latest">
+    <p class="label">Everything</p>
+    <h2 id="latest" class="section-title mt-1 mb-6">The Latest</h2>
+    <Explorer items={items} id="latest-explorer" />
+  </section>
+
+  <Newsletter />
+</Layout>

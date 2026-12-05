@@ -2,7 +2,7 @@ name: Refresh feeds
 
 on:
   schedule:
-    - cron: '0 */4 * * *'   # every 4 hours (UTC)
+    - cron: '*/10 * * * *'   # every 10 minutes (UTC). GitHub may delay runs by a few minutes at peak times.
   workflow_dispatch: {}      # "Run workflow" button in the Actions tab
 
 permissions:
@@ -10,11 +10,12 @@ permissions:
 
 concurrency:
   group: refresh-feeds
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     env:
       DEPLOY_HOOK_URL: ${{ secrets.DEPLOY_HOOK_URL }}
     steps:
@@ -28,21 +29,30 @@ jobs:
       - run: npm ci
 
       # Never fails on individual feed errors; failed feeds keep their cached items.
+      # The cache file is only rewritten when the items changed.
       - name: Fetch feeds
         run: npm run fetch-feeds
 
-      # Save the fresh cache to the repo. If Vercel/Cloudflare is connected to this repo,
+      # Commit only when there is new content. If Vercel/Cloudflare is connected to this repo,
       # the push itself triggers a rebuild of the live site.
       - name: Commit updated feed cache
+        id: commit
         run: |
           git config user.name "triplejab-bot"
           git config user.email "actions@users.noreply.github.com"
           git add src/data/feed-cache.json
-          git diff --cached --quiet || git commit -m "chore: refresh feed cache"
-          git push || echo "Nothing to push"
+          if git diff --cached --quiet; then
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            echo "No new content"
+          else
+            git commit -m "chore: refresh feed cache"
+            git pull --rebase --autostash || true
+            git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          fi
 
       # Optional: also call a deploy hook (repo secret DEPLOY_HOOK_URL), e.g. if the host
-      # isn't connected to the repo. Skipped when the secret isn't set.
+      # isn't connected to the repo. Only fires when there is new content.
       - name: Trigger deploy hook
-        if: ${{ env.DEPLOY_HOOK_URL != '' }}
+        if: ${{ steps.commit.outputs.pushed == 'true' && env.DEPLOY_HOOK_URL != '' }}
         run: curl -fsS -X POST "$DEPLOY_HOOK_URL" > /dev/null && echo "Deploy triggered"

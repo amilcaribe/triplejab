@@ -15,12 +15,14 @@ import type { FeedItem, FeedCache, FeedType } from '../src/data/types.ts';
 
 const SOURCES = new URL('../src/data/sources.json', import.meta.url);
 const CACHE = new URL('../src/data/feed-cache.json', import.meta.url);
+const HIGHLIGHTS = new URL('../src/data/highlights.json', import.meta.url);
+const HIGHLIGHTS_MAX = 60;
 const PER_FEED = 20;
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
 type Source = { name: string; url: string; tag: string };
-type Sources = { articles: Source[]; videos: Source[]; podcasts: Source[] };
+type Sources = { articles: Source[]; videos: Source[]; highlights?: Source[]; podcasts: Source[] };
 
 type RawItem = Record<string, any>;
 const parser: Parser<Record<string, unknown>, RawItem> = new Parser({
@@ -143,6 +145,41 @@ async function fetchSource(src: Source, type: FeedType) {
   return { kept, filtered };
 }
 
+/**
+ * Highlights: videos from the highlight channels whose title contains "highlight(s)".
+ * A channel feed only holds its 15 newest uploads, so matches accumulate in highlights.json
+ * (newest first, capped) instead of being replaced each run. A failing feed keeps the old list.
+ */
+async function refreshHighlights(sources: Source[]) {
+  const previous: FeedCache = existsSync(HIGHLIGHTS)
+    ? JSON.parse(await readFile(HIGHLIGHTS, 'utf8'))
+    : { generatedAt: '', items: [] };
+  const results = await Promise.allSettled(allowedSources(sources).map(async (src) => {
+    const feed = await parser.parseURL(src.url);
+    return (feed.items ?? [])
+      .map((r) => normalize(r, src, 'video'))
+      .filter((x): x is FeedItem => x !== null && /\bhighlights?\b/i.test(x.title) && !isBlocked(x));
+  }));
+  const fresh: FeedItem[] = [];
+  results.forEach((r, i) => {
+    if (r.status === 'fulfilled') fresh.push(...r.value);
+    else console.warn(`[highlights] WARN ${sources[i].name}: ${(r.reason as Error)?.message ?? r.reason}`);
+  });
+  const byId = new Map<string, FeedItem>();
+  for (const it of [...fresh, ...previous.items]) if (!byId.has(it.id)) byId.set(it.id, it);
+  const merged = [...byId.values()]
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+    .slice(0, HIGHLIGHTS_MAX);
+  const changed = JSON.stringify(previous.items) !== JSON.stringify(merged);
+  if (changed) await writeFile(HIGHLIGHTS, JSON.stringify({ generatedAt: new Date().toISOString(), items: merged }, null, 2) + '\n');
+  console.log(`[highlights] ${changed ? 'CHANGED' : 'unchanged'}: ${merged.length} items (${fresh.length} matched this run)`);
+}
+
+const allowedSources = <T extends Source>(list: T[]) => {
+  const blocked = new Set(BLOCKED_SOURCES.map((n) => n.toLowerCase()));
+  return list.filter((s) => !blocked.has(s.name.toLowerCase()));
+};
+
 async function main() {
   const sources: Sources = JSON.parse(await readFile(SOURCES, 'utf8'));
   const previous: FeedCache = existsSync(CACHE)
@@ -204,6 +241,8 @@ async function main() {
 
   console.log(`[feeds] ${changed ? 'CHANGED' : 'unchanged'}: ${deduped.length} items from ${jobs.length - failures}/${jobs.length} sources`);
   console.log(summary.join('\n'));
+
+  await refreshHighlights(sources.highlights ?? []);
 }
 
 main()

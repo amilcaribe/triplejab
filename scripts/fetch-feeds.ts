@@ -10,7 +10,7 @@ import Parser from 'rss-parser';
 import { decodeHTML } from 'entities';
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { EXCLUDE_KEYWORDS, ALWAYS_KEEP_KEYWORDS } from '../src/data/filters.ts';
+import { EXCLUDE_KEYWORDS, ALWAYS_KEEP_KEYWORDS, BLOCKED_KEYWORDS, BLOCKED_SOURCES } from '../src/data/filters.ts';
 import type { FeedItem, FeedCache, FeedType } from '../src/data/types.ts';
 
 const SOURCES = new URL('../src/data/sources.json', import.meta.url);
@@ -63,6 +63,8 @@ const normUrl = (u: string): string => {
 const words = (list: string[]) => list.map((k) => new RegExp(`\\b${k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i'));
 const EXCLUDE = words(EXCLUDE_KEYWORDS);
 const KEEP = words(ALWAYS_KEEP_KEYWORDS);
+const BLOCKED = words(BLOCKED_KEYWORDS);
+const isBlocked = (i: { title: string; summary?: string }) => BLOCKED.some((r) => r.test(i.title) || r.test(i.summary ?? ''));
 const isBoxing = (title: string) => !EXCLUDE.some((r) => r.test(title)) || KEEP.some((r) => r.test(title));
 
 const pickImage = (it: RawItem): string | undefined => {
@@ -136,7 +138,8 @@ async function fetchSource(src: Source, type: FeedType) {
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .slice(0, PER_FEED);
   let filtered = 0;
-  const kept = type === 'article' ? items.filter((i) => (isBoxing(i.title) ? true : (filtered++, false))) : items;
+  const unblocked = items.filter((i) => !isBlocked(i));
+  const kept = type === 'article' ? unblocked.filter((i) => (isBoxing(i.title) ? true : (filtered++, false))) : unblocked;
   return { kept, filtered };
 }
 
@@ -146,10 +149,12 @@ async function main() {
     ? JSON.parse(await readFile(CACHE, 'utf8'))
     : { generatedAt: '', items: [] };
 
+  const blocked = new Set(BLOCKED_SOURCES.map((n) => n.toLowerCase()));
+  const allowed = <T extends Source>(list: T[]) => list.filter((s) => !blocked.has(s.name.toLowerCase()));
   const jobs: { src: Source; type: FeedType }[] = [
-    ...sources.articles.map((src) => ({ src, type: 'article' as const })),
-    ...sources.videos.map((src) => ({ src, type: 'video' as const })),
-    ...sources.podcasts.map((src) => ({ src, type: 'audio' as const })),
+    ...allowed(sources.articles).map((src) => ({ src, type: 'article' as const })),
+    ...allowed(sources.videos).map((src) => ({ src, type: 'video' as const })),
+    ...allowed(sources.podcasts).map((src) => ({ src, type: 'audio' as const })),
   ];
 
   const results = await Promise.allSettled(jobs.map((j) => fetchSource(j.src, j.type)));

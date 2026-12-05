@@ -4,7 +4,6 @@
  * Format tabs are shown only when `formats` has more than one entry.
  */
 import type { FeedItem, FeedType } from '../data/types';
-import { TAGS } from '../data/types';
 import ArticleCard from './ArticleCard.astro';
 import VideoCard from './VideoCard.astro';
 import AudioCard from './AudioCard.astro';
@@ -21,18 +20,12 @@ const showFormats = formats.length > 1;
 ---
 <div class="tj-explorer" id={id} data-page-size={pageSize}>
   <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-    <div class="flex flex-wrap gap-2" role="group" aria-label="Filter">
-      {showFormats && (
-        <>
-          <button type="button" data-format="all" aria-pressed="true" class="tj-chip">All formats</button>
-          {formats.map((f) => <button type="button" data-format={f} aria-pressed="false" class="tj-chip">{FORMAT_LABEL[f]}</button>)}
-          <span class="mx-1 hidden w-px self-stretch bg-line md:block" aria-hidden="true"></span>
-        </>
-      )}
-      {TAGS.map((t, i) => (
-        <button type="button" data-tag={t} aria-pressed={i === 0 ? 'true' : 'false'} class="tj-chip">{t === 'All' && showFormats ? 'All topics' : t}</button>
-      ))}
-    </div>
+    {showFormats ? (
+      <div class="flex flex-wrap gap-2" role="group" aria-label="Filter by format">
+        <button type="button" data-format="all" aria-pressed="true" class="tj-chip">All formats</button>
+        {formats.map((f) => <button type="button" data-format={f} aria-pressed="false" class="tj-chip">{FORMAT_LABEL[f]}</button>)}
+      </div>
+    ) : <div></div>}
     <label class="relative block md:w-72">
       <span class="sr-only">Search</span>
       <svg class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-muted" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -43,7 +36,7 @@ const showFormats = formats.length > 1;
 
   <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-grid>
     {items.map((item) => (
-      <div data-item data-type={item.type} data-tag={item.tag}
+      <div data-item data-type={item.type}
         data-text={`${item.title} ${item.source} ${item.summary}`.toLowerCase()}>
         {item.type === 'article' && <ArticleCard item={item} />}
         {item.type === 'video' && <VideoCard item={item} />}
@@ -82,7 +75,6 @@ const showFormats = formats.length > 1;
     const more = root.querySelector<HTMLButtonElement>('[data-more]')!;
     const empty = root.querySelector<HTMLElement>('[data-empty]')!;
     let format = 'all';
-    let tag = 'All';
     let limit = pageSize;
 
     const press = (attr: string, value: string) =>
@@ -97,7 +89,6 @@ const showFormats = formats.length > 1;
       for (const c of cards) {
         const ok =
           (format === 'all' || c.dataset.type === format) &&
-          (tag === 'All' || c.dataset.tag === tag) &&
           (!q || (c.dataset.text ?? '').includes(q));
         if (ok) matches++;
         const visible = ok && shown < limit;
@@ -110,9 +101,6 @@ const showFormats = formats.length > 1;
 
     root.querySelectorAll<HTMLButtonElement>('button[data-format]').forEach((b) =>
       b.addEventListener('click', () => { format = b.dataset.format!; limit = pageSize; press('data-format', format); render(); }),
-    );
-    root.querySelectorAll<HTMLButtonElement>('button[data-tag]').forEach((b) =>
-      b.addEventListener('click', () => { tag = b.dataset.tag!; limit = pageSize; press('data-tag', tag); render(); }),
     );
     search.addEventListener('input', () => { limit = pageSize; render(); });
     more.addEventListener('click', () => { limit += pageSize; render(); });

@@ -21,6 +21,8 @@ export const NAV = [
   { label: 'Articles', href: '/articles' },
   { label: 'Video', href: '/video' },
   { label: 'Audio', href: '/audio' },
+  { label: 'Schedule', href: '/schedule' },
+  { label: 'Rankings', href: '/rankings' },
   { label: 'Gear Guides', href: '/gear-guides' },
 ];
 

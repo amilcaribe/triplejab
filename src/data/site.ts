@@ -1,4 +1,5 @@
 import cache from './feed-cache.json';
+import highlightsCache from './highlights.json';
 import type { FeedCache, FeedItem } from './types';
 
 export const SITE = {
@@ -20,6 +21,7 @@ export const NAV = [
   { label: 'The Wire', href: '/' },
   { label: 'Articles', href: '/articles' },
   { label: 'Video', href: '/video' },
+  { label: 'Highlights', href: '/highlights' },
   { label: 'Audio', href: '/audio' },
   { label: 'Schedule', href: '/schedule' },
   { label: 'Rankings', href: '/rankings' },
@@ -44,3 +46,4 @@ export const items: FeedItem[] = feed.items;
 export const articles = items.filter((i) => i.type === 'article');
 export const videos = items.filter((i) => i.type === 'video');
 export const audio = items.filter((i) => i.type === 'audio');
+export const highlights: FeedItem[] = (highlightsCache as FeedCache).items;

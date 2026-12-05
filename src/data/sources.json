@@ -18,6 +18,9 @@
     {"name": "Punchlines (Maestro A)", "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLI_Yj2QhgsKeNl_sscFSb64Dw6Rd5uub7", "tag": "Technical"},
     {"name": "The Ring Podcast", "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLGihrTFnFlJ75eJggai69Bn5RROSJsSNT", "tag": "Fight News"}
   ],
+  "highlights": [
+    {"name": "DAZN Boxing", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCurvRE5fGcdUgCYWgh-BDsg", "handleUrl": "https://www.youtube.com/@DAZNBoxing", "tag": "Highlights"}
+  ],
   "podcasts": [
     {"name": "Boxing with Mannix and Mora", "url": "https://feeds.megaphone.fm/GEMINIMEDIA8912957151", "tag": "Fight News"},
     {"name": "Maestro A Boxing", "url": "https://anchor.fm/s/4ded5740/podcast/rss", "tag": "Technical"}

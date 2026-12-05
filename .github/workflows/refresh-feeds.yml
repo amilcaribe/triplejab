@@ -7,6 +7,8 @@ on:
     branches: [main]
     paths-ignore:
       - 'src/data/feed-cache.json'
+      - 'src/data/rankings.json'
+      - 'src/data/schedule.json'
       - 'README.md'
   workflow_dispatch: {}      # "Run workflow" button in the Actions tab
 
@@ -41,18 +43,22 @@ jobs:
       - name: Fetch feeds
         run: npm run fetch-feeds
 
+      # Rankings (BoxingScene) and schedule (ESPN). Each source fails independently and keeps its old data.
+      - name: Fetch rankings and schedule
+        run: npx tsx scripts/fetch-boards.ts
+
       # Commit only when there is new content.
       - name: Commit updated feed cache
         id: commit
         run: |
           git config user.name "triplejab-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add src/data/feed-cache.json
+          git add src/data/feed-cache.json src/data/rankings.json src/data/schedule.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No new content"
           else
-            git commit -m "chore: refresh feed cache"
+            git commit -m "chore: refresh feeds, rankings and schedule"
             # A code push can land while this run is fetching; if so, replay our (newer) cache on top.
             for attempt in 1 2 3; do
               git pull --rebase -X theirs origin main && git push && break

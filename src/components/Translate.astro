@@ -1,0 +1,67 @@
+---
+// Free Google Website Translator. The page is authored in English; picking a language sets the
+// "googtrans" cookie and loads Google's script, which translates the page in the browser.
+const LANGS: [string, string][] = [
+  ['es', 'Español'], ['fr', 'Français'], ['pt', 'Português'], ['de', 'Deutsch'], ['it', 'Italiano'],
+  ['nl', 'Nederlands'], ['pl', 'Polski'], ['ru', 'Русский'], ['uk', 'Українська'], ['tr', 'Türkçe'],
+  ['ar', 'العربية'], ['hi', 'हिन्दी'], ['zh-CN', '中文'], ['ja', '日本語'], ['ko', '한국어'], ['tl', 'Filipino'],
+];
+const { variant = 'desktop' } = Astro.props;
+---
+<div class:list={['tj-translate notranslate', variant === 'mobile' ? 'mt-3' : '']} translate="no">
+  <label class="sr-only" for={`tj-lang-${variant}`}>Translate this site</label>
+  <div class="relative">
+    <svg class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-white/70" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>
+    <select id={`tj-lang-${variant}`} data-lang-select class="appearance-none rounded-full border border-white/25 bg-black py-1.5 pl-8 pr-7 text-[13px] text-white/80 transition hover:text-white focus:outline-none focus:ring-1 focus:ring-white/50">
+      <option value="en">Translate</option>
+      <option value="en">English</option>
+      {LANGS.map(([code, name]) => <option value={code}>{name}</option>)}
+    </select>
+  </div>
+</div>
+<div id="google_translate_element" class="hidden"></div>
+
+<script is:inline>
+  (function () {
+    var host = location.hostname;
+    function readLang() {
+      var m = document.cookie.match(/(?:^|;\s*)googtrans=\/en\/([^;]+)/);
+      return m ? decodeURIComponent(m[1]) : 'en';
+    }
+    function setLang(code) {
+      var expires = code === 'en' ? 'Thu, 01 Jan 1970 00:00:00 GMT' : 'Fri, 31 Dec 2027 23:59:59 GMT';
+      var value = code === 'en' ? '' : '/en/' + code;
+      var base = 'googtrans=' + value + '; expires=' + expires + '; path=/';
+      document.cookie = base;
+      document.cookie = base + '; domain=' + host;
+      document.cookie = base + '; domain=.' + host.replace(/^www\./, '');
+    }
+    window.googleTranslateElementInit = function () {
+      new google.translate.TranslateElement({ pageLanguage: 'en', autoDisplay: false }, 'google_translate_element');
+    };
+    function load() {
+      if (document.getElementById('gt-script')) return;
+      var s = document.createElement('script');
+      s.id = 'gt-script';
+      s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+      document.head.appendChild(s);
+    }
+    var current = readLang();
+    document.querySelectorAll('[data-lang-select]').forEach(function (sel) {
+      if (current !== 'en') sel.value = current;
+      sel.addEventListener('change', function () {
+        setLang(sel.value);
+        location.reload();
+      });
+    });
+    if (current !== 'en') load();
+  })();
+</script>
+
+<style is:global>
+  /* Hide Google's injected top banner and tooltips; the dropdown is our own control. */
+  .skiptranslate iframe.skiptranslate, iframe.goog-te-banner-frame { display: none !important; }
+  body { top: 0 !important; }
+  .goog-tooltip, .goog-tooltip:hover { display: none !important; }
+  .goog-text-highlight { background: none !important; box-shadow: none !important; }
+</style>

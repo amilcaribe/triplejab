@@ -1,5 +1,6 @@
 ---
 import { NAV, SITE } from '../data/site';
+import Translate from './Translate.astro';
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
 ---
@@ -20,9 +21,10 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
         >{n.label}</a>
       ))}
     </nav>
+    <div class="ml-auto hidden md:block"><Translate variant="desktop" /></div>
     <a
       href={SITE.shop}
-      class="ml-auto hidden rounded-full bg-white px-4 py-1.5 text-[13px] font-semibold text-black transition hover:bg-white/85 md:inline-flex"
+      class="hidden rounded-full bg-white px-4 py-1.5 text-[13px] font-semibold text-black transition hover:bg-white/85 md:inline-flex"
     >Shop Gear ↗</a>
     <button id="menu-btn" class="ml-auto text-white md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -32,7 +34,8 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
     {NAV.map((n) => (
       <a href={n.href} class:list={['block py-2.5 text-[15px]', isActive(n.href) ? 'text-white' : 'text-white/70']}>{n.label}</a>
     ))}
-    <a href={SITE.shop} class="mt-2 inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-black">Shop Gear ↗</a>
+    <Translate variant="mobile" />
+    <a href={SITE.shop} class="mt-3 inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-black">Shop Gear ↗</a>
   </nav>
 </header>
 <script>

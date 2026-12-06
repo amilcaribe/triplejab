@@ -1,15 +1,90 @@
 {
-  "generatedAt": "2026-12-06T04:39:38.595Z",
+  "generatedAt": "2026-12-06T05:37:17.955Z",
   "items": [
+    {
+      "title": "BENAVIDEZ VS CIESLAK LIVE FIGHT COMMENTARY",
+      "url": "https://www.youtube.com/watch?v=puX0IazqTxs",
+      "source": "BoxingWave",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-06T05:33:25.000Z",
+      "id": "yt:puX0IazqTxs",
+      "type": "video",
+      "summary": "Email: Boxingwave3@gmail.com Cashapp: Boxingwave Venmo.com/Boxingwave Instagram: Boxingwave10 X(Twitter): Boxingwave10 #boxingwave #davidbenavidez #vergilort…",
+      "videoId": "puX0IazqTxs",
+      "thumbnail": "https://i.ytimg.com/vi/puX0IazqTxs/hqdefault.jpg"
+    },
+    {
+      "title": "David Benavidez stops Michal Cieslak in two in homecoming",
+      "url": "https://www.boxingscene.com/articles/david-benavidez-stops-michal-cieslak-in-two-in-homecoming",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-06T05:27:53.000Z",
+      "id": "ar:www.boxingscene.com/articles/david-benavidez-stops-michal-cieslak-in-two-in-homecoming",
+      "type": "article",
+      "summary": "Phoenix's Benavidez marked his homecoming with a third-round TKO of Poland’s Cieslak Saturday night at Desert Diamond Arena"
+    },
+    {
+      "title": "DAMN 😳: DAVID BENAVIDEZ DROPS CIESLAK 3X & STOPS HIM IN 3 ! JAI OPETAIA WILL GET DESTROYED AS WELL !",
+      "url": "https://www.youtube.com/watch?v=gyoFqu5gx6A",
+      "source": "Blue Blood Sports TV",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-06T05:22:15.000Z",
+      "id": "yt:gyoFqu5gx6A",
+      "type": "video",
+      "summary": "",
+      "videoId": "gyoFqu5gx6A",
+      "thumbnail": "https://i.ytimg.com/vi/gyoFqu5gx6A/hqdefault.jpg"
+    },
+    {
+      "title": "David Benavidez sets his sights on one man after demolishing Cieslak in 3 rounds: “Where’s he at?”",
+      "url": "https://boxingnewsonline.net/news/benavidez-call-out-after-cieslak/",
+      "source": "Boxing News",
+      "tag": "International",
+      "publishedAt": "2026-12-06T05:07:54.000Z",
+      "id": "ar:boxingnewsonline.net/news/benavidez-call-out-after-cieslak",
+      "type": "article",
+      "summary": "David Benavidez blew out Michael Cieslak to add the WBC world title to his cruiserweight collection tonight in Arizona.",
+      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796533632072392170/Boxing-News_20261206_050551_0000.jpg"
+    },
+    {
+      "title": "David Benavidez knocks out Michal Cieslak in three: ‘Where’s Jai Opetaia at?’",
+      "url": "https://www.badlefthook.com/boxing-results/120812/david-benavidez-knocks-out-michal-cieslak-in-three-wheres-jai-opetaia-boxing-news-2026",
+      "source": "Bad Left Hook",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-06T04:57:02.000Z",
+      "id": "ar:www.badlefthook.com/boxing-results/120812/david-benavidez-knocks-out-michal-cieslak-in-three-wheres-jai-opetaia-boxing-news-2026",
+      "type": "article",
+      "summary": "David Benavidez did it again."
+    },
     {
       "title": "David Benavidez vs Michal Cieslak: Live blog, round-by-round and results",
       "url": "https://www.badlefthook.com/live-boxing-updates/120704/benavidez-vs-cieslak-live-blog-round-by-round-results-boxing-2026",
       "source": "Bad Left Hook",
       "tag": "Fight News",
-      "publishedAt": "2026-12-06T04:33:04.000Z",
+      "publishedAt": "2026-12-06T04:50:17.000Z",
       "id": "ar:www.badlefthook.com/live-boxing-updates/120704/benavidez-vs-cieslak-live-blog-round-by-round-results-boxing-2026",
       "type": "article",
       "summary": "David Benavidez returns tonight to face Michal Cieslak in a DAZN PPV main event, looking to unify three of the four world titles at cruiserweight."
+    },
+    {
+      "title": "Vergil Ortiz Jnr grinds out majority decision over Brian Mendoza",
+      "url": "https://www.boxingscene.com/articles/vergil-ortiz-jnr-grinds-out-majority-decision-over-brian-mendoza",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-06T04:42:11.000Z",
+      "id": "ar:www.boxingscene.com/articles/vergil-ortiz-jnr-grinds-out-majority-decision-over-brian-mendoza",
+      "type": "article",
+      "summary": "Ortiz’s knockout ratio took a hit Saturday in Glendale, Arizona, when he went the distance – but won – in his middleweight debut against Brian Mendoza"
+    },
+    {
+      "title": "Ortiz Earns Majority Decision Over Mendoza",
+      "url": "https://fightnews.com/ortiz-earns-majority-decision-over-mendoza/201960",
+      "source": "Fightnews",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-06T04:31:43.000Z",
+      "id": "ar:fightnews.com/ortiz-earns-majority-decision-over-mendoza/201960",
+      "type": "article",
+      "summary": "By Boxing Bob Newman Vergil Ortiz had been out of the ring for thirteen months and had never The post Ortiz Earns Majority Decision Over Mendoza appeared fir…"
     },
     {
       "title": "Vergil Ortiz Jr returns with win over Brian Mendoza, but had to work for it",
@@ -184,7 +259,7 @@
       "publishedAt": "2026-12-06T00:07:29.000Z",
       "id": "ar:bigfightweekend.com/2026/12/06/david-benavidez-cieslak-results",
       "type": "article",
-      "summary": "Welcome to the live results update for David Benavidez (32-0, 26 KOs) vs.",
+      "summary": "Welcome to the live results update for David Benavidez vs.",
       "image": "https://media.bigfightweekend.com/wp-content/uploads/2026/12/9L8A0662-scaled.webp"
     },
     {
@@ -198,18 +273,6 @@
       "summary": "The latest from the world of boxing, including interviews with some of the biggest names in the sport.",
       "videoId": "PRvbz_QU1zY",
       "thumbnail": "https://i.ytimg.com/vi/PRvbz_QU1zY/hqdefault.jpg"
-    },
-    {
-      "title": "BENAVIDEZ VS CIESLAK LIVE FIGHT COMMENTARY",
-      "url": "https://www.youtube.com/watch?v=puX0IazqTxs",
-      "source": "BoxingWave",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-06T00:02:09.000Z",
-      "id": "yt:puX0IazqTxs",
-      "type": "video",
-      "summary": "Email: Boxingwave3@gmail.com Cashapp: Boxingwave Venmo.com/Boxingwave Instagram: Boxingwave10 X(Twitter): Boxingwave10 #boxingwave #davidbenavidez #vergilort…",
-      "videoId": "puX0IazqTxs",
-      "thumbnail": "https://i.ytimg.com/vi/puX0IazqTxs/hqdefault.jpg"
     },
     {
       "title": "Promoter insists he has the fighter to spoil Shakur Stevenson’s undefeated record",
@@ -232,16 +295,6 @@
       "type": "article",
       "summary": "The unified cruiserweight champion looks to add another jewel to his collection on Saturday night in Arizona",
       "image": "https://sportshub.cbsistatic.com/i/2026/12/04/b9a2a16e-353e-4941-8883-cbd34a98f923/benavidez-ciselak-presser.jpg"
-    },
-    {
-      "title": "Walker Flattens Rocha In Two!",
-      "url": "https://fightnews.com/walker-flattens-rocha-in-two/201910",
-      "source": "Fightnews",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-05T22:28:53.000Z",
-      "id": "ar:fightnews.com/walker-flattens-rocha-in-two/201910",
-      "type": "article",
-      "summary": "WBA #3 ranked welterweight Conah Walker took out #9 ranked Alexis Rocha in decisive fashion tonight in front The post Walker Flattens Rocha In Two!"
     },
     {
       "title": "'DANA'S FINISHED!' Eddie Hearn's DAMNING Verdict On Zuffa Boxing as Fury vs AJ nears closer!",
@@ -883,27 +936,6 @@
       "summary": "Frank Warren says Tyson Fury is medically cleared and calls boxing his saviour ahead of the Anthony Joshua showdown in Cardiff on December 11."
     },
     {
-      "title": "Jake Paul's return will be streamed by Prime Video and DAZN",
-      "url": "https://www.boxingscene.com/articles/jake-pauls-return-will-be-streamed-by-prime-video-and-dazn",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-04T13:02:32.000Z",
-      "id": "ar:www.boxingscene.com/articles/jake-pauls-return-will-be-streamed-by-prime-video-and-dazn",
-      "type": "article",
-      "summary": "Jake Paul returns from his Joshua knockout to face Cedric Doumbe in Dubai on Christmas Eve, streaming on Prime Video and DAZN."
-    },
-    {
-      "title": "Hall of Famer says Anthony Joshua is only fighting for money now: “Tyson Fury will knock him out”",
-      "url": "https://boxingnewsonline.net/news/hofer-says-joshua-only-fights-for-money/",
-      "source": "Boxing News",
-      "tag": "International",
-      "publishedAt": "2026-12-04T13:01:51.000Z",
-      "id": "ar:boxingnewsonline.net/news/hofer-says-joshua-only-fights-for-money",
-      "type": "article",
-      "summary": "has been accused of collecting paycheques, rather than applying himself in the gym, ahead of his long-awaited showdown with .",
-      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796389195370285029/anthnoy-joshua-in-corner.jpg"
-    },
-    {
       "title": "David Benavidez vs. Michal Cieślak press conference quotes and fight prediction",
       "url": "https://bigfightweekend.com/2026/12/04/david-benavidez-cieslak-quotes/",
       "source": "Big Fight Weekend",
@@ -948,16 +980,6 @@
       "type": "article",
       "summary": "Aaron McKenna is an unbeaten world champion, but is convinced no one has really seen how good he can be.",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-aaron-mckenna-jevgenijs-aleksejevs_7423712.jpg?20261203205117"
-    },
-    {
-      "title": "David Benavidez: Forged by heat, work and determination",
-      "url": "https://www.boxingscene.com/articles/david-benavidez-forged-by-heat-work-and-determination",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-04T02:35:30.000Z",
-      "id": "ar:www.boxingscene.com/articles/david-benavidez-forged-by-heat-work-and-determination",
-      "type": "article",
-      "summary": "Raised in 120 degree gyms with no A/C, David Benavidez fights at home for the first time in four years."
     },
     {
       "title": "BIZARRE BREAKING ALERT:🚨 \"I NEEDED HELP\" SHAKUR SUGNS 5 FIGHT DEAL WITH HEARN TO MAKE MURATALLA FITE",
@@ -1368,28 +1390,6 @@
       "id": "ar:www.badlefthook.com/boxing-news/120665/martin-bakole-says-deontay-wilder-is-in-big-trouble-boxing-news-2026",
       "type": "article",
       "summary": "Martin Bakole officially got the call to take on Deontay Wilder on the Tyson Fury vs Anthony Joshua undercard on December 11, and looking ahead to the fight…"
-    },
-    {
-      "title": "‘He’s good but I’m special’: Devin Haney says he’s levels above Liam Paro",
-      "url": "https://www.badlefthook.com/boxing-news/120661/devin-haney-says-he-is-levels-above-liam-paro-boxing-news-2026",
-      "source": "Bad Left Hook",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-02T14:37:55.000Z",
-      "id": "ar:www.badlefthook.com/boxing-news/120661/devin-haney-says-he-is-levels-above-liam-paro-boxing-news-2026",
-      "type": "article",
-      "summary": "With Devin Haney and Liam Paro scheduled to unify welterweight titles on December 19, both fighters sat down with Chris Mannix on behalf of DAZN to discuss t…"
-    },
-    {
-      "title": "🤔LETS TALK: KEYSHAWN DAVIS VS GARY ANTUANNE RUSSELL CO-MAIN EVENT TO SHAKUR VS MURATALLA IN MARCH !?",
-      "url": "https://www.youtube.com/watch?v=QK7nd7HStsc",
-      "source": "Blue Blood Sports TV",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-02T14:30:07.000Z",
-      "id": "yt:QK7nd7HStsc",
-      "type": "video",
-      "summary": "",
-      "videoId": "QK7nd7HStsc",
-      "thumbnail": "https://i.ytimg.com/vi/QK7nd7HStsc/hqdefault.jpg"
     },
     {
       "title": "Bentley targets world champ McKenna: 'I have the better resumé!'",

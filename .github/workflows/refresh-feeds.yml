@@ -2,7 +2,7 @@ name: Refresh feeds and deploy
 
 on:
   schedule:
-    - cron: '*/10 * * * *'   # every 10 minutes (UTC). GitHub may delay runs by a few minutes at peak times.
+    - cron: '* * * * *'   # every minute (UTC). GitHub caps scheduled runs at roughly every 5 minutes and may delay them at peak times.
   push:
     branches: [main]
     paths-ignore:

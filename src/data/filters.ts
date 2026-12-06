@@ -18,4 +18,4 @@ export const BLOCKED_KEYWORDS = [
 ];
 
 // Sources that are never shown (matched against the source name in sources.json).
-export const BLOCKED_SOURCES = ['Boxing Social'];
+export const BLOCKED_SOURCES = ['Boxing Social', 'Boxing News 24'];

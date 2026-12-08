@@ -3,7 +3,7 @@
 import rankingsJson from './rankings.json';
 import scheduleJson from './schedule.json';
 
-export const BODIES = ['WBC', 'WBA', 'IBF', 'WBO'] as const;
+export const BODIES = ['The Ring', 'WBC', 'WBA', 'IBF', 'WBO'] as const;
 export type Body = (typeof BODIES)[number];
 
 export interface Holder {
@@ -50,5 +50,5 @@ export interface ScheduleData {
 export const rankings = rankingsJson as RankingsData;
 export const schedule = scheduleJson as ScheduleData;
 
-export const RANKINGS_SOURCE = 'https://www.boxingscene.com/rankings';
+export const RANKINGS_SOURCE = 'https://www.ringmagazine.com/fighters/rankings';
 export const SCHEDULE_SOURCE = 'https://www.espn.com/boxing/story/_/id/12508267/boxing-schedule';

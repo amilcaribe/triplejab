@@ -1,6 +1,71 @@
 {
-  "generatedAt": "2026-12-08T09:12:07.427Z",
+  "generatedAt": "2026-12-08T10:20:16.056Z",
   "items": [
+    {
+      "title": "Bob Arum: Why Eddie Hearn will win his battle with Dana White",
+      "url": "https://www.boxingscene.com/articles/bob-arum-why-eddie-hearn-will-win-his-battle-with-dana-white",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-08T10:12:38.000Z",
+      "id": "ar:www.boxingscene.com/articles/bob-arum-why-eddie-hearn-will-win-his-battle-with-dana-white",
+      "type": "article",
+      "summary": "Bob Arum reflects on his bitter rivalry with Don King, compares it to the feud between Eddie Hearn and Dana White, and identifies the Zuffa Boxing chief’s…"
+    },
+    {
+      "title": "Tyson Fury finally responds to claims he was dropped twice in sparring for Anthony Joshua fight",
+      "url": "https://boxingnewsonline.net/news/fury-on-claims-he-was-dropped-sparring/",
+      "source": "Boxing News",
+      "tag": "International",
+      "publishedAt": "2026-12-08T10:11:27.000Z",
+      "id": "ar:boxingnewsonline.net/news/fury-on-claims-he-was-dropped-sparring",
+      "type": "article",
+      "summary": "has responded to the talk surrounding his preparation for this week’s long-awaited showdown against .",
+      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796723690640717816/Tyson-Fury-and-Anthony-Joshua.jpg"
+    },
+    {
+      "title": "Shakur Stevenson to Matchroom: Eddie Hearn confirms the latest",
+      "url": "https://bigfightweekend.com/2026/12/08/shakur-stevenson-to-matchroom/",
+      "source": "Big Fight Weekend",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-08T10:00:53.000Z",
+      "id": "ar:bigfightweekend.com/2026/12/08/shakur-stevenson-to-matchroom",
+      "type": "article",
+      "summary": "Shakur Stevenson, the WBO Ring super lightweight champion, is widely considered one of the best fighters on the planet.",
+      "image": "https://media.bigfightweekend.com/wp-content/uploads/2025/07/Screen-Shot-2025-07-14-at-2.04.36-PM.webp"
+    },
+    {
+      "title": "Tyson Fury on Anthony Joshua: ‘I’m going to butcher him’",
+      "url": "https://www.boxingscene.com/articles/tyson-fury-on-anthony-joshua-im-going-to-butcher-him",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-08T09:53:50.000Z",
+      "id": "ar:www.boxingscene.com/articles/tyson-fury-on-anthony-joshua-im-going-to-butcher-him",
+      "type": "article",
+      "summary": "Tyson Fury insists his showdown with Anthony Joshua is no bigger than his previous heavyweight blockbusters and promises to finish his British rival early."
+    },
+    {
+      "title": "Derek Chisora picks a winner in Deontay Wilder vs Martin Bakole: “He beats him”",
+      "url": "https://boxingnewsonline.net/news/derek-chisora-on-wilder-bakole/",
+      "source": "Boxing News",
+      "tag": "International",
+      "publishedAt": "2026-12-08T09:50:49.000Z",
+      "id": "ar:boxingnewsonline.net/news/derek-chisora-on-wilder-bakole",
+      "type": "article",
+      "summary": "was believed to be an option to replace Jai Opetaia and face Deontay Wilder on the Fury-Joshua undercard, but instead it was decided that Martin Bakole would…",
+      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796723357210683273/bakole-wilder-chisora.jpg"
+    },
+    {
+      "title": "\"WHO'D WANT TO HIT A PUNCH BAG?\" Gareth & Spencer React To Latest Tyson Fury vs Anthony Joshua NEWS",
+      "url": "https://www.youtube.com/watch?v=4uZkgwK6WrI",
+      "source": "talkSPORT Boxing",
+      "tag": "International",
+      "publishedAt": "2026-12-08T09:00:03.000Z",
+      "id": "yt:4uZkgwK6WrI",
+      "type": "video",
+      "summary": "Fight Night Daily reacts to the Tyson Fury vs Anthony Joshua fight week media day!",
+      "videoId": "4uZkgwK6WrI",
+      "thumbnail": "https://i.ytimg.com/vi/4uZkgwK6WrI/hqdefault.jpg"
+    },
     {
       "title": "Filip Hrgovic’s new two-fight plan emerges with ‘Monster’ champion targeted",
       "url": "https://boxingnewsonline.net/news/filip-hrgovic-two-fight-plan/",
@@ -11,6 +76,17 @@
       "type": "article",
       "summary": "Filip Hrgovic is plotting a big 2027, entering the new year as IBF heavyweight world champion.",
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796719625036102415/Hrgovic-belt.jpg"
+    },
+    {
+      "title": "Fury plans to 'dismantle' AJ and fight again early in 2027",
+      "url": "https://www.skysports.com/boxing/news/12183/13621429/tyson-fury-aims-to-dismantle-anthony-joshua-on-friday-and-then-plans-to-fight-again-early-in-2027",
+      "source": "Sky Sports Boxing",
+      "tag": "International",
+      "publishedAt": "2026-12-08T08:38:00.000Z",
+      "id": "ar:www.skysports.com/boxing/news/12183/13621429/tyson-fury-aims-to-dismantle-anthony-joshua-on-friday-and-then-plans-to-fight-again-early-in-2027",
+      "type": "article",
+      "summary": "Tyson Fury is planning a demolition of Anthony Joshua on Friday and intends to fight again early in the new year.",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony-joshua_7427595.jpg?20261208085136"
     },
     {
       "title": "John Fury delivers honest answer to whether Usyk deserved to beat Tyson Fury in both fights",
@@ -536,17 +612,6 @@
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796639606015279680/tyson-fury-speaking.jpg"
     },
     {
-      "title": "Filip Hrgovic delivers honest verdict on Moses Itauma’s chin following ninth-round stoppage",
-      "url": "https://boxingnewsonline.net/news/hrgovic-honest-verdict-on-itauma-chin/",
-      "source": "Boxing News",
-      "tag": "International",
-      "publishedAt": "2026-12-07T10:16:18.000Z",
-      "id": "ar:boxingnewsonline.net/news/hrgovic-honest-verdict-on-itauma-chin",
-      "type": "article",
-      "summary": "has assessed the quality of ’s chin after stopping him in round nine of their dramatic August showdown.",
-      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796638468951962778/itauma-and-hrgovic.jpg"
-    },
-    {
       "title": "Tyson Fury-Anthony Joshua: The final chapter of a thrilling and frustrating heavyweight era",
       "url": "https://www.boxingscene.com/articles/tyson-fury-anthony-joshua-the-final-chapter-of-a-thrilling-and-frustrating-heavyweight-era",
       "source": "BoxingScene",
@@ -566,17 +631,6 @@
       "type": "article",
       "summary": "Tyson Fury and Anthony Joshua's tactics could be impacted by freezing cold conditions on fight night, says former world heavyweight champion Lennox Lewis.",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony_7426880.jpg?20261207100922"
-    },
-    {
-      "title": "Tyson Fury’s camp responds to claims he is getting knocked down in sparring ahead of AJ fight",
-      "url": "https://boxingnewsonline.net/news/fury-camp-responds-to-sparring-claim/",
-      "source": "Boxing News",
-      "tag": "International",
-      "publishedAt": "2026-12-07T09:22:59.000Z",
-      "id": "ar:boxingnewsonline.net/news/fury-camp-responds-to-sparring-claim",
-      "type": "article",
-      "summary": "Tyson Fury and Anthony Joshua will finally fight later this week, taking their long rivalry to the Principality Stadium in Cardiff.",
-      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796635348916936788/Boxing-News_20261207_092200_0000.jpg"
     },
     {
       "title": "\"I'VE SPOKEN TO TYSON FURY'S TEAM AND...\" - GARETH A DAVIES TRUTH ON EDDIE HEARN SPARRING COMMENTS",
@@ -1176,38 +1230,6 @@
       "thumbnail": "https://i.ytimg.com/vi/X6TxjFC7rxI/hqdefault.jpg"
     },
     {
-      "title": "David Benavidez vs Michal Cieslak Press Conference LIVE | DAZN x talkSPORT Boxing",
-      "url": "https://www.youtube.com/watch?v=MBoqc3iXC40",
-      "source": "talkSPORT Boxing",
-      "tag": "International",
-      "publishedAt": "2026-12-05T01:36:38.000Z",
-      "id": "yt:MBoqc3iXC40",
-      "type": "video",
-      "summary": "Welcome to the Press Conference for the WBC Cruiserweight World Title fight between David Benavidez & Michal Cieslak LIVE from USA Enjoyed this YouTube video?",
-      "videoId": "MBoqc3iXC40",
-      "thumbnail": "https://i.ytimg.com/vi/MBoqc3iXC40/hqdefault.jpg"
-    },
-    {
-      "title": "Adam Azim beats Gabriel Valenzuela to approach title shot",
-      "url": "https://www.boxingscene.com/articles/adam-azim-beats-gabriel-valenzuela-to-approach-title-shot",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-04T23:30:26.000Z",
-      "id": "ar:www.boxingscene.com/articles/adam-azim-beats-gabriel-valenzuela-to-approach-title-shot",
-      "type": "article",
-      "summary": "Azim moved closer to a world title shot with an impressive unanimous decision victory over Valenzuela on Friday at London's Copper Box Arena"
-    },
-    {
-      "title": "Emiliano Vargas to get 'first real test' against Omar Juarez",
-      "url": "https://www.boxingscene.com/articles/emiliano-vargas-to-get-first-real-test-against-omar-juarez",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-04T22:58:42.000Z",
-      "id": "ar:www.boxingscene.com/articles/emiliano-vargas-to-get-first-real-test-against-omar-juarez",
-      "type": "article",
-      "summary": "Vargas is already eyeing 140lbs belt holders, but the 2025 Prospect of the Year first has a consequential matchup with Juarez on Saturday"
-    },
-    {
       "title": "WILL THIS FIGHT GO TO DISTANCE OR NAH?",
       "url": "https://www.youtube.com/watch?v=7KDQ3VF9D1c",
       "source": "BoxingWave",
@@ -1354,17 +1376,6 @@
       "image": "https://media.bigfightweekend.com/wp-content/uploads/2026/12/McKenna_v_Aleksejevs00008-scaled.webp"
     },
     {
-      "title": "Erislandy Lara vs Tim Tszyu: David Benavidez makes his pick",
-      "url": "https://bigfightweekend.com/2026/12/04/erislandy-lara-vs-tim-tszyu-pick/",
-      "source": "Big Fight Weekend",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-04T14:15:43.000Z",
-      "id": "ar:bigfightweekend.com/2026/12/04/erislandy-lara-vs-tim-tszyu-pick",
-      "type": "article",
-      "summary": "On December 12 at the Cbus Super Stadium in Queensland, Erislandy Lara vs Tim Tszyu headlines a No Limit Boxing card, live on DAZN.",
-      "image": "https://media.bigfightweekend.com/wp-content/uploads/2026/12/TSZYUvSPENCE_end_260726_GT_0828-scaled.webp"
-    },
-    {
       "title": "‘I love to go to war’: David Benavidez primed for cruiserweight unification",
       "url": "https://www.badlefthook.com/boxing-news/120692/david-benavidez-primed-for-cruiserweight-unification-boxing-news-2026",
       "source": "Bad Left Hook",
@@ -1397,17 +1408,6 @@
       "summary": "Don Charles spoke to us on Daniel Dubois vs Joseph Parker and Andy Lee's comments.",
       "videoId": "X_o8kfBj3jg",
       "thumbnail": "https://i.ytimg.com/vi/X_o8kfBj3jg/hqdefault.jpg"
-    },
-    {
-      "title": "Warren dismisses Fury concerns - 'Boxing has saved him'",
-      "url": "https://www.skysports.com/boxing/news/12183/13619682/tyson-fury-concerns-dismissed-by-frank-warren-boxing-has-saved-him-fury-very-confident-ahead-of-anthony-joshua-bout",
-      "source": "Sky Sports Boxing",
-      "tag": "International",
-      "publishedAt": "2026-12-03T16:32:00.000Z",
-      "id": "ar:www.skysports.com/boxing/news/12183/13619682/tyson-fury-concerns-dismissed-by-frank-warren-boxing-has-saved-him-fury-very-confident-ahead-of-anthony-joshua-bout",
-      "type": "article",
-      "summary": "Promoter Frank Warren has dismissed concerns about Tyson Fury's mental health ahead of the Anthony Joshua fight and insisted that boxing has been the \"saviou…",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-tyson-fury-anthony-joshua_7423434.jpg?20261203143738"
     },
     {
       "title": "FRANK WARREN CLOWNS BEN SHALOM AFTER MARTIN BAKOLE EXIT TO ZUFFA: \"DIDN'T KNOW THEY WERE PROMOTING\"",

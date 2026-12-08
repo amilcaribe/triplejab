@@ -7,12 +7,12 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { parseSchedule } from './lib/parse-boards.ts';
 import { fetchRingRankings } from './lib/ring-rankings.ts';
-import { SCHEDULE_SOURCE } from '../src/data/boards.ts';
 
+const SCHEDULE_API = 'https://content.core.api.espn.com/v1/sports/news/12508267';
 const HEADERS = {
   'User-Agent':
     'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
-  Accept: 'text/html,application/xhtml+xml',
+  Accept: 'application/json,text/html;q=0.9',
   'Accept-Language': 'en-US,en;q=0.9',
 };
 
@@ -43,7 +43,12 @@ async function main() {
     console.warn(`[boards] WARN rankings: ${(e as Error).message}; keeping previous data`);
   }
   try {
-    const events = parseSchedule(await get(SCHEDULE_SOURCE));
+    // ESPN builds the article page in the browser, so a plain fetch of the page sees nothing.
+    // The same story is served as JSON; its "story" field is the HTML that parseSchedule reads.
+    const json = JSON.parse(await get(SCHEDULE_API)) as { headlines?: { story?: string }[] };
+    const story = json.headlines?.[0]?.story;
+    if (!story) throw new Error('ESPN story missing from API response');
+    const events = parseSchedule(story);
     if (events.length < 3) throw new Error(`only ${events.length} cards parsed`);
     await save('src/data/schedule.json', 'schedule', { events });
   } catch (e) {

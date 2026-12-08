@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-08T17:42:51.109Z",
+  "generatedAt": "2026-12-08T18:35:10.000Z",
   "items": [
+    {
+      "title": "Wladimir Klitschko makes his Fury-Joshua prediction: ‘Fury, don't make me come back’",
+      "url": "https://www.boxingscene.com/articles/wladimir-klitschko-makes-his-fury-joshua-prediction-fury-dont-make-me-come-back",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-08T18:28:30.000Z",
+      "id": "ar:www.boxingscene.com/articles/wladimir-klitschko-makes-his-fury-joshua-prediction-fury-dont-make-me-come-back",
+      "type": "article",
+      "summary": "Wladimir Klitschko has revealed who he is backing to win this Friday's long-awaited heavyweight showdown between his former opponents Tyson Fury and Anthony…"
+    },
+    {
+      "title": "\"DIFFICULT 12 MONTHS!\" Joe Cordina DETAILS his journey back to the ring on Fury Vs AJ undercard!",
+      "url": "https://www.youtube.com/watch?v=ZyCCXCwi6jE",
+      "source": "talkSPORT Boxing",
+      "tag": "International",
+      "publishedAt": "2026-12-08T18:00:04.000Z",
+      "id": "yt:ZyCCXCwi6jE",
+      "type": "video",
+      "summary": "Joe Cordina joins talkSPORT and explains the difficult journey he's been on to get on the Tyson Fury Vs Anthony Joshua undercard.",
+      "videoId": "ZyCCXCwi6jE",
+      "thumbnail": "https://i.ytimg.com/vi/ZyCCXCwi6jE/hqdefault.jpg"
+    },
+    {
+      "title": "ProBox TV announces results of paid membership launch and plans for 2027",
+      "url": "https://www.boxingscene.com/articles/probox-tv-announces-results-of-paid-membership-launch-and-plans-for-2027",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "id": "ar:www.boxingscene.com/articles/probox-tv-announces-results-of-paid-membership-launch-and-plans-for-2027",
+      "type": "article",
+      "summary": "ProBox TV will discontinue paid subscription and is now pursuing media licensing agreements after an experiment to establish an independent boxing business…"
+    },
+    {
+      "title": "DEONTAY WILDER REACTS TO TYSON FURY DROPPED IN SPARRING BEFORE ANTHONY JOSHUA FIGHT",
+      "url": "https://www.youtube.com/watch?v=1yIb6gyOQSI",
+      "source": "Pro Boxing Fans",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-08T17:55:52.000Z",
+      "id": "yt:1yIb6gyOQSI",
+      "type": "video",
+      "summary": "We spoke to Deontay Wilder in Cardiff on his fight with Martin Bakole and Tyson Fury vs Anthony Joshua.",
+      "videoId": "1yIb6gyOQSI",
+      "thumbnail": "https://i.ytimg.com/vi/1yIb6gyOQSI/hqdefault.jpg"
+    },
+    {
+      "title": "10 Bouts Added To MVP’s Paul Vs. Doumbé",
+      "url": "https://fightnews.com/10-bouts-added-to-mvps-paul-vs-doumbe/202123",
+      "source": "Fightnews",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-08T17:36:27.000Z",
+      "id": "ar:fightnews.com/10-bouts-added-to-mvps-paul-vs-doumbe/202123",
+      "type": "article",
+      "summary": "Most Valuable Promotions (MVP) today announced 10 additional bouts featuring four major world championship matchups and fighters from The post 10 Bouts Added…"
+    },
     {
       "title": "😳 LEAKED BIZARRE (MUST WATCH) FOOTAGE: ANTHONY JOSHUA HAS MASSIVE BLACK EYE IN LAST FURY PRESS CONF.",
       "url": "https://www.youtube.com/shorts/1DO5pUpDJbQ",
@@ -12,6 +66,27 @@
       "summary": "",
       "videoId": "1DO5pUpDJbQ",
       "thumbnail": "https://i.ytimg.com/vi/1DO5pUpDJbQ/hqdefault.jpg"
+    },
+    {
+      "title": "Rolle Vs Szabo For WBA Youth Title December 20",
+      "url": "https://fightnews.com/rolle-vs-szabo-for-wba-youth-title-december-20/202120",
+      "source": "Fightnews",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-08T17:18:53.000Z",
+      "id": "ar:fightnews.com/rolle-vs-szabo-for-wba-youth-title-december-20/202120",
+      "type": "article",
+      "summary": "By Per-Åke Persson As previously reported by fightnews.com 16-year old German Arminius Rolle (7-0, 6 KOs) has been The post Rolle Vs Szabo For WBA Youth Titl…"
+    },
+    {
+      "title": "Why the stakes are much higher for Anthony Joshua than Tyson Fury as he looks for career-defining win",
+      "url": "\n                                                https://www.cbssports.com/boxing/news/anthony-joshua-tyson-fury-stakes-career-defining-win/\n                    ",
+      "source": "CBS Sports Boxing",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-08T17:10:58.000Z",
+      "id": "ar:www.cbssports.com/boxing/news/anthony-joshua-tyson-fury-stakes-career-defining-win",
+      "type": "article",
+      "summary": "Joshua may have some great accomplishments in his career, but his resume is still missing one glaring thing",
+      "image": "https://sportshub.cbsistatic.com/i/2026/12/08/c74349a4-e20f-4189-9e89-f0c32995de71/anthony-joshua-shrug.jpg"
     },
     {
       "title": "😂 “Because he’s my uncle!” Frazer Clarke & Dave Allen (The Verdict) rank British Boxers out of 10! 🥊",
@@ -168,6 +243,17 @@
       "type": "article",
       "summary": "Tyson Fury and Anthony Joshua’s showdown takes place this week, and fans and fighters alike are debating who will come out on top.",
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796736354281991101/Fury-and-Joshua-with-Nigel-Benn.jpg"
+    },
+    {
+      "title": "Risk of contracting flu a worry for Fury and Joshua",
+      "url": "https://www.skysports.com/boxing/news/12183/13621538/fury-vs-joshua-high-risk-of-illness-a-concern-for-both-tyson-fury-and-anthony-joshua-amid-record-flu-diagnoses-in-uk",
+      "source": "Sky Sports Boxing",
+      "tag": "International",
+      "publishedAt": "2026-12-08T13:28:00.000Z",
+      "id": "ar:www.skysports.com/boxing/news/12183/13621538/fury-vs-joshua-high-risk-of-illness-a-concern-for-both-tyson-fury-and-anthony-joshua-amid-record-flu-diagnoses-in-uk",
+      "type": "article",
+      "summary": "Tyson Fury and Anthony Joshua are both taking preventative measures to avoid illness in the build-up to their heavyweight clash in Cardiff.",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-tyson-fury-boxing_7427560.jpg?20261208080009"
     },
     {
       "title": "‘We want to give them a real treat’: Tyson Fury looks forward to weekend fight with Anthony Joshua",
@@ -481,26 +567,6 @@
       "id": "ar:fightnews.com/brackets-set-for-the-2026-usa-boxing-national-championships-in-lafayette-louisiana/202081",
       "type": "article",
       "summary": "The 2026 USA Boxing National Championships brackets are set and will officially kick off Monday, December 7, at The post Brackets Set For The 2026 USA Boxing…"
-    },
-    {
-      "title": "The Payment Spayce Boxing Series On February 17: Heavyweight Alexis Barrière Kicks Off I-Box’s 2027 Season",
-      "url": "https://fightnews.com/the-payment-spayce-boxing-series-on-february-17-heavyweight-alexis-barriere-kicks-off-i-boxs-2027-season/202078",
-      "source": "Fightnews",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-07T21:38:50.000Z",
-      "id": "ar:fightnews.com/the-payment-spayce-boxing-series-on-february-17-heavyweight-alexis-barriere-kicks-off-i-boxs-2027-season/202078",
-      "type": "article",
-      "summary": "On February 17, 2027, at the Cabaret du Casino de Montréal, Saint-Jean-sur-Richelieu heavyweight Alexis “The Great” Barrière (14-1, The post The Payment Spay…"
-    },
-    {
-      "title": "A New Threat Emerges At Bantamweight: Puerto Rico’s Caleb Tirado Closes 2026 Undefeated",
-      "url": "https://fightnews.com/a-new-threat-emerges-at-bantamweight-puerto-ricos-caleb-tirado-closes-2026-undefeated/202075",
-      "source": "Fightnews",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-07T21:32:37.000Z",
-      "id": "ar:fightnews.com/a-new-threat-emerges-at-bantamweight-puerto-ricos-caleb-tirado-closes-2026-undefeated/202075",
-      "type": "article",
-      "summary": "Puerto Rico’s rich boxing tradition has an exciting new name to watch."
     },
     {
       "title": "Paul wants AJ rematch: 'That outcome would be different with full camp'",
@@ -1140,18 +1206,6 @@
       "image": "https://media.bigfightweekend.com/wp-content/uploads/2026/12/9L8A0662-scaled.webp"
     },
     {
-      "title": "Fight Night with Adam Catterall & Spencer Oliver | 05-Dec-26",
-      "url": "https://www.youtube.com/watch?v=PRvbz_QU1zY",
-      "source": "talkSPORT Boxing",
-      "tag": "International",
-      "publishedAt": "2026-12-06T00:05:05.000Z",
-      "id": "yt:PRvbz_QU1zY",
-      "type": "video",
-      "summary": "The latest from the world of boxing, including interviews with some of the biggest names in the sport.",
-      "videoId": "PRvbz_QU1zY",
-      "thumbnail": "https://i.ytimg.com/vi/PRvbz_QU1zY/hqdefault.jpg"
-    },
-    {
       "title": "David Benavidez vs. Michal Cieslak fight predictions, undercard, odds, start time for title showdown",
       "url": "\n                                                https://www.cbssports.com/boxing/news/david-benavidez-vs-michal-cieslak-fight-predictions-start-time-odds-undercard-where-to-watch/\n                    ",
       "source": "CBS Sports Boxing",
@@ -1161,26 +1215,6 @@
       "type": "article",
       "summary": "The unified cruiserweight champion looks to add another jewel to his collection on Saturday night in Arizona",
       "image": "https://sportshub.cbsistatic.com/i/2026/12/04/b9a2a16e-353e-4941-8883-cbd34a98f923/benavidez-ciselak-presser.jpg"
-    },
-    {
-      "title": "Grief-stricken Conah Walker scores sensational KO of Alexis Rocha",
-      "url": "https://www.boxingscene.com/articles/grief-stricken-conah-walker-scores-sensational-ko-of-alexis-rocha",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-05T22:24:05.000Z",
-      "id": "ar:www.boxingscene.com/articles/grief-stricken-conah-walker-scores-sensational-ko-of-alexis-rocha",
-      "type": "article",
-      "summary": "Fighting just weeks after the death of his mother, Conah Walker produces a sensational second-round knockout of Alexis Rocha in a WBA welterweight title…"
-    },
-    {
-      "title": "Galal Yafai stops Eduardo Ajito on return to the ring",
-      "url": "https://www.boxingscene.com/articles/galal-yafai-stops-eduardo-ajito-on-return-to-the-ring",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-05T21:24:24.000Z",
-      "id": "ar:www.boxingscene.com/articles/galal-yafai-stops-eduardo-ajito-on-return-to-the-ring",
-      "type": "article",
-      "summary": "Galal Yafai made a successful return with a stoppage victory over Eduardo Ajito in Wolverhampton, England, after 17 months out of the ring."
     },
     {
       "title": "\"WE WANT HANEY TO FAIL VADA TEST\" ! DEVIN HANEY SHUTS DOWN SHAKUR, HITCHINS, RYAN CLAIMS & NOT THIS",
@@ -1239,17 +1273,6 @@
       "summary": "Ben Shalom reacts to Adam Azim's win over Gabriel Gollaz Valenzuela, Fran Hennessy's victory, Frazer Clarke and Frank Warren's comments.",
       "videoId": "IXiCegqSU5Y",
       "thumbnail": "https://i.ytimg.com/vi/IXiCegqSU5Y/hqdefault.jpg"
-    },
-    {
-      "title": "Azim lines up world title fight after dominant win",
-      "url": "https://www.skysports.com/boxing/news/12183/13620162/adam-azim-lines-up-world-title-fight-after-dominant-win-over-gabriel-gollaz-valenzuela-at-copper-box-arena",
-      "source": "Sky Sports Boxing",
-      "tag": "International",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "id": "ar:www.skysports.com/boxing/news/12183/13620162/adam-azim-lines-up-world-title-fight-after-dominant-win-over-gabriel-gollaz-valenzuela-at-copper-box-arena",
-      "type": "article",
-      "summary": "Adam Azim has lined up a world title fight after flooring Gabriel Gollaz Valenzuela in a dominant victory.",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-adam-azim-boxing_7424735.jpg?20261205074026"
     },
     {
       "title": "Nelson: McKenna should have bullied opponent till it was unbearable",
@@ -1529,18 +1552,6 @@
       "thumbnail": "https://i.ytimg.com/vi/iwkiAOAMW4g/hqdefault.jpg"
     },
     {
-      "title": "\"TONY BELLEW, I WILL GLADLY PUNCH YOU UP\" - CHASE DE MOOR LOSES IT, SLAMS TYSON FURY SON PRINCE FURY",
-      "url": "https://www.youtube.com/watch?v=OS4xTwxB_5g",
-      "source": "Pro Boxing Fans",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-01T17:00:09.000Z",
-      "id": "yt:OS4xTwxB_5g",
-      "type": "video",
-      "summary": "Chase DeMoor discusses his fight with Andrei Arlovski on December 20, his beef with Tony Bellew, his heavyweight hitlist and Prince Fury.",
-      "videoId": "OS4xTwxB_5g",
-      "thumbnail": "https://i.ytimg.com/vi/OS4xTwxB_5g/hqdefault.jpg"
-    },
-    {
       "title": "WHAT'S GOING ON WITH TEAM HANEY?",
       "url": "https://www.youtube.com/watch?v=pmr12gOBx1Y",
       "source": "BoxingWave",
@@ -1802,17 +1813,6 @@
       "type": "article",
       "summary": "The new unified champion has appeared on the cusp of greatness in recent year before reaching new heights",
       "image": "https://sportshub.cbsistatic.com/i/2026/10/28/2218ea29-3450-416a-b24c-94773ee62fa3/oshaquie-foster-p4p-october-2026.jpg"
-    },
-    {
-      "title": "O'Shaquie Foster dominates Emanuel Navarrete to become unified junior lightweight champion",
-      "url": "\n                                                https://www.cbssports.com/boxing/news/oshaquie-foster-vs-emanuel-navarrete-results-highlights-winner/\n                    ",
-      "source": "CBS Sports Boxing",
-      "tag": "Fight News",
-      "publishedAt": "2026-10-25T04:24:16.000Z",
-      "id": "ar:www.cbssports.com/boxing/news/oshaquie-foster-vs-emanuel-navarrete-results-highlights-winner",
-      "type": "article",
-      "summary": "Foster put on a masterful performance to claim two more titles on Saturday",
-      "image": "https://sportshub.cbsistatic.com/i/2026/10/25/4fb6fe70-6d4a-420c-9b42-8c7c8f65ff1f/oshaquie-foster-celebrate.jpg"
     },
     {
       "title": "No Rematch: Teófimo López wants to be undisputed.",

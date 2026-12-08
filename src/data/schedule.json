@@ -1,244 +1,6 @@
 {
- "generatedAt": "2026-12-05T22:00:58.372Z",
+ "generatedAt": "2026-12-08T20:45:45.524Z",
  "events": [
-  {
-   "date": "2026-12-05",
-   "venue": "Glendale, Arizona",
-   "network": "DAZN and Prime Video PPV",
-   "bouts": [
-    {
-     "a": "David Benavidez",
-     "b": "Michal Cieslak",
-     "rounds": "12 rounds",
-     "detail": "for Benavidez's WBA and WBO cruiserweight titles and Cieslak's WBC cruiserweight title",
-     "title": true
-    },
-    {
-     "a": "Vergil Ortiz Jr.",
-     "b": "Brian Mendoza",
-     "rounds": "12 rounds",
-     "detail": "middleweights",
-     "title": false
-    },
-    {
-     "a": "Emiliano Vargas",
-     "b": "Omar Juarez",
-     "rounds": "10 rounds",
-     "detail": "junior welterweights",
-     "title": false
-    },
-    {
-     "a": "Nikita Tszyu",
-     "b": "Robert Valenzuela Jr.",
-     "rounds": "8 rounds",
-     "detail": "junior middleweights",
-     "title": false
-    },
-    {
-     "a": "Marco Romero",
-     "b": "Cruse Stewart",
-     "rounds": "8 rounds",
-     "detail": "middleweights",
-     "title": false
-    },
-    {
-     "a": "Elijah Garcia",
-     "b": "Thomas O'Toole",
-     "rounds": "10 rounds",
-     "detail": "super middleweights",
-     "title": false
-    },
-    {
-     "a": "Luis Nunez",
-     "b": "Toshiki Shimomachi",
-     "rounds": "12 rounds",
-     "detail": "featherweights",
-     "title": false
-    },
-    {
-     "a": "Eric Priest",
-     "b": "Eronim Aradoaie",
-     "rounds": "8 rounds",
-     "detail": "middleweights",
-     "title": false
-    },
-    {
-     "a": "Julio Ocampo Hernandez",
-     "b": "Efrain Cruz",
-     "rounds": "6 rounds",
-     "detail": "junior welterweights",
-     "title": false
-    },
-    {
-     "a": "Naomy Valle",
-     "b": "Ashley Roxana Felix Guadarrama",
-     "rounds": "6 rounds",
-     "detail": "women's junior flyweights",
-     "title": false
-    },
-    {
-     "a": "Brayan Gonzalez",
-     "b": "Victor Torres",
-     "rounds": "4 rounds",
-     "detail": "featherweights",
-     "title": false
-    },
-    {
-     "a": "Aldo Blancas",
-     "b": "Ralie Gulley",
-     "rounds": "4 rounds",
-     "detail": "junior welterweights",
-     "title": false
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "venue": "Bayamon, Puerto Rico",
-   "network": "Wynn Records Network",
-   "bouts": [
-    {
-     "a": "Litzy Vazquez",
-     "b": "Stephanie Pineiro",
-     "rounds": "10 rounds",
-     "detail": "for the vacant WBA and WBC women's junior welterweight titles",
-     "title": true
-    },
-    {
-     "a": "Joshua Pagan",
-     "b": "Orlando Gonzalez",
-     "rounds": "10 rounds",
-     "detail": "lightweights",
-     "title": false
-    },
-    {
-     "a": "Ashleyann Lozada",
-     "b": "Veronica Tosi",
-     "rounds": "10 rounds",
-     "detail": "women's junior featherweights",
-     "title": false
-    },
-    {
-     "a": "Curmel Moton",
-     "b": "Andres Reyes",
-     "rounds": "10 rounds",
-     "detail": "junior welterweights",
-     "title": false
-    },
-    {
-     "a": "Olajuwon Acosta",
-     "b": "Andres Oswaldo Olivas Alvarez",
-     "rounds": "10 rounds",
-     "detail": "junior bantamweights",
-     "title": false
-    },
-    {
-     "a": "William Adrian Ortiz Rivera",
-     "b": "Jaime Alonso Cordoba",
-     "rounds": "8 rounds",
-     "detail": "welterweights",
-     "title": false
-    },
-    {
-     "a": "Yandiel Lozano",
-     "b": "Ellison J. Rivera-Gonzalez",
-     "rounds": "6 rounds",
-     "detail": "featherweights",
-     "title": false
-    },
-    {
-     "a": "Caleb Tirado",
-     "b": "Angel Munoz",
-     "rounds": "6 rounds",
-     "detail": "bantamweights",
-     "title": false
-    },
-    {
-     "a": "Manuel E. Febus-Matos",
-     "b": "Andres Caraballo",
-     "rounds": "6 rounds",
-     "detail": "junior lightweights",
-     "title": false
-    },
-    {
-     "a": "Juliam Gabriel Ortiz Rivera",
-     "b": "Julio Perez",
-     "rounds": "4 rounds",
-     "detail": "lightweights",
-     "title": false
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "venue": "Wolverhampton, England",
-   "network": "DAZN",
-   "bouts": [
-    {
-     "a": "Conah Walker",
-     "b": "Alexis Rocha",
-     "rounds": "10 rounds",
-     "detail": "welterweights",
-     "title": false
-    },
-    {
-     "a": "Tiah Mai Ayton",
-     "b": "Tori-Ellis Willetts",
-     "rounds": "10 rounds",
-     "detail": "women's featherweights",
-     "title": false
-    },
-    {
-     "a": "William Crolla",
-     "b": "Billy Stanbury",
-     "rounds": "10 rounds",
-     "detail": "junior middleweights",
-     "title": false
-    },
-    {
-     "a": "Galal Yafai",
-     "b": "Eduardo Ajito",
-     "rounds": "10 rounds",
-     "detail": "flyweights",
-     "title": false
-    },
-    {
-     "a": "Pat McCormack",
-     "b": "TBA",
-     "rounds": "8 rounds",
-     "detail": "welterweights",
-     "title": false
-    },
-    {
-     "a": "Connor Mitchell",
-     "b": "Fernando Morillo",
-     "rounds": "6 rounds",
-     "detail": "featherweights",
-     "title": false
-    },
-    {
-     "a": "Harley Burrows",
-     "b": "Giulio Fiorillo",
-     "rounds": "6 rounds",
-     "detail": "middleweights",
-     "title": false
-    },
-    {
-     "a": "Adam Maca",
-     "b": "Alejandro Morales Chazaro",
-     "rounds": "6 rounds",
-     "detail": "featherweights",
-     "title": false
-    },
-    {
-     "a": "Louie Ward",
-     "b": "James Francis",
-     "rounds": "6 rounds",
-     "detail": "junior lightweights",
-     "title": false
-    }
-   ]
-  },
   {
    "date": "2026-12-10",
    "venue": "Cardiff, Wales",
@@ -683,6 +445,76 @@
      "b": "Craig Morgan",
      "rounds": "8 rounds",
      "detail": "lightweights",
+     "title": false
+    },
+    {
+     "a": "Tamm Thibeault",
+     "b": "Melinda Watpool",
+     "rounds": "10 rounds",
+     "detail": "for Thibeault's WBO and IBF women's middleweight titles",
+     "title": true
+    },
+    {
+     "a": "Skye Nicolson",
+     "b": "Narymane Benloucif Berche",
+     "rounds": "10 rounds",
+     "detail": "for Nicolson's women's WBC junior featherweight title",
+     "title": true
+    },
+    {
+     "a": "Mizuki Hiruta",
+     "b": "Stephanie Silva",
+     "rounds": "10 rounds",
+     "detail": "for Hiruta's WBO women's junior bantamweight title",
+     "title": true
+    },
+    {
+     "a": "Yokasta Valle",
+     "b": "Brook Sibrian",
+     "rounds": "10 rounds",
+     "detail": "for Valle's WBC women's strawweight title",
+     "title": true
+    },
+    {
+     "a": "Avious Griffin",
+     "b": "Jhan Carlos Ubarnes",
+     "rounds": "10 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Nelvie Tiafack",
+     "b": "Seun Salami",
+     "rounds": "8 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Luan Medeiros",
+     "b": "Keshan Jacoby Koaly",
+     "rounds": "8 rounds",
+     "detail": "lightweights",
+     "title": false
+    },
+    {
+     "a": "Pedro Conceicao",
+     "b": "Noah Villaverde",
+     "rounds": "6 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Albina Moldazhanova",
+     "b": "Helene Connart",
+     "rounds": "8 rounds",
+     "detail": "women's junior welterweights",
+     "title": false
+    },
+    {
+     "a": "Anahit Aroyan",
+     "b": "Sharadene Fortuin",
+     "rounds": "10 rounds",
+     "detail": "women's bantamweights",
      "title": false
     }
    ]

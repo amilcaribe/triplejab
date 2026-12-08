@@ -36,7 +36,9 @@ async function save(path: string, key: string, next: Record<string, unknown>) {
 async function main() {
   try {
     const divisions = await fetchRingRankings();
-    if (divisions.length < 10) throw new Error(`only ${divisions.length} divisions fetched`);
+    const lists = divisions.reduce((n, d) => n + d.lists.length, 0);
+    // 17 divisions x 5 lists = 85 normally. A much lower count means part of the fetch failed; keep the old data.
+    if (divisions.length < 15 || lists < 80) throw new Error(`incomplete fetch: ${divisions.length} divisions, ${lists} lists`);
     const updated = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' });
     await save('src/data/rankings.json', 'rankings', { updated, divisions });
   } catch (e) {

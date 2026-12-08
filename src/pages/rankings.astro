@@ -9,12 +9,12 @@ const bodyOrder = (b: string) => {
   return i < 0 ? 99 : i;
 };
 ---
-<Layout title="Boxing Rankings" description="Top 15 boxing rankings in every weight class from the WBC, WBA, IBF and WBO, with the current champions.">
+<Layout title="Boxing Rankings" description="Boxing rankings in every weight class from The Ring and the WBC, WBA, IBF and WBO, with the current champions.">
   <section class="mx-auto max-w-7xl px-5 pt-12 md:pt-16">
     <p class="label">Rankings</p>
     <h1 class="mt-2 text-4xl font-bold tracking-tight md:text-6xl">Boxing Rankings</h1>
     <p class="mt-3 max-w-2xl text-lg leading-7 text-muted">
-      The top 15 in every weight class from the four major sanctioning bodies, plus who holds each belt.
+      The top ten in every weight class from The Ring and the four major sanctioning bodies, plus who holds each belt.
       {rankings.updated && <> Updated {rankings.updated}.</>}
     </p>
 
@@ -48,7 +48,7 @@ const bodyOrder = (b: string) => {
                 </div>
               )}
 
-              <div class="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+              <div class="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-5">
                 {[...d.lists].sort((a, b) => bodyOrder(a.body) - bodyOrder(b.body)).map((l) => (
                   <div class="rounded-2xl bg-mist p-5">
                     <div class="flex items-baseline justify-between">
@@ -71,14 +71,14 @@ const bodyOrder = (b: string) => {
         </div>
 
         <p class="mt-10 text-sm text-muted">
-          Rankings from <a href={RANKINGS_SOURCE} target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-ink">BoxingScene</a>.
-          Each sanctioning body publishes its list on its own schedule, so the dates above differ.
+          Rankings from <a href={RANKINGS_SOURCE} target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-ink">The Ring</a>.
+          Each list is updated on its own schedule, so the dates above differ.
         </p>
       </>
     ) : (
       <p class="mt-12 rounded-2xl bg-mist p-8 text-muted">
         Rankings will appear here after the next update. In the meantime, see them at
-        <a href={RANKINGS_SOURCE} target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-ink">BoxingScene</a>.
+        <a href={RANKINGS_SOURCE} target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-ink">The Ring</a>.
       </p>
     )}
   </section>

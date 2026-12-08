@@ -1,12 +1,13 @@
 /**
- * Refreshes src/data/rankings.json (BoxingScene) and src/data/schedule.json (ESPN).
+ * Refreshes src/data/rankings.json (The Ring) and src/data/schedule.json (ESPN).
  * Each source is independent: if one fails or parses to nothing, its previous JSON is kept.
  * Files are only rewritten when the content actually changed, so unchanged runs don't commit or redeploy.
  */
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { parseRankings, parseSchedule } from './lib/parse-boards.ts';
-import { RANKINGS_SOURCE, SCHEDULE_SOURCE } from '../src/data/boards.ts';
+import { parseSchedule } from './lib/parse-boards.ts';
+import { fetchRingRankings } from './lib/ring-rankings.ts';
+import { SCHEDULE_SOURCE } from '../src/data/boards.ts';
 
 const HEADERS = {
   'User-Agent':
@@ -34,8 +35,9 @@ async function save(path: string, key: string, next: Record<string, unknown>) {
 
 async function main() {
   try {
-    const { updated, divisions } = parseRankings(await get(RANKINGS_SOURCE));
-    if (divisions.length < 10) throw new Error(`only ${divisions.length} divisions parsed`);
+    const divisions = await fetchRingRankings();
+    if (divisions.length < 10) throw new Error(`only ${divisions.length} divisions fetched`);
+    const updated = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' });
     await save('src/data/rankings.json', 'rankings', { updated, divisions });
   } catch (e) {
     console.warn(`[boards] WARN rankings: ${(e as Error).message}; keeping previous data`);

@@ -43,7 +43,7 @@ const HEADERS = {
 };
 
 async function getJson<T>(path: string): Promise<T> {
-  const res = await fetch(BASE + path, { headers: HEADERS, signal: AbortSignal.timeout(25_000) });
+  const res = await fetch(BASE + path, { headers: HEADERS, signal: AbortSignal.timeout(15_000) });
   if (!res.ok) throw new Error(`HTTP ${res.status} for ${path.split('?')[0]}`);
   return (await res.json()) as T;
 }
@@ -55,19 +55,25 @@ interface ApiDivision { id: string; gender: string; weightClass: { weightClassNa
 interface ApiRanking { updatedAt?: string; useChampionAndInterimChampion?: boolean; rankFighters?: { fighter: { name: string } }[] }
 
 export async function fetchRingRankings(): Promise<Division[]> {
-  // data[org][lowercase division name] = ranking
+  // data[org][lowercase division name] = ranking. Requests run in parallel so a refresh takes seconds.
   const data: Record<string, Record<string, ApiRanking>> = {};
-  for (const [org, , id] of ORGS) {
-    data[org] = {};
-    const list = await getJson<ApiDivision[]>(`/api/fighter/division?orgId=${id}`);
-    for (const d of list.filter((x) => x.gender === 'male')) {
-      try {
-        data[org][d.weightClass.weightClassName.toLowerCase()] = await getJson<ApiRanking>(`/api/fighter/ranking?division=${d.id}`);
-      } catch {
-        // skip this one list; the others still publish
-      }
-    }
-  }
+  await Promise.all(
+    ORGS.map(async ([org, , id]) => {
+      data[org] = {};
+      const list = await getJson<ApiDivision[]>(`/api/fighter/division?orgId=${id}`);
+      await Promise.all(
+        list
+          .filter((x) => x.gender === 'male')
+          .map(async (d) => {
+            try {
+              data[org][d.weightClass.weightClassName.toLowerCase()] = await getJson<ApiRanking>(`/api/fighter/ranking?division=${d.id}`);
+            } catch {
+              // skip this one list; the others still publish
+            }
+          }),
+      );
+    }),
+  );
 
   return DIVISIONS.map(([name, weight]) => {
     const holders: { bodies: string[]; name: string }[] = [];

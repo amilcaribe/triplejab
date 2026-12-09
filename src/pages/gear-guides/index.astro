@@ -5,7 +5,7 @@ import { getGuides } from '../../data/guides';
 const guides = await getGuides();
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 ---
-<Layout title="Gear Guides" description="Honest buyer's guides to boxing gloves, wraps, headgear and training gear.">
+<Layout title="Boxing Gear Guides: Gloves, Wraps & More" description="Honest buyer's guides to boxing gloves, hand wraps, headgear and training gear: what to buy, what to skip and why." crumbs={[{ name: 'Gear Guides', path: '/gear-guides/' }]} jsonLd={[{ '@type': 'CollectionPage', name: 'Boxing Gear Guides', url: 'https://www.triplejab.com/gear-guides/', mainEntity: { '@type': 'ItemList', itemListElement: guides.map((g, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://www.triplejab.com/gear-guides/${g.id}/`, name: g.data.title })) } }]}>
   <section class="mx-auto max-w-7xl px-5 pt-12 md:pt-16">
     <p class="label">Buyer's Guides</p>
     <h1 class="mt-2 text-4xl font-bold tracking-tight md:text-6xl">Gear Guides</h1>
@@ -16,7 +16,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'long', day: 'nu
         {guides.map((g) => (
           <a href={`/gear-guides/${g.id}`} class="group flex flex-col overflow-hidden rounded-2xl bg-mist transition hover:-translate-y-0.5 hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)]">
             {g.data.heroImage
-              ? <img src={g.data.heroImage} alt="" loading="lazy" class="aspect-[16/9] w-full object-cover" />
+              ? <img src={g.data.heroImage} alt={g.data.title} loading="lazy" decoding="async" class="aspect-[16/9] w-full object-cover" />
               : <div class="flex aspect-[16/9] items-end bg-black p-6"><span class="text-xl font-bold tracking-tight text-white">{g.data.title}</span></div>}
             <div class="p-5">
               <p class="label">Guide · {fmt(g.data.updatedDate ?? g.data.publishDate)}</p>

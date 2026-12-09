@@ -12,6 +12,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { EXCLUDE_KEYWORDS, ALWAYS_KEEP_KEYWORDS, BLOCKED_KEYWORDS, BLOCKED_SOURCES } from '../src/data/filters.ts';
 import type { FeedItem, FeedCache, FeedType } from '../src/data/types.ts';
+import { detectLang } from '../src/data/lang.ts';
 
 const SOURCES = new URL('../src/data/sources.json', import.meta.url);
 const CACHE = new URL('../src/data/feed-cache.json', import.meta.url);
@@ -21,8 +22,8 @@ const PER_FEED = 20;
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
-type Source = { name: string; url: string; tag: string };
-type Sources = { articles: Source[]; videos: Source[]; highlights?: Source[]; podcasts: Source[] };
+type Source = { name: string; url: string; tag: string; lang?: string };
+type Sources = { articles: Source[]; videos: Source[]; highlights?: Source[]; podcasts: Source[]; intl?: Record<string, Source[]> };
 
 type RawItem = Record<string, any>;
 const parser: Parser<Record<string, unknown>, RawItem> = new Parser({
@@ -47,7 +48,7 @@ const clean = (s: unknown): string =>
 
 const summarize = (s: string): string => {
   if (!s) return '';
-  const first = s.match(/^(.{20,}?[.!?])(\s|$)/)?.[1] ?? s;
+  const first = s.match(/^(.{20,}?[.!?。])(\s|$)/)?.[1] ?? s;
   return first.length > 160 ? first.slice(0, 157).trimEnd() + '…' : first;
 };
 
@@ -87,12 +88,16 @@ function normalize(raw: RawItem, src: Source, type: FeedType): FeedItem | null {
   const date = new Date(raw.isoDate ?? raw.pubDate ?? '');
   if (!title || !url || isNaN(date.getTime())) return null;
 
+  // Google News headlines end with " - Outlet"; show the outlet as the source and drop the duplicate summary.
+  const isGoogle = /news\.google\./.test(src.url);
+  const gm = isGoogle ? title.match(/^(.*\S)\s+-\s+([^-]{2,60})$/) : null;
   const base = {
-    title,
+    title: gm ? gm[1] : title,
     url,
-    source: src.name,
+    source: gm ? gm[2].trim() : src.name,
     tag: src.tag,
     publishedAt: date.toISOString(),
+    ...(src.lang ? { lang: src.lang, feed: src.name } : {}),
   };
 
   if (type === 'video') {
@@ -127,7 +132,7 @@ function normalize(raw: RawItem, src: Source, type: FeedType): FeedItem | null {
     ...base,
     id: `ar:${normUrl(url)}`,
     type,
-    summary: summarize(clean(raw.contentSnippet ?? raw.summary ?? raw.content)),
+    summary: isGoogle ? '' : summarize(clean(raw.contentSnippet ?? raw.summary ?? raw.content)),
     image: pickImage(raw),
   };
 }
@@ -192,6 +197,9 @@ async function main() {
     ...allowed(sources.articles).map((src) => ({ src, type: 'article' as const })),
     ...allowed(sources.videos).map((src) => ({ src, type: 'video' as const })),
     ...allowed(sources.podcasts).map((src) => ({ src, type: 'audio' as const })),
+    ...Object.entries(sources.intl ?? {}).flatMap(([lang, list]) =>
+      allowed(list).map((l) => ({ src: { ...l, lang }, type: 'article' as const })),
+    ),
   ];
 
   const results = await Promise.allSettled(jobs.map((j) => fetchSource(j.src, j.type)));
@@ -209,16 +217,24 @@ async function main() {
       failures++;
       const reason = (r.reason as Error)?.message ?? String(r.reason);
       console.warn(`[feeds] WARN ${src.name}: ${reason}`);
-      const kept = previous.items.filter((it) => it.source === src.name && it.type === type);
+      const kept = previous.items.filter((it) => (src.lang ? it.lang === src.lang && it.feed === src.name : !it.lang && it.source === src.name) && it.type === type);
       all.push(...kept);
       summary.push(`  ✗ ${src.name}: failed, kept ${kept.length} cached`);
     }
   });
 
+  // Language guard: some English feeds mix in other languages (Fightnews posts Spanish stories).
+  // Spanish ones move to the /es page; anything else non-English is dropped from the English pages.
+  const guarded = all.flatMap((it): FeedItem[] => {
+    if (it.type !== 'article' || it.lang) return [it];
+    const l = detectLang(it.title);
+    return l === 'en' ? [it] : l === 'es' ? [{ ...it, lang: 'es' }] : [];
+  });
+
   // De-duplicate: videos by YouTube ID (first occurrence wins), others by URL then title.
   const seenIds = new Set<string>();
   const seenTitles = new Set<string>();
-  const deduped = all.filter((it) => {
+  const deduped = guarded.filter((it) => {
     if (seenIds.has(it.id)) return false;
     seenIds.add(it.id);
     if (it.type !== 'video') {

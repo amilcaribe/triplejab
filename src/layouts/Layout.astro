@@ -4,6 +4,7 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE, ADSENSE_CLIENT } from '../data/site';
+import { LANGS } from '../data/lang';
 
 interface Props {
   title?: string;
@@ -12,11 +13,35 @@ interface Props {
   type?: 'website' | 'article';
   ads?: boolean;
   lang?: string;
+  noindex?: boolean;
+  /** Emit hreflang alternates (home + language sections). */
+  hreflang?: boolean;
+  /** Breadcrumb trail after Home, e.g. [{ name: 'Audio', path: '/audio/' }]. */
+  crumbs?: { name: string; path: string }[];
+  /** Extra schema.org nodes for this page. */
+  jsonLd?: Record<string, unknown>[];
+  published?: Date;
+  modified?: Date;
 }
-const { title, description = SITE.description, image, type = 'website', ads = false, lang = 'en' } = Astro.props;
-const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — Boxing News, Video & Podcasts`;
+const { title, description = SITE.description, image, type = 'website', ads = false, lang = 'en', noindex = false, hreflang = false, crumbs = [], jsonLd = [], published, modified } = Astro.props;
+const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name}: Boxing News, Video, Rankings & Schedule`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const ogImage = image ? new URL(image, Astro.site).href : undefined;
+const abs = (u: string) => (/^https?:/.test(u) ? u : new URL(u, Astro.site).href);
+const ogImage = abs(image ?? '/og-default.png');
+const ogLocale = ({ en: 'en_US', es: 'es_ES', fr: 'fr_FR', ru: 'ru_RU', ja: 'ja_JP', pt: 'pt_BR', de: 'de_DE' } as Record<string, string>)[lang] ?? 'en_US';
+const graph: Record<string, unknown>[] = [
+  { '@type': 'Organization', '@id': `${SITE.url}/#org`, name: SITE.name, url: SITE.url, logo: { '@type': 'ImageObject', url: `${SITE.url}/og-default.png` }, sameAs: [SITE.shop] },
+  { '@type': 'WebSite', '@id': `${SITE.url}/#website`, url: SITE.url, name: SITE.name, description: SITE.description, inLanguage: 'en', publisher: { '@id': `${SITE.url}/#org` } },
+  { '@type': 'WebPage', '@id': `${canonical}#page`, url: canonical, name: fullTitle, description, inLanguage: lang, isPartOf: { '@id': `${SITE.url}/#website` }, primaryImageOfPage: { '@type': 'ImageObject', url: ogImage } },
+];
+if (crumbs.length) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: [{ name: 'Home', path: '/' }, ...crumbs].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: abs(c.path) })),
+  });
+}
+graph.push(...jsonLd);
+const ld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
 ---
 <!doctype html>
 <html lang={lang}>
@@ -26,6 +51,11 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
+    {hreflang && <link rel="alternate" hreflang="en" href={`${SITE.url}/`} />}
+    {hreflang && LANGS.map((l) => <link rel="alternate" hreflang={l.html} href={`${SITE.url}/${l.code}/`} />)}
+    {hreflang && <link rel="alternate" hreflang="x-default" href={`${SITE.url}/`} />}
+    <link rel="alternate" type="application/rss+xml" title="TripleJab gear guides" href="/feed.xml" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="theme-color" content="#000000" />
@@ -34,10 +64,16 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    {ogImage && <meta property="og:image" content={ogImage} />}
-    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <meta property="og:locale" content={ogLocale} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={title ?? SITE.name} />
+    {type === 'article' && published && <meta property="article:published_time" content={published.toISOString()} />}
+    {type === 'article' && (modified ?? published) && <meta property="article:modified_time" content={(modified ?? published)!.toISOString()} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImage} />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
+    <script type="application/ld+json" set:html={ld}></script>
     {ADSENSE_CLIENT && (
       <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>
     )}

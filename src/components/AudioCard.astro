@@ -2,8 +2,8 @@
 import type { FeedItem } from '../data/types';
 import RelTime from './RelTime.astro';
 import 'lite-youtube-embed/src/lite-yt-embed.css';
-interface Props { item: FeedItem }
-const { item } = Astro.props;
+interface Props { item: FeedItem; class?: string }
+const { item, class: cls = '' } = Astro.props;
 
 const fmtDuration = (d?: string) => {
   if (!d) return '';
@@ -18,7 +18,7 @@ const fmtDuration = (d?: string) => {
 const dur = fmtDuration(item.duration);
 ---
 {item.videoId ? (
-<article class="flex h-full flex-col">
+<article class:list={['flex h-full flex-col', item.videoId ? 'max-w-[360px]' : '', cls]}>
   <div class="overflow-hidden rounded-2xl bg-black">
     <lite-youtube videoid={item.videoId} playlabel={`Play: ${item.title}`} style={`background-image:url('${item.thumbnail}')`}></lite-youtube>
   </div>

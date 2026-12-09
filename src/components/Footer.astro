@@ -1,5 +1,6 @@
 ---
 import { NAV, SITE } from '../data/site';
+import { LANGS } from '../data/lang';
 const year = new Date().getFullYear();
 ---
 <footer class="mt-24 bg-mist">
@@ -14,6 +15,9 @@ const year = new Date().getFullYear();
         <a href={SITE.shop} class="hover:text-ink">Shop Gear</a>
         <a href="/privacy" class="hover:text-ink">Privacy</a>
         <a href="/sitemap-index.xml" class="hover:text-ink">Sitemap</a>
+      </nav>
+      <nav class="flex flex-wrap content-start gap-x-4 gap-y-2" aria-label="Languages" translate="no">
+        {LANGS.map((l) => <a href={`/${l.code}`} lang={l.html} class="hover:text-ink">{l.native}</a>)}
       </nav>
     </div>
     <div class="mt-10 space-y-3 border-t border-line pt-6 text-[12px] leading-5">

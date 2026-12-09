@@ -2,9 +2,11 @@
 import Layout from '../layouts/Layout.astro';
 import SpotifyShows from '../components/SpotifyShows.astro';
 import GearRail from '../components/GearRail.astro';
+import { SPOTIFY_SHOWS } from '../data/site';
 const intro = 'Top boxing podcasts, with the newest episodes first. Press play to listen right on the page.';
+const series = SPOTIFY_SHOWS.map((s) => ({ '@type': 'PodcastSeries', name: s.name, url: `https://open.spotify.com/show/${s.id}`, inLanguage: 'en' }));
 ---
-<Layout title="Audio" description={intro}>
+<Layout title="Boxing Podcasts: Listen to the Best Shows" description="Listen to the best boxing podcasts: The 3 Knockdown Rule and Boxing with Mannix and Mora, with the newest episodes playing right on the page." crumbs={[{ name: 'Audio', path: '/audio/' }]} jsonLd={series}>
   <section class="mx-auto max-w-7xl px-5 pt-12 md:pt-16">
     <p class="label">Listen</p>
     <h1 class="mt-2 text-4xl font-bold tracking-tight md:text-6xl">Audio</h1>

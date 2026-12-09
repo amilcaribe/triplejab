@@ -24,9 +24,21 @@ for (const e of upcoming) {
   if (last && last.label === label) last.cards.push(e);
   else months.push({ label, cards: [e] });
 }
+const events = upcoming.slice(0, 30).map((c) => ({
+  '@type': 'SportsEvent',
+  name: c.bouts[0] ? `${c.bouts[0].a} vs. ${c.bouts[0].b}` : 'Boxing fight card',
+  sport: 'Boxing',
+  startDate: c.date,
+  eventStatus: 'https://schema.org/EventScheduled',
+  eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  location: { '@type': 'Place', name: c.venue || 'TBA', address: c.venue || 'TBA' },
+  competitor: c.bouts[0] ? [{ '@type': 'Person', name: c.bouts[0].a }, { '@type': 'Person', name: c.bouts[0].b }] : undefined,
+  description: [c.network && `Broadcast: ${c.network}`, ...c.bouts.slice(0, 6).map((b) => `${b.a} vs. ${b.b}`)].filter(Boolean).join('. '),
+  url: 'https://www.triplejab.com/schedule/',
+}));
 const boutLine = (b: { a: string; b: string }) => `${b.a} vs. ${b.b}`;
 ---
-<Layout title="Boxing Schedule" description="Upcoming boxing fights and full cards: dates, venues, TV and streaming, and title fights.">
+<Layout title="Boxing Schedule: Upcoming Fights & Cards" description="Upcoming boxing fights and full fight cards: dates, venues, TV and streaming info, and which title fights are on the line." crumbs={[{ name: 'Schedule', path: '/schedule/' }]} jsonLd={events}>
   <section class="mx-auto max-w-7xl px-5 pt-12 md:pt-16">
     <p class="label">Schedule</p>
     <h1 class="mt-2 text-4xl font-bold tracking-tight md:text-6xl">Boxing Schedule</h1>

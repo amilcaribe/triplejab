@@ -11,7 +11,7 @@ export function getStaticPaths() {
 const { l } = Astro.props as { l: LangInfo };
 const list = (intlByLang[l.code] ?? []).slice().sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 60);
 ---
-<Layout title={l.title} description={l.intro} lang={l.html}>
+<Layout title={l.title} description={l.intro} lang={l.html} hreflang crumbs={[{ name: l.native, path: `/${l.code}/` }]} jsonLd={[{ '@type': 'CollectionPage', name: l.title, inLanguage: l.html, url: `https://www.triplejab.com/${l.code}/`, mainEntity: { '@type': 'ItemList', itemListElement: list.slice(0, 10).map((it, i) => ({ '@type': 'ListItem', position: i + 1, url: it.url, name: it.title })) } }]}>
   <section class="mx-auto max-w-7xl px-5 pt-12 md:pt-16" translate="no" lang={l.html}>
     <p class="label">{l.kicker}</p>
     <h1 class="mt-2 text-4xl font-bold tracking-tight md:text-6xl">{l.title}</h1>

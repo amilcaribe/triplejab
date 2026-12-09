@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import { SITE } from '../data/site';
 ---
-<Layout title="Privacy Policy" description="How TripleJab handles cookies, advertising and your data.">
+<Layout title="Privacy Policy" description="How TripleJab handles cookies, advertising and your data." crumbs={[{ name: 'Privacy Policy', path: '/privacy/' }]}>
   <article class="mx-auto max-w-3xl px-5 pt-12 md:pt-16">
     <h1 class="text-4xl font-bold tracking-tight md:text-5xl">Privacy Policy</h1>
     <p class="label mt-4">Last updated December 5, 2026</p>

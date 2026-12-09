@@ -15,16 +15,17 @@ const leadArticle = FEATURED ? null : (articles.slice(0, 6).find((a) => a.image)
 const headlines = articles.filter((a) => a !== leadArticle).slice(0, 8);
 const watch = videos.slice(0, 10);
 ---
-<Layout>
+<Layout hreflang>
+  <h1 class="sr-only">TripleJab: boxing news, fight video, podcasts, rankings and schedule</h1>
   <!-- Lead + Top Headlines -->
   <section class="mx-auto max-w-7xl px-5 pt-8 md:pt-12">
     <div class="grid gap-10 lg:grid-cols-[1.6fr_1fr]">
       <div>
         {FEATURED ? (
           <a href={FEATURED.url} target="_blank" rel="noopener noreferrer" class="group block">
-            {FEATURED.image && <img src={FEATURED.image} alt="" referrerpolicy="no-referrer" class="aspect-[16/9] w-full rounded-3xl object-cover" />}
+            {FEATURED.image && <img src={FEATURED.image} alt={FEATURED.title} referrerpolicy="no-referrer" class="aspect-[16/9] w-full rounded-3xl object-cover" />}
             <p class="label mt-5">{FEATURED.label ?? 'Featured Breakdown'}</p>
-            <h1 class="mt-2 text-3xl font-bold leading-tight tracking-tight md:text-5xl group-hover:underline underline-offset-4 decoration-2">{FEATURED.title}</h1>
+            <h2 class="mt-2 text-3xl font-bold leading-tight tracking-tight md:text-5xl group-hover:underline underline-offset-4 decoration-2">{FEATURED.title}</h2>
             <p class="mt-3 max-w-2xl text-lg leading-7 text-muted">{FEATURED.summary}</p>
           </a>
         ) : leadArticle ? (
@@ -37,13 +38,13 @@ const watch = videos.slice(0, 10);
               </div>
             )}
             <p class="label mt-5">Top Story · {leadArticle.source} · <RelTime iso={leadArticle.publishedAt} /></p>
-            <h1 class="mt-2 text-3xl font-bold leading-tight tracking-tight md:text-[44px] md:leading-[1.1] group-hover:underline underline-offset-4 decoration-2">{leadArticle.title}</h1>
+            <h2 class="mt-2 text-3xl font-bold leading-tight tracking-tight md:text-[44px] md:leading-[1.1] group-hover:underline underline-offset-4 decoration-2">{leadArticle.title}</h2>
             {leadArticle.summary && <p class="mt-3 max-w-2xl text-lg leading-7 text-muted">{leadArticle.summary}</p>}
           </a>
         ) : (
           <div class="rounded-3xl bg-black px-8 py-16 text-white">
             <p class="label !text-white/60">The Wire</p>
-            <h1 class="mt-2 text-4xl font-bold tracking-tight md:text-5xl">Boxing, all in one place.</h1>
+            <h2 class="mt-2 text-4xl font-bold tracking-tight md:text-5xl">Boxing, all in one place.</h2>
             <p class="mt-3 max-w-xl text-lg text-white/70">News, fight film and podcasts from across the sport, updated around the clock.</p>
           </div>
         )}

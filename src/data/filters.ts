@@ -15,6 +15,7 @@ export const ALWAYS_KEEP_KEYWORDS = [
 // contains a keep word like "boxing" (so "bare-knuckle boxing" stories never get through).
 export const BLOCKED_KEYWORDS = [
   'bare knuckle', 'bare-knuckle', 'bareknuckle', 'bare knuckles', 'BKFC', 'BKB',
+  'Jackie Willoughby',
 ];
 
 // Sources that are never shown (matched against the source name in sources.json).

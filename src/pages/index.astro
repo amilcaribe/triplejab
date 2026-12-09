@@ -98,8 +98,8 @@ const listen = audio.slice(0, 4);
         </div>
         <a href="/audio" class="text-sm font-medium hover:underline underline-offset-2">All episodes →</a>
       </div>
-      <div class="mt-6 grid gap-6 md:grid-cols-2">
-        {listen.map((a) => <AudioCard item={a} />)}
+      <div class="rail mt-6">
+        {listen.map((a) => <AudioCard item={a} class="w-[300px] shrink-0 snap-start md:w-[360px]" />)}
       </div>
     </section>
   )}

@@ -37,20 +37,24 @@ export const LANGS: LangInfo[] = [
 ];
 
 const WORDS: Record<'es' | 'fr' | 'pt' | 'de', RegExp> = {
-  es: /\b(el|del|para|por|con|que|una|sus|pero|más|tras|ante|como|contra|sobre|entre|será|está|años|pelea|peleas|campeón|nuevo|nueva)\b/gi,
+  es: /\b(el|del|para|por|con|que|una|sus|su|los|las|la|al|de|y|en|pero|más|tras|ante|como|contra|sobre|entre|será|está|años|pelea|peleas|campeón|nuevo|nueva|antes|después|incluida|incluido|defensa|campamento|entrenamiento|lista|firma|contrato|futuro|depara|celebran|horario|cartelera|dónde)\b/gi,
   fr: /\b(les|des|du|une|pour|dans|avec|qui|mais|après|contre|sera|être|entre|sans|aux|boxeur|combat)\b/gi,
   pt: /\b(não|uma|também|você|são|até|está|após|pelo|pela|dos|das|para|mais|seu|sua|luta|boxe|lutador)\b/gi,
   de: /\b(der|die|das|und|nicht|mit|für|ist|von|auf|den|dem|ein|eine|zum|zur|nach|bei|über|wird)\b/gi,
 };
 
+const EN = /\b(the|and|to|of|is|are|was|why|who|what|will|for|with|on|his|her|their|vs|after|before|from|about|not|has|have|says|at|by|as|it|be|that|this)\b/gi;
+
 /** Best guess at a headline's language: 'en' unless it clearly looks like something else. */
 export function detectLang(title: string): 'en' | 'es' | 'fr' | 'pt' | 'de' | 'other' {
   if (/[぀-ヿ㐀-鿿Ѐ-ӿ]/.test(title)) return 'other';
+  // Plainly English headlines win outright (some English titles use ¿ ¡ or names like De La Hoya).
+  if ((title.match(EN) ?? []).length >= 2) return 'en';
   let best: 'es' | 'fr' | 'pt' | 'de' | null = null;
   let bestScore = 0;
   for (const k of Object.keys(WORDS) as (keyof typeof WORDS)[]) {
     let s = (title.match(WORDS[k]) ?? []).length;
-    if (k === 'es') s += (/[¿¡]/.test(title) ? 2 : 0) + (/ñ/i.test(title) ? 0.5 : 0);
+    if (k === 'es') s += (/[¿¡]/.test(title) ? 1 : 0) + (/ñ/i.test(title) ? 0.5 : 0);
     if (s > bestScore) { bestScore = s; best = k; }
   }
   return best && bestScore >= 2 ? best : 'en';

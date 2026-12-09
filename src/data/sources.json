@@ -91,14 +91,7 @@
       "tag": "Highlights"
     }
   ],
-  "podcasts": [
-    {
-      "name": "Ringside Reporter Podcast",
-      "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLh9I2YqrRKWsYtCtJZnnG_HE5tz68VdT5",
-      "handleUrl": "https://music.youtube.com/playlist?list=PLh9I2YqrRKWsYtCtJZnnG_HE5tz68VdT5",
-      "tag": "Fight News"
-    }
-  ],
+  "podcasts": [],
   "intl": {
     "es": [
       {

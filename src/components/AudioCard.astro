@@ -1,6 +1,7 @@
 ---
 import type { FeedItem } from '../data/types';
 import RelTime from './RelTime.astro';
+import 'lite-youtube-embed/src/lite-yt-embed.css';
 interface Props { item: FeedItem }
 const { item } = Astro.props;
 
@@ -16,6 +17,17 @@ const fmtDuration = (d?: string) => {
 };
 const dur = fmtDuration(item.duration);
 ---
+{item.videoId ? (
+<article class="flex h-full flex-col">
+  <div class="overflow-hidden rounded-2xl bg-black">
+    <lite-youtube videoid={item.videoId} playlabel={`Play: ${item.title}`} style={`background-image:url('${item.thumbnail}')`}></lite-youtube>
+  </div>
+  <p class="label mt-3">{item.source} · <RelTime iso={item.publishedAt} /></p>
+  <h3 class="mt-1 line-clamp-2 text-[15px] font-semibold leading-snug">
+    <a href={item.url} target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-2">{item.title}</a>
+  </h3>
+</article>
+) : (
 <article class="flex h-full flex-col rounded-2xl bg-mist p-5">
   <div class="flex gap-4">
     {item.image ? (
@@ -35,3 +47,7 @@ const dur = fmtDuration(item.duration);
     <a href={item.audioUrl}>Download episode</a>
   </audio>
 </article>
+)}
+<script>
+  import 'lite-youtube-embed';
+</script>

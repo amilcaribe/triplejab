@@ -1,6 +1,7 @@
 ---
 import { NAV, SITE } from '../data/site';
 import Translate from './Translate.astro';
+import { LANGS } from '../data/lang';
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
 ---
@@ -30,6 +31,13 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
   </div>
+  <nav translate="no" class="notranslate border-t border-white/10 bg-black" aria-label="Languages">
+    <div class="mx-auto flex max-w-7xl items-center gap-x-4 gap-y-1 overflow-x-auto px-5 py-1.5 text-[12px] whitespace-nowrap">
+      {LANGS.map((l) => (
+        <a href={`/${l.code}`} lang={l.html} hreflang={l.html} class:list={['transition', path === `/${l.code}` ? 'text-white' : 'text-white/60 hover:text-white']}>{l.native}</a>
+      ))}
+    </div>
+  </nav>
   <nav id="mobile-nav" class="hidden border-t border-white/10 px-5 pb-4 md:hidden" aria-label="Mobile">
     {NAV.map((n) => (
       <a href={n.href} class:list={['block py-2.5 text-[15px]', isActive(n.href) ? 'text-white' : 'text-white/70']}>{n.label}</a>

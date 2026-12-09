@@ -11,14 +11,15 @@ interface Props {
   image?: string;
   type?: 'website' | 'article';
   ads?: boolean;
+  lang?: string;
 }
-const { title, description = SITE.description, image, type = 'website', ads = false } = Astro.props;
+const { title, description = SITE.description, image, type = 'website', ads = false, lang = 'en' } = Astro.props;
 const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — Boxing News, Video & Podcasts`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = image ? new URL(image, Astro.site).href : undefined;
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

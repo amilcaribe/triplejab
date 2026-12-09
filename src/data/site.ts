@@ -1,6 +1,7 @@
 import cache from './feed-cache.json';
 import highlightsCache from './highlights.json';
 import type { FeedCache, FeedItem } from './types';
+import { detectLang } from './lang';
 
 export const SITE = {
   name: 'TripleJab',
@@ -48,7 +49,21 @@ export const FEATURED: null | {
 
 const feed = cache as FeedCache;
 export const generatedAt = feed.generatedAt;
-export const items: FeedItem[] = feed.items;
+// Non-English stories live on their own pages (/es, /fr, ...). Items without a language tag are
+// classified by headline, so stray foreign-language stories never reach the English pages.
+const langOf = (i: FeedItem): string => {
+  if (i.lang) return i.lang;
+  if (i.type !== 'article') return 'en';
+  const l = detectLang(i.title);
+  return l === 'other' ? 'other' : l;
+};
+export const items: FeedItem[] = feed.items.filter((i) => langOf(i) === 'en');
+export const intlByLang: Record<string, FeedItem[]> = {};
+for (const i of feed.items) {
+  const l = langOf(i);
+  if (l === 'en' || l === 'other') continue;
+  (intlByLang[l] ??= []).push(i);
+}
 export const articles = items.filter((i) => i.type === 'article');
 export const videos = items.filter((i) => i.type === 'video');
 export const audio = items.filter((i) => i.type === 'audio');

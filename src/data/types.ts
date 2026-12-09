@@ -14,6 +14,8 @@ export interface FeedItem {
   image?: string;
   audioUrl?: string;
   duration?: string;
+  lang?: string; // set for non-English stories (es, fr, ru, jp, pt, de)
+  feed?: string; // name of the feed it came from (non-English items only)
 }
 
 export interface FeedCache {

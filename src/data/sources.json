@@ -1,28 +1,175 @@
 {
   "articles": [
-    {"name": "BoxingScene", "url": "https://www.boxingscene.com/feed", "tag": "Fight News"},
-    {"name": "Boxing News", "url": "https://www.boxingnewsonline.net/feed/", "tag": "International"},
-    {"name": "ESPN Boxing", "url": "https://www.espn.com/espn/rss/boxing/news", "tag": "Fight News"},
-    {"name": "Bad Left Hook", "url": "https://www.badlefthook.com/rss/index.xml", "tag": "Fight News"},
-    {"name": "Fightnews", "url": "https://fightnews.com/feed", "tag": "Fight News"},
-    {"name": "Big Fight Weekend", "url": "https://bigfightweekend.com/feed/", "tag": "Fight News"},
-    {"name": "CBS Sports Boxing", "url": "https://www.cbssports.com/rss/headlines/boxing", "tag": "Fight News"},
-    {"name": "Sky Sports Boxing", "url": "https://www.skysports.com/rss/12183", "tag": "International"}
+    {
+      "name": "BoxingScene",
+      "url": "https://www.boxingscene.com/feed",
+      "tag": "Fight News"
+    },
+    {
+      "name": "Boxing News",
+      "url": "https://www.boxingnewsonline.net/feed/",
+      "tag": "International"
+    },
+    {
+      "name": "ESPN Boxing",
+      "url": "https://www.espn.com/espn/rss/boxing/news",
+      "tag": "Fight News"
+    },
+    {
+      "name": "Bad Left Hook",
+      "url": "https://www.badlefthook.com/rss/index.xml",
+      "tag": "Fight News"
+    },
+    {
+      "name": "Fightnews",
+      "url": "https://fightnews.com/feed",
+      "tag": "Fight News"
+    },
+    {
+      "name": "Big Fight Weekend",
+      "url": "https://bigfightweekend.com/feed/",
+      "tag": "Fight News"
+    },
+    {
+      "name": "CBS Sports Boxing",
+      "url": "https://www.cbssports.com/rss/headlines/boxing",
+      "tag": "Fight News"
+    },
+    {
+      "name": "Sky Sports Boxing",
+      "url": "https://www.skysports.com/rss/12183",
+      "tag": "International"
+    }
   ],
   "videos": [
-    {"name": "Maestro", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIz98JD0gst0PY20u8DcMcA", "handleUrl": "https://www.youtube.com/@Maestroa", "tag": "Technical"},
-    {"name": "Blue Blood Sports TV", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8yqK7LlTAhSICDXlkSpANg", "handleUrl": "https://www.youtube.com/@bluebloodsportstv9175", "tag": "Fight News"},
-    {"name": "BoxingWave", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCK0fEBrEuhNQmeHMuXZuB4w", "handleUrl": "https://www.youtube.com/@BoxingWave", "tag": "Fight News"},
-    {"name": "talkSPORT Boxing", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVIoIHQIuIL5_ec2W3C9BAw", "handleUrl": "https://www.youtube.com/@talkSPORTBoxing", "tag": "International"},
-    {"name": "Pro Boxing Fans", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCh-tgR7B-1jXvMZOE7ebiQ", "handleUrl": "https://www.youtube.com/@ProBoxingFans", "tag": "Fight News"},
-    {"name": "Punchlines (Maestro A)", "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLI_Yj2QhgsKeNl_sscFSb64Dw6Rd5uub7", "tag": "Technical"},
-    {"name": "The Ring Podcast", "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLGihrTFnFlJ75eJggai69Bn5RROSJsSNT", "tag": "Fight News"}
+    {
+      "name": "Maestro",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIz98JD0gst0PY20u8DcMcA",
+      "handleUrl": "https://www.youtube.com/@Maestroa",
+      "tag": "Technical"
+    },
+    {
+      "name": "Blue Blood Sports TV",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8yqK7LlTAhSICDXlkSpANg",
+      "handleUrl": "https://www.youtube.com/@bluebloodsportstv9175",
+      "tag": "Fight News"
+    },
+    {
+      "name": "BoxingWave",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCK0fEBrEuhNQmeHMuXZuB4w",
+      "handleUrl": "https://www.youtube.com/@BoxingWave",
+      "tag": "Fight News"
+    },
+    {
+      "name": "talkSPORT Boxing",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVIoIHQIuIL5_ec2W3C9BAw",
+      "handleUrl": "https://www.youtube.com/@talkSPORTBoxing",
+      "tag": "International"
+    },
+    {
+      "name": "Pro Boxing Fans",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCh-tgR7B-1jXvMZOE7ebiQ",
+      "handleUrl": "https://www.youtube.com/@ProBoxingFans",
+      "tag": "Fight News"
+    },
+    {
+      "name": "Punchlines (Maestro A)",
+      "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLI_Yj2QhgsKeNl_sscFSb64Dw6Rd5uub7",
+      "tag": "Technical"
+    },
+    {
+      "name": "The Ring Podcast",
+      "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLGihrTFnFlJ75eJggai69Bn5RROSJsSNT",
+      "tag": "Fight News"
+    }
   ],
   "highlights": [
-    {"name": "DAZN Boxing", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCurvRE5fGcdUgCYWgh-BDsg", "handleUrl": "https://www.youtube.com/@DAZNBoxing", "tag": "Highlights"}
+    {
+      "name": "DAZN Boxing",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCurvRE5fGcdUgCYWgh-BDsg",
+      "handleUrl": "https://www.youtube.com/@DAZNBoxing",
+      "tag": "Highlights"
+    }
   ],
   "podcasts": [
-    {"name": "Boxing with Mannix and Mora", "url": "https://feeds.megaphone.fm/GEMINIMEDIA8912957151", "tag": "Fight News"},
-    {"name": "Maestro A Boxing", "url": "https://anchor.fm/s/4ded5740/podcast/rss", "tag": "Technical"}
-  ]
+    {
+      "name": "Boxing with Mannix and Mora",
+      "url": "https://feeds.megaphone.fm/GEMINIMEDIA8912957151",
+      "tag": "Fight News"
+    },
+    {
+      "name": "Maestro A Boxing",
+      "url": "https://anchor.fm/s/4ded5740/podcast/rss",
+      "tag": "Technical"
+    }
+  ],
+  "intl": {
+    "es": [
+      {
+        "name": "Mundo Deportivo",
+        "url": "https://www.mundodeportivo.com/rss/boxeo.xml",
+        "tag": "Fight News"
+      },
+      {
+        "name": "Google News (ES)",
+        "url": "https://news.google.com/rss/search?q=boxeo+when:7d&hl=es-419&gl=MX&ceid=MX:es-419",
+        "tag": "Fight News"
+      }
+    ],
+    "fr": [
+      {
+        "name": "RMC Sport",
+        "url": "https://rmcsport.bfmtv.com/rss/sports-de-combat/boxe/",
+        "tag": "Fight News"
+      },
+      {
+        "name": "Google News (FR)",
+        "url": "https://news.google.com/rss/search?q=boxe+when:7d&hl=fr&gl=FR&ceid=FR:fr",
+        "tag": "Fight News"
+      }
+    ],
+    "ru": [
+      {
+        "name": "Sportbox",
+        "url": "https://news.sportbox.ru/taxonomy/term/55/0/feed",
+        "tag": "Fight News"
+      },
+      {
+        "name": "Google News (RU)",
+        "url": "https://news.google.com/rss/search?q=%D0%B1%D0%BE%D0%BA%D1%81+when:7d&hl=ru&gl=RU&ceid=RU:ru",
+        "tag": "Fight News"
+      }
+    ],
+    "jp": [
+      {
+        "name": "Nikkan Sports",
+        "url": "https://www.nikkansports.com/battle/boxing/atom.xml",
+        "tag": "Fight News"
+      },
+      {
+        "name": "Google News (JP)",
+        "url": "https://news.google.com/rss/search?q=%E3%83%9C%E3%82%AF%E3%82%B7%E3%83%B3%E3%82%B0+when:7d&hl=ja&gl=JP&ceid=JP:ja",
+        "tag": "Fight News"
+      }
+    ],
+    "pt": [
+      {
+        "name": "Google News (PT)",
+        "url": "https://news.google.com/rss/search?q=boxe+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+        "tag": "Fight News"
+      }
+    ],
+    "de": [
+      {
+        "name": "Sportschau",
+        "url": "https://www.sportschau.de/boxen/index~rss2.xml",
+        "tag": "Fight News"
+      },
+      {
+        "name": "Google News (DE)",
+        "url": "https://news.google.com/rss/search?q=boxen+when:7d&hl=de&gl=DE&ceid=DE:de",
+        "tag": "Fight News"
+      }
+    ]
+  }
 }

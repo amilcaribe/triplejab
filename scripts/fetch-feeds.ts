@@ -115,6 +115,19 @@ function normalize(raw: RawItem, src: Source, type: FeedType): FeedItem | null {
   }
 
   if (type === 'audio') {
+    // Podcast hosted on YouTube (playlist feed): no audio file, play the episode in an embedded player.
+    const ytId: string | undefined = raw.videoId || url.match(/[?&]v=([\w-]{11})/)?.[1];
+    if (ytId && /youtube\.com/.test(src.url)) {
+      const desc = clean(raw.mediaGroup?.['media:description']?.[0] ?? raw.contentSnippet);
+      return {
+        ...base,
+        id: `yt:${ytId}`,
+        type,
+        summary: summarize(desc),
+        videoId: ytId,
+        thumbnail: `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg`,
+      };
+    }
     const audioUrl: string | undefined = raw.enclosure?.url;
     if (!audioUrl) return null;
     return {

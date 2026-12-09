@@ -9,10 +9,24 @@ interface Props {
   intro: string;
   items: FeedItem[];
   format: FeedType;
+  seoTitle?: string;
+  seoDescription?: string;
+  path: string;
 }
-const { title, kicker, intro, items, format } = Astro.props;
+const { title, kicker, intro, items, format, seoTitle, seoDescription, path } = Astro.props;
+const top = items.slice(0, 10);
+const collection = {
+  '@type': 'CollectionPage',
+  name: seoTitle ?? title,
+  url: `https://www.triplejab.com${path}`,
+  inLanguage: 'en',
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: top.map((it, i) => ({ '@type': 'ListItem', position: i + 1, url: it.url, name: it.title })),
+  },
+};
 ---
-<Layout title={title} description={intro}>
+<Layout title={seoTitle ?? title} description={seoDescription ?? intro} crumbs={[{ name: title, path }]} jsonLd={[collection]}>
   <section class="mx-auto max-w-7xl px-5 pt-12 md:pt-16">
     <p class="label">{kicker}</p>
     <h1 class="mt-2 text-4xl font-bold tracking-tight md:text-6xl">{title}</h1>

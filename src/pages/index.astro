@@ -2,19 +2,18 @@
 import Layout from '../layouts/Layout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import VideoCard from '../components/VideoCard.astro';
-import AudioCard from '../components/AudioCard.astro';
+import SpotifyShows from '../components/SpotifyShows.astro';
 import GearRail from '../components/GearRail.astro';
 import Newsletter from '../components/Newsletter.astro';
 import Explorer from '../components/Explorer.astro';
 import RelTime from '../components/RelTime.astro';
-import { FEATURED, articles, videos, audio, items } from '../data/site';
+import { FEATURED, articles, videos, items } from '../data/site';
 import { LANGS } from '../data/lang';
 
 // Lead story: your pinned breakdown if set, otherwise the newest article (preferring one with an image).
 const leadArticle = FEATURED ? null : (articles.slice(0, 6).find((a) => a.image) ?? articles[0]);
 const headlines = articles.filter((a) => a !== leadArticle).slice(0, 8);
 const watch = videos.slice(0, 10);
-const listen = audio.slice(0, 4);
 ---
 <Layout>
   <!-- Lead + Top Headlines -->
@@ -89,18 +88,16 @@ const listen = audio.slice(0, 4);
   )}
 
   <!-- Listen -->
-  {listen.length > 0 && (
+  {(
     <section class="mx-auto mt-16 max-w-7xl px-5" aria-labelledby="listen">
       <div class="flex items-end justify-between">
         <div>
           <p class="label">Podcasts</p>
           <h2 id="listen" class="section-title mt-1">Listen</h2>
         </div>
-        <a href="/audio" class="text-sm font-medium hover:underline underline-offset-2">All episodes →</a>
+        <a href="/audio" class="text-sm font-medium hover:underline underline-offset-2">All podcasts →</a>
       </div>
-      <div class="rail mt-6">
-        {listen.map((a) => <AudioCard item={a} class="w-[300px] shrink-0 snap-start md:w-[360px]" />)}
-      </div>
+      <div class="mt-6"><SpotifyShows /></div>
     </section>
   )}
 

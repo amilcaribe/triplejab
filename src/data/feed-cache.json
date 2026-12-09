@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-09T07:19:34.013Z",
+  "generatedAt": "2026-12-09T09:24:43.451Z",
   "items": [
+    {
+      "title": "Teddy Atlas makes KO prediction for Deontay Wilder vs Martin Bakole",
+      "url": "https://boxingnewsonline.net/news/teddy-atlas-predicts-wilder-vs-bakole/",
+      "source": "Boxing News",
+      "tag": "International",
+      "publishedAt": "2026-12-09T07:54:59.000Z",
+      "id": "ar:boxingnewsonline.net/news/teddy-atlas-predicts-wilder-vs-bakole",
+      "type": "article",
+      "summary": "Respected boxing coach and fight analyst Teddy Atlas has offered his prediction ahead of and ’s fight on the Tyson Fury vs.",
+      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796802857958561800/Boxing-News_20261209_075326_0000.jpg"
+    },
+    {
+      "title": "Gareth A Davies RESPONDS To Tony Bellew Comments ahead of Tyson Fury vs Anthony Joshua",
+      "url": "https://www.youtube.com/watch?v=BBCzGAW9V8w",
+      "source": "talkSPORT Boxing",
+      "tag": "International",
+      "publishedAt": "2026-12-09T07:00:19.000Z",
+      "id": "yt:BBCzGAW9V8w",
+      "type": "video",
+      "summary": "Fight Night Daily reveal the latest ahead of this Friday's WBA world heavyweight title fight between Tyson Fury & Anthony Joshua...",
+      "videoId": "BBCzGAW9V8w",
+      "thumbnail": "https://i.ytimg.com/vi/BBCzGAW9V8w/hqdefault.jpg"
+    },
     {
       "title": "David Haye makes final Tyson Fury vs Anthony Joshua prediction: “He’ll surprise people”",
       "url": "https://boxingnewsonline.net/news/haye-final-fury-vs-joshua-prediction/",
@@ -479,7 +502,7 @@
       "publishedAt": "2026-12-08T13:58:21.000Z",
       "id": "ar:boxingnewsonline.net/news/itauma-called-out-by-giant-heavyweight",
       "type": "article",
-      "summary": "is preparing to make his comeback after a catastrophic night against Filip Hrgovic last time out, and now one former Tyson Fury opponent has thrown his name…",
+      "summary": "is preparing to make his comeback after defeat to Filip Hrgovic last time out, and now one former Tyson Fury opponent has thrown his name into the mix as Ita…",
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796728700304435269/Moses-Itauma.jpg"
     },
     {
@@ -523,6 +546,17 @@
       "id": "ar:www.badlefthook.com/boxing-news/120857/tyson-fury-looks-forward-to-weekend-fight-with-anthony-joshua-boxing-news-2026",
       "type": "article",
       "summary": "We’re now just days away from the British heavyweight showdown between Tyson Fury and Anthony Joshua, which will stream live on Netflix this Friday."
+    },
+    {
+      "title": "Could AJ's 'unhealed' mark on his face have impact on blockbuster Fury bout?",
+      "url": "https://www.skysports.com/watch/video/13621513/could-anthony-joshuas-unhealed-mark-on-his-face-have-an-impact-on-blockbuster-bout-against-tyson-fury",
+      "source": "Sky Sports Boxing",
+      "tag": "International",
+      "publishedAt": "2026-12-08T12:15:00.000Z",
+      "id": "ar:www.skysports.com/watch/video/13621513/could-anthony-joshuas-unhealed-mark-on-his-face-have-an-impact-on-blockbuster-bout-against-tyson-fury",
+      "type": "article",
+      "summary": "Could Anthony Joshua's 'unhealed' mark on his face have an impact on his blockbuster bout against Tyson Fury in Cardiff?",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-fury-aj-boxing_7427800.jpg?20261208122814"
     },
     {
       "title": "“PUT HIM TO SLEEP!” Anthony Joshua's first trainer tells Simon Jordan how AJ Can STOP Tyson Fury!",
@@ -643,17 +677,6 @@
       "summary": "Fight Night Daily reacts to the Tyson Fury vs Anthony Joshua fight week media day!",
       "videoId": "4uZkgwK6WrI",
       "thumbnail": "https://i.ytimg.com/vi/4uZkgwK6WrI/hqdefault.jpg"
-    },
-    {
-      "title": "Filip Hrgovic’s new two-fight plan emerges with ‘Monster’ champion targeted",
-      "url": "https://boxingnewsonline.net/news/filip-hrgovic-two-fight-plan/",
-      "source": "Boxing News",
-      "tag": "International",
-      "publishedAt": "2026-12-08T08:50:05.000Z",
-      "id": "ar:boxingnewsonline.net/news/filip-hrgovic-two-fight-plan",
-      "type": "article",
-      "summary": "Filip Hrgovic is plotting a big 2027, entering the new year as IBF heavyweight world champion.",
-      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796719625036102415/Hrgovic-belt.jpg"
     },
     {
       "title": "Fury plans to 'dismantle' AJ and fight again early in 2027",
@@ -1091,18 +1114,6 @@
       "thumbnail": "https://i.ytimg.com/vi/303intt9kpI/hqdefault.jpg"
     },
     {
-      "title": "\"JOSHUA PUTS FURY OUT!\" Pros PREDICT Tyson Fury vs Anthony Joshua World Heavyweight Title Fight",
-      "url": "https://www.youtube.com/watch?v=y1arbSVd9hU",
-      "source": "talkSPORT Boxing",
-      "tag": "International",
-      "publishedAt": "2026-12-06T17:00:29.000Z",
-      "id": "yt:y1arbSVd9hU",
-      "type": "video",
-      "summary": "Former professional boxers and coaches preview and predict Tyson Fury vs Anthony Joshua...",
-      "videoId": "y1arbSVd9hU",
-      "thumbnail": "https://i.ytimg.com/vi/y1arbSVd9hU/hqdefault.jpg"
-    },
-    {
       "title": "Eddie Hearn and Matchroom have not signed Shakur Stevenson … yet",
       "url": "https://www.boxingscene.com/articles/eddie-hearn-and-matchroom-have-not-signed-shakur-stevenson-yet",
       "source": "BoxingScene",
@@ -1422,28 +1433,6 @@
       "summary": "Heavyweight Matty Harris reflects on his recent win in Denmark, potential British title shot, Tyson Fury vs Anthony Joshua, Deontay Wilder vs Martin Bakole,…",
       "videoId": "DPH0_r3BZfc",
       "thumbnail": "https://i.ytimg.com/vi/DPH0_r3BZfc/hqdefault.jpg"
-    },
-    {
-      "title": "Martin bites Sirenko during spicy heavyweight defeat in Riyadh",
-      "url": "https://www.skysports.com/boxing/news/12183/13619963/charles-martin-bites-vladyslav-sirenko-during-defeat-in-heavyweight-clash-at-zuffa-boxing-14-in-riyadh",
-      "source": "Sky Sports Boxing",
-      "tag": "International",
-      "publishedAt": "2026-12-04T16:10:00.000Z",
-      "id": "ar:www.skysports.com/boxing/news/12183/13619963/charles-martin-bites-vladyslav-sirenko-during-defeat-in-heavyweight-clash-at-zuffa-boxing-14-in-riyadh",
-      "type": "article",
-      "summary": "Former heavyweight champion Charles Martin bit Vladyslav Sirenko during his points defeat on the Zuffa Boxing 14 bill in Saudi Arabia.",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-charles-martin-zuffa-boxing_7424348.jpg?20261204155332"
-    },
-    {
-      "title": "OUCH! Former AJ opponent avoids disqualification for BITING!",
-      "url": "https://www.skysports.com/watch/video/13620001/ouch-former-aj-opponent-avoids-disqualification-for-biting",
-      "source": "Sky Sports Boxing",
-      "tag": "International",
-      "publishedAt": "2026-12-04T16:01:00.000Z",
-      "id": "ar:www.skysports.com/watch/video/13620001/ouch-former-aj-opponent-avoids-disqualification-for-biting",
-      "type": "article",
-      "summary": "Charles Martin who once lost his world title to Anthony Joshua, managed to avoid disqualification for a blatant bite on Vladyslav Sirenko.",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-boxing-charles-martin_7424358.jpg?20261204161230"
     },
     {
       "title": "Zuffa Boxing 14 start time, fight card, predictions and where to watch Aaron McKenna vs. Jevgenijs Aleksejevs",

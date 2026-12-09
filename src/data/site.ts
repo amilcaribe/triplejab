@@ -33,6 +33,9 @@ export const NAV = [
  * Featured original editorial slot ("Featured Breakdown").
  * Set to an object to pin your own essay above the wire; leave null to lead with the newest headline.
  */
+/** Spotify show ID for the podcast player (open.spotify.com/show/<id>). */
+export const SPOTIFY_SHOW = '28xNYA1gQpqFVyfrkHoy6T';
+
 export const FEATURED: null | {
   title: string;
   summary: string;
@@ -68,3 +71,9 @@ export const articles = items.filter((i) => i.type === 'article');
 export const videos = items.filter((i) => i.type === 'video');
 export const audio = items.filter((i) => i.type === 'audio');
 export const highlights: FeedItem[] = (highlightsCache as FeedCache).items;
+
+/** Podcasts, played with Spotify's embedded player (always shows the newest episodes). */
+export const SPOTIFY_SHOWS = [
+  { name: 'The 3 Knockdown Rule', id: '6maaimE1pTKEvObTnFlPgv' },
+  { name: 'Boxing with Mannix and Mora', id: '0gs6u1EGUGHsPFLQBofuCA' },
+];

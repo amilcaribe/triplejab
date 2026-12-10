@@ -812,7 +812,8 @@
    "holders": [
     {
      "bodies": [
-      "The Ring"
+      "The Ring",
+      "WBO"
      ],
      "name": "Shakur Stevenson"
     },
@@ -903,6 +904,22 @@
       "Emiliano Vargas",
       "Jhon Orobio",
       "Keyshawn Davis"
+     ]
+    },
+    {
+     "body": "WBO",
+     "updated": "10 Nov",
+     "fighters": [
+      "Raymond Muratalla",
+      "Emiliano Vargas",
+      "Frank Martin",
+      "Ernesto Mercado",
+      "Adam Azim",
+      "Yaser Al Ghena",
+      "Jack Rafferty",
+      "Arthur Biyarslanov",
+      "Subriel Matias",
+      "Matias Rueda"
      ]
     }
    ]
@@ -1176,6 +1193,22 @@
     }
    ],
    "lists": [
+    {
+     "body": "The Ring",
+     "updated": "27 Nov",
+     "fighters": [
+      "Rafael Espinoza",
+      "Bruce Carrington",
+      "Brandon Figueroa",
+      "Nick Ball",
+      "Albert Gonzalez",
+      "Cristobal Lorente",
+      "Omar Trinidad",
+      "Lorenzo Parra",
+      "Liam Davies",
+      "Mikito Nakano"
+     ]
+    },
     {
      "body": "WBC",
      "updated": "11 Nov",
@@ -1945,5 +1978,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-10T05:23:40.253Z"
+ "generatedAt": "2026-12-10T07:08:17.754Z"
 }

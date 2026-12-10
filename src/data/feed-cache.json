@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-10T14:26:10.952Z",
+  "generatedAt": "2026-12-10T14:31:21.106Z",
   "items": [
+    {
+      "title": "LIVE: Chaos in Cardiff | Fury v AJ Preview Show | 11-Dec-26",
+      "url": "https://www.youtube.com/watch?v=TjnByP92XUE",
+      "source": "talkSPORT Boxing",
+      "tag": "International",
+      "publishedAt": "2026-12-10T14:28:42.000Z",
+      "id": "yt:TjnByP92XUE",
+      "type": "video",
+      "summary": "Watch the Fury v AJ Preview Show with Adam Smith, Gareth A Davies, Spencer Oliver and Guests.",
+      "videoId": "TjnByP92XUE",
+      "thumbnail": "https://i.ytimg.com/vi/TjnByP92XUE/hqdefault.jpg"
+    },
     {
       "title": "Junto Nakatani-Ramon Cardenas set for February 14 in Tokyo",
       "url": "https://www.boxingscene.com/articles/junto-nakatani-ramon-cardenas-set-for-february-14-in-tokyo",
@@ -10,6 +22,18 @@
       "id": "ar:www.boxingscene.com/articles/junto-nakatani-ramon-cardenas-set-for-february-14-in-tokyo",
       "type": "article",
       "summary": "Junto Nakatani will return from his defeat to Naoya Inoue to face Ramon Cardenas for the vacant WBC interim junior featherweight title on February 14"
+    },
+    {
+      "title": "井上尚弥は来年３月に日本男子初の世界５階級制覇挑戦か、バムとの交渉決裂と米リング誌報道",
+      "url": "https://www.nikkansports.com/battle/boxing/news/202612100001962.html",
+      "source": "Nikkan Sports",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-10T14:16:48.000Z",
+      "lang": "jp",
+      "feed": "Nikkan Sports",
+      "id": "ar:www.nikkansports.com/battle/boxing/news/202612100001962.html",
+      "type": "article",
+      "summary": "プロボクシング4団体統一スーパーバンタム級王者井上尚弥（33＝大橋）－WBA世界バンタム級スーパー王者ジェシー・ロドリゲス（26＝米国）戦の対戦交渉が決裂したと9日（日本時間10日）、米老舗専門誌ザ・リングが報じた。"
     },
     {
       "title": "Ryan Garcia-Teofimo Lopez confirmed for February 6 as Jack Catterall stands firm",
@@ -256,6 +280,18 @@
       "summary": ""
     },
     {
+      "title": "Призёр Олимпиады по боксу установил невероятный рекорд Гиннесса",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFBXX1djV1lxdTB2NEk1NTRlYkFOUUg4UXhrZk5ZbWQ1RXNrblVjVDlNWVFtb2J4SnZmZHJDZG9lS1Z0WlpTOVB4ZGFnX3NhMFlkQTNNLWczNzhzUlk4RDBTWWJPV0J6azVpaEUyX0p2Z2ZrRWZZaFRGQ2twbmd3WFdpUFJOZlR0RW8wajh3LWw2V0JwZGw40gGcAUFVX3lxTFBSOC1rT0cxcm1uQlhuaFFGbHdjNkZ5RkdGMkpfM3VGbkMwb1Z5bThJLW5rU2FJWDJHb0JYa2k3QUVleWU1M1EtbmpfcTktN3hhaWJOLTFSRU43TmU1M2N4a0ktOWltVkwxTFVTSjAzUmtLRWpCWDhwbFdZT1RCdXlKaTUxT3RsWFNxbi1vZ2FTbzRKR29hYjB3SWxUTA?oc=5",
+      "source": "TengriSport",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-10T12:55:17.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmilwfbvv95cuxonfbxx1djv1lxdtb2nek1ntrlykfouug4uxhrzk5zbwq1rxnrblvjvdlnwvftb2j4snzmzhjdzg9ls1z0wlptovb4zgfnx3nhmflkqtnnlwcznzhzulk4rdbtwwjpv0j6azvpaeuyx0p2z2zrrwzzafrgq2twbmd3wfdpufjozlr0rw8wajh3lww2v0jwzgw40ggcaufvx3lxtfbsoc1rt0cxcm1uqlhuaffgbhdjnkz5rkdgmkpfm3vgbkmwb1z5bthjlw5ru2fjwdjhb0jya2k3quvlewu1m1etbmpfctktn3hhawjoltfsru43tmu1m2n4a0ktowltvkwxtfvtsjazumtlrwpcwdhwbfdzt1rcdxlkatuxt3rswfnxbi1vz2ftbzrkr29hyjb3swxuta",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Tyson Fury-Anthony Joshua : mais au fait, qui a la meilleure carrière ?",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXFsSkJXdlI4eDI5aHNIR05IYnVlUGp5YnA3RjVyOGpZX3ZyX2xIVnNLb0lQSGpvY1hCMXJWZm0xZE02QXlpUEFVTktLYWhBaGhrRnpiaXBTczk1dkZLbDgtNzZ4ZXRscmp4Z3lXb292Vk0xbEk3aXY0YzF6RkVDVjEwd2cyd1VLR1hobmIxcGF0dlJDc2hqVlRhdXB3SENxUlE?oc=5",
       "source": "L'Équipe",
@@ -422,18 +458,6 @@
       "summary": ""
     },
     {
-      "title": "Обзор внешнего бокса M.2 Thermalright HR-EB101 DUAL",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMlM1cHVFaHZwYnY1LWtLZ0VwSVZKUzZ6Z0d0SHpQSGVuTWJiUmZheVFwRUlpWU1fOW1UYWw3US04b3BkYmRNaTBudkwzTm9TMlVKNC1rWU5hczEzZVl6OTN6S0dGaVo4TXV4TmRBMERPbWFQSHJvMEhqSUJubHRHTUZ4QWdkWWU3OFJvYTlhcEE5OXpaVWFfM0hWRGRSSlJVZDNQVnJxWkx3bTRvZDBxWUpPdXFZeUtfcXdXMEY1UWt0VHM3M1hmOVRQano5eUZGWjRr0gHYAUFVX3lxTE5QVGpJc2dQQTQySHpxZHVQeUdwdko0WXVpeTQ1S1Z2MGxxd0dEb1pxdjE2c2JmTS15a3JROVpSRktKT1VmSHI1b1dQbDkyYi1rRS1BdmU3Q2NrZWFsdDBOU1dKVWdnd194OFIxYzktaFdpZXpwOGNmNFdlamFiS0UtRGR2cllWMXJvRFBTTkd0Vlhmc3VGNjV3UVNIbmdvV3ZaZGxzajJVNHlKUDk5WDVESGRlaHNKYzJIWFB2bkZNYW5ETEZLOFBZMUEzcV9HclMyUzJzanp5Ng?oc=5",
-      "source": "Клуб DNS",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-10T11:59:50.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmi0wfbvv95cuxpmlm1chvfahzwyny1lwtlz0vwsvzkuzz6z0d0shpqsgvutwjiumzhevfwrulpwu1fow1uyww3us04b3bkymrnatbudkwztm9tmlvknc1rwu5hczezzvl6otn6s0dgavo4txv4tmrbmerpbwfqshjvmehqsujubhrhtuz4qwdkwwu3ofjvytlhcee5oxpavwffm0hwrgrssljvzdnqvnjxwkx3btrvzdbxwuppdxfzeutfcxdxmey1uwt0vhm3m1hmovrqano5euzgwjrr0ghyaufvx3lxte5qvgpjc2dqqtqyshpxzhvqeudwdko0wxvpetq1s1z2mgxxd0deb1pxdje2c2jmts15a3jrovpsrktkt1vmshi1b1dqbdkyyi1rrs1bdmu3q2nrzwfsddbou1dkvwdnd194ofixyzktafdpzxpwognmnfdlamfis0utrgr2cllwmxjvrfbttkd0vlhmc3vgnjv3uvnibmdvv3zazgxzajjvnhlkudk5wdvesgrlahnkyzjiwfb2bkznyw5etezlofbzmuezcv9hclmyuzjzanp5ng",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Locked in: Tim Tszyu has only Erislandy Lara in his sights",
       "url": "https://www.boxingscene.com/articles/locked-in-tim-tszyu-has-only-erislandy-lara-in-his-sights",
       "source": "BoxingScene",
@@ -546,18 +570,6 @@
       "lang": "ru",
       "feed": "Google News (RU)",
       "id": "ar:news.google.com/rss/articles/cbmi3gfbvv95cuxpn1zvahktsu16u3hmrvlbmxe4swzbqni3ump2nktpnxp3cgvrzlddmffmlu4ycy1qz19uc0z6bc1kr1j4dvphbxrqtjnrweffajloakntrunpelhwmhn2rwn6ddndbkvkwethrwnuejzkws1ovue0teflnxyzlwuxsvhoaehmrhpmr0ytzmmyry05z1not21eyk16qvfzz2pnzfj0udhxa2fzc0dqnlzldgnzugxqynhsswkxwkxudjnedkrneuzfmvg4cta4dlvmc05johzdnzvhv1z4wle",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Blut, Schweiß, Olympia: Box-Fans verfolgen Deutsche Meisterschaft in Leipheim",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMFFSWWZQeXVNejFSRmVqVDV0VWMzcDFnSUtxNzhzeUYzcVRTSkdVZ1kwcE0zbVJHWm5MWmt6NDBaR2hlbXZ2MGowd0hmLUhKT3NhN2llVm9BaGRSc1kxQ25zbi1MVl9tWWkxNVdaNWZyak13RVcteGlPRXEwTEtqRmpjZ0tObGlMdmhRQXdnSEZZcC1OamFZTWh6Y1RwajZXb2lHd1hjUlpBenN3cUFoWUFJTVNpd2J3dVdFVlIyY3JXSVMzeWdmU3FrYXFtUGpPa2NCV1h4cWVPcXdZWC10NU0zcTV3N1o3TlNHUkFuZw?oc=5",
-      "source": "Augsburger Allgemeine",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-10T10:59:29.000Z",
-      "lang": "de",
-      "feed": "Google News (DE)",
-      "id": "ar:news.google.com/rss/articles/cbmi7wfbvv95cuxnmffswwzqexvnejfsrmvqvdv0vwmzcdfnsutxnzhzeuyzcvrtskdvz1kwce0zbvjhwm5mwmt6ndbar2hlbxz2mgowd0hmluhkt3nhn2llvm9bagrsc1kxq25zbi1mvl9twwkxnvdanwzyak13rvcteglprxewtetqrmpjz0tobglmdmhrqxdnsezzcc1oamfztwh6y1rwajzxb2lhd1hjulpbenn3cufowufjtvnpd2j3dvdfvliyy3jxsvmzewdmu3fryxftugppa2ncv1h4cwvpcxdzwc10nu0zctv3n1o3tlnhukfuzw",
       "type": "article",
       "summary": ""
     },
@@ -1024,18 +1036,6 @@
       "summary": "Tyson Fury and Anthony Joshua have brought some top heavyweights into their respective training camps ahead of their long-awaited clash"
     },
     {
-      "title": "Jermell Charlo v Brock Jarvis 13/12/2026 AO VIVO | Boxe",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlE3b2JxRVdjNTlJeng3bUE3U19tTnk2VUR4Q3lwWTFVMzl2SThjdXBMOE83azlyQk5DR2syUHVSajVUdjlFSDNOZ1Z6V3hVMWZ2RG54dExXT1FPUk03UTZPMC12aFBGd21qUHdtbHhiTDZlbGN6UVM4RC1naHJIVVNFSkQ0YThUSUE?oc=5",
-      "source": "Flashscore.pt",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-10T07:01:58.000Z",
-      "lang": "pt",
-      "feed": "Google News (PT)",
-      "id": "ar:news.google.com/rss/articles/cbmiigfbvv95cuxptle3b2jxrvdjntljeng3bue3u19ttnk2vur4q3lwwtfvmzl2sthjdxbmoe83azlyqk5dr2syuhvsajvudjlfsdnoz1z6v3hvmwz2rg54dexxt1fpuk03utzpmc12afbgd21quhdtbhhitdzlbgn6uvm4rc1nahjivvnfskq0ythusue",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Barry McGuigan makes final KO prediction for Fury vs Joshua after ‘flip flopping’: “I’m pretty sure”",
       "url": "https://boxingnewsonline.net/news/mcguigan-final-fury-vs-joshua-prediction/",
       "source": "Boxing News",
@@ -1159,6 +1159,18 @@
       "lang": "fr",
       "feed": "Google News (FR)",
       "id": "ar:news.google.com/rss/articles/cbmiiajbvv95cuxnbutpdlfrbmjyujjfyupwx01atnfqnwtlazrwcth5szdkdvbtre9bamphalbvmvizudf4czhntzvoy09munjxczdmcgwwze9asjl2bl9hvdrhrkvqymjyq0ziul9hrxz5uhffd001cxnfnvq0bgtymu84qujvz1i4tg80vkm1shrjue1hwxpluhn0vzgwtddjnuhfduzunuozmfv3whbkr2qyt284x1fyd2rcqldkr0fsuxzeqxfruzfqm0ftzuppeu4zughea1k2r05ube9yq29orvi1wtb3xzzsc0g0rgu5qweymhdiwedmqjfjukjswk52ddjfctiyvklvawtctuu",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "„Meine Tochter soll stolz auf mich sein“ - Agit Kabayel | Never Talk Alone",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0U0RlRfNjV3dlBzeVhGRFBlVnhiX0ExdUc1d3JEU3lsMkZPalRsS09KdlVtWjVtQVpNM1k4eGF3bGhIMFZ2SUcwX0xWYkZNTHhNUVZZUkVEU29aX2I5RDNfMWsweFVwRVZhb2djLXlxbGtiQ0xzYWFSM1A5YzI2bE1KNldrUEQ0dl9zdmF3NGJzc3M5MDBnUA?oc=5",
+      "source": "DAZN",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-10T06:08:57.000Z",
+      "lang": "de",
+      "feed": "Google News (DE)",
+      "id": "ar:news.google.com/rss/articles/cbmimafbvv95cuxos0u0rlrfnjv3dlbzevhgrfblvnhix0exduc1d3jeu3lsmkzpalrss09kdlvtwjvtqvpnm1k4egf3bghimfz2sucwx0xwykznthhnuvzzukveu29ax2i5rdnfmwswefvwrvzhb2djlxlxbgtiq0xzywfsm1a5yzi2be1knldrueq0dl9zdmf3ngjzc3m5mdbnua",
       "type": "article",
       "summary": ""
     },
@@ -1430,6 +1442,18 @@
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796834796275502527/Tim-Tszyu-and-Erislandy-Lara.jpg"
     },
     {
+      "title": "井上尚弥―ジェシー・ロドリゲス戦は決裂＝来年３月にフェザー級挑戦か―ボクシング",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuRjVwU1lUY1RKb0VBVF9ZakJlNnZzMDJPb3YzN2JJZFBhdnh0REU4bUJwUXZOakYwby1VUll2dlZodnE0RllIUmlTT0NYMU1SalVSTg?oc=5",
+      "source": "時事通信ニュース",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-10T02:17:00.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmivefvx3lxtfburjvwu1luy1rkb0vbvf9zakjlnnzzmdjpb3yzn2jjzfbhdnh0reu4bujwuxzoakywby1vull2dlzodne0rlliumltt0nymu1salvstg",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "「ボクシング界で最高の試合だったのに」 井上尚弥戦の“決裂”にバム側プロモーターが残した言葉（THE ANSWER）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GcGU4NXZvbGVabW1vMGswdzFudGNGS3ZUbElRZ2xRZmN0TXdELTcxRjhxdjVfTEdtN2sxQmE4cmhDNk9DTDVCZFl6SXctb0V5UlNnbk5hdU90U2dFZ3NDdFFRWWxELTk5S1JIVnB2dkpQcjY5Ml9ZTVZxbGJYdlk?oc=5",
       "source": "Yahoo!ニュース",
@@ -1508,18 +1532,6 @@
       "lang": "jp",
       "feed": "Google News (JP)",
       "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxomjdmelfkahp0uhitsks4benamv83a2dwbjr0nhzvn25lrmhpnnlqdvlsmfbjcjjnn3otdvpvauvuz2dywglqmeqtm0qztujvaxqxnjjfn1bbdnzyzknpq3u5n0hccjbqyvvqsfvnugtndmrfbxlpsmpdzxvkddfqmglxa3dbbmxnug1ftjjttxrzd3jl",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "マルティネスさんら殿堂入り ボクシング、ミドル級の名王者",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ1RJQ3RjZ2FhS3NKRmNwUV9STVpfUjFVZ05KbEZlVUxOcDBEd1JUOS1ERFFtMWItbUpBOGU5c0RmWlVWd0xwVmh2VkpuWmEwZzhNTl9TbDZieDU1SENmaWVPbkJ2cWZ6UDNHckdJNlRvenkyelJVdWN0cUxDY2M5bDdR?oc=5",
-      "source": "長崎新聞ホームページ",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-10T00:56:33.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmiggfbvv95cuxqz1rjq3rjz2fhs3nkrmnwuv9stvpfujfvz05kbezlvuxocdbed1juos1erfftmwitbupbogu5c0rmwlvwd0xwvmh2vkpuwmewzzhntl9tbdziedu1senmawvpbkj2cwz6udnhckdjnlrvenkyeljvdwn0cuxdy2m5bddr",
       "type": "article",
       "summary": ""
     },
@@ -1742,6 +1754,18 @@
       "summary": "Fight Night Daily podcast react to Tyson Fury Vs Anthony Joshua final press conference before their fight this Friday.",
       "videoId": "JJtQr1geS0I",
       "thumbnail": "https://i.ytimg.com/vi/JJtQr1geS0I/hqdefault.jpg"
+    },
+    {
+      "title": "Boxe: Samartlek Kokietgym - noticias",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40TklhYU40RC1Ga0xDTXF3N1JYZEtaOGNCZWRicTZ0UDBSek9UTlZMRllxZlZBSEdEWFhBWjZVMXdTZHhvdk1uMVUwNEhqTGlpVkdtZ2M3eWw4MjB2a2NncmxOOFJHSUZTS0hXWTRvc1JpMldIZmJyb2ROZUQ?oc=5",
+      "source": "Flashscore.pt",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-09T21:26:56.000Z",
+      "lang": "pt",
+      "feed": "Google News (PT)",
+      "id": "ar:news.google.com/rss/articles/cbmifefvx3lxte40tklhyu40rc1ga0xdtxf3n1jyzetaognczwrictz0udbsek9utlzmrllxzlzbsedewfhbwjzvmxdtzhhvdk1umvuwnehqtglpvkdtz2m3eww4mjb2a2nncmxoofjhsuzts0hxwtrvc1jpmldizmjyb2rozuq",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "Tudo o que você precisa saber sobre Tyson Fury vs. Anthony Joshua",
@@ -2802,18 +2826,6 @@
       "type": "article",
       "summary": "Shakur Stevenson (25-0, 11 KOs) has once again joined forces with Matchroom Boxing.",
       "image": "https://media.bigfightweekend.com/wp-content/uploads/2025/02/Shakur-Stevenson-vs-Josh-Padley_pose2.webp"
-    },
-    {
-      "title": "【ボクシング】41歳の世界５位中川健太６連勝「おっさんだと思われるだろうけど…」世界王座意欲",
-      "url": "https://www.nikkansports.com/battle/boxing/news/202612090000017.html",
-      "source": "Nikkan Sports",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-08T21:17:34.000Z",
-      "lang": "jp",
-      "feed": "Nikkan Sports",
-      "id": "ar:www.nikkansports.com/battle/boxing/news/202612090000017.html",
-      "type": "article",
-      "summary": "WBO世界スーパーフライ級5位の中川健太（41＝三迫）が6連勝を飾った。今川未徠（30＝花形）との同級8回戦に臨み、3－0の判定勝利を収めた。"
     },
     {
       "title": "Joseph Parker makes his pick for Tyson Fury vs Anthony Joshua",

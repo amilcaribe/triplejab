@@ -93,6 +93,12 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiph-qKawUbG1C0Tl5NRGlw",
       "handleUrl": "https://www.youtube.com/@frochonfighting",
       "tag": "Fight News"
+    },
+    {
+      "name": "HatmanStrikesBack",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVWOw8Lp5F2_cf43KmrssbQ",
+      "handleUrl": "https://www.youtube.com/@HatmanStrikesBack",
+      "tag": "Fight News"
     }
   ],
   "highlights": [

@@ -176,7 +176,7 @@ async function refreshCollection(
   file: URL,
   max: number,
   sources: Source[],
-  match: (src: Source, item: FeedItem, seen: Seen) => boolean | Promise<boolean>,
+  match: (src: Source, item: FeedItem, seen: Seen) => boolean | null | Promise<boolean | null>,
 ) {
   const previous: FeedCache & { seen?: Seen } = existsSync(file)
     ? JSON.parse(await readFile(file, 'utf8'))
@@ -189,7 +189,7 @@ async function refreshCollection(
       .map((r) => normalize(r, src, 'video'))
       .filter((x): x is FeedItem => x !== null && !isBlocked(x));
     const kept: FeedItem[] = [];
-    for (const c of cands) if (await match(src, c, seen)) kept.push(c);
+    for (const c of cands) if ((await match(src, c, seen)) === true) kept.push(c);
     return kept;
   }));
   const fresh: FeedItem[] = [];
@@ -197,8 +197,15 @@ async function refreshCollection(
     if (r.status === 'fulfilled') fresh.push(...r.value);
     else console.warn(`[${label}] WARN ${list[i].name}: ${(r.reason as Error)?.message ?? r.reason}`);
   });
+  // Re-check saved items against the current rules (e.g. a newly added minimum length). Only a definite "no"
+  // removes one; if the length can't be looked up right now (null) the item stays.
+  const kept: FeedItem[] = [];
+  for (const it of previous.items) {
+    const src = list.find((l) => l.name === it.source);
+    if (!src || !it.videoId || (await match(src, it, seen)) !== false) kept.push(it);
+  }
   const byId = new Map<string, FeedItem>();
-  for (const it of [...fresh, ...previous.items]) if (!byId.has(it.id)) byId.set(it.id, it);
+  for (const it of [...fresh, ...kept]) if (!byId.has(it.id)) byId.set(it.id, it);
   const merged = [...byId.values()]
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .slice(0, max);
@@ -244,7 +251,7 @@ const refreshShows = (sources: Source[]) =>
     if (!s.minMinutes || !i.videoId) return false;
     if (seen[i.videoId] === undefined) {
       const secs = await videoSeconds(i.videoId);
-      if (secs === null) return false;
+      if (secs === null) return null;
       seen[i.videoId] = secs;
     }
     if (seen[i.videoId] > s.minMinutes * 60) {

@@ -108,7 +108,8 @@
       "name": "Fight Your Corner",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC49BOhzU1DV_D6NPY08a_ig",
       "handleUrl": "https://www.youtube.com/@fightyourcorner",
-      "tag": "Show"
+      "tag": "Show",
+      "minMinutes": 30
     },
     {
       "name": "The Ring",

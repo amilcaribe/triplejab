@@ -659,6 +659,20 @@
    ]
   },
   {
+   "date": "2027-02-14",
+   "venue": "Tokyo",
+   "network": "",
+   "bouts": [
+    {
+     "a": "Junto Nakatani",
+     "b": "Ramon Cardenas",
+     "rounds": "12 rounds",
+     "detail": "for the vacant WBC interim junior featherweight title",
+     "title": false
+    }
+   ]
+  },
+  {
    "date": "2027-02-20",
    "venue": "El Paso, Texas",
    "network": "ESPN",
@@ -687,5 +701,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-10T05:23:40.382Z"
+ "generatedAt": "2026-12-10T16:11:12.952Z"
 }

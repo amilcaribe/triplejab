@@ -44,6 +44,8 @@ jobs:
       # The cache file is only rewritten when the items changed.
       - name: Fetch feeds
         run: npm run fetch-feeds
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
 
       # Rankings (BoxingScene) and schedule (ESPN). Each source fails independently and keeps its old data.
       - name: Fetch rankings and schedule

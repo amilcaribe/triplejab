@@ -219,6 +219,23 @@ type Seen = Record<string, number>; // YouTube video id -> length in seconds (on
 
 /** Length of a YouTube video in seconds, read from its watch page. null when it can't be determined (retried next run). */
 async function videoSeconds(id: string): Promise<number | null> {
+  // Preferred: YouTube's official Data API (set YOUTUBE_API_KEY as a GitHub Actions secret).
+  const key = process.env.YOUTUBE_API_KEY;
+  if (key) {
+    try {
+      const res = await fetch(`https://www.googleapis.com/youtube/v3/videos?part=contentDetails&id=${id}&key=${key}`, { signal: AbortSignal.timeout(10_000) });
+      const j: any = await res.json();
+      const iso = j?.items?.[0]?.contentDetails?.duration?.match(/^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/);
+      if (iso) {
+        const n = Number(iso[1] ?? 0) * 3600 + Number(iso[2] ?? 0) * 60 + Number(iso[3] ?? 0);
+        if (n > 0) return n;
+      }
+      console.warn(`[shows] Data API gave no length for ${id}: HTTP ${res.status} ${j?.error?.message ?? ''}`.trim());
+    } catch (e) {
+      console.warn(`[shows] Data API lookup ${id} failed: ${(e as Error).message}`);
+    }
+    return null;
+  }
   try {
     const res = await fetch(`https://www.youtube.com/watch?v=${id}`, {
       headers: { 'User-Agent': UA, 'Accept-Language': 'en-US,en;q=0.9', Cookie: 'CONSENT=YES+1; SOCS=CAI' },

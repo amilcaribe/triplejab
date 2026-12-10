@@ -645,6 +645,20 @@
    ]
   },
   {
+   "date": "2027-02-06",
+   "venue": "Las Vegas",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Ryan Garcia",
+     "b": "Teofimo Lopez",
+     "rounds": "12 rounds",
+     "detail": "for Garcia's WBC welterweight title",
+     "title": true
+    }
+   ]
+  },
+  {
    "date": "2027-02-20",
    "venue": "El Paso, Texas",
    "network": "ESPN",
@@ -673,5 +687,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-08T20:48:16.978Z"
+ "generatedAt": "2026-12-10T05:23:40.382Z"
 }

@@ -225,6 +225,7 @@ async function videoSeconds(id: string): Promise<number | null> {
       signal: AbortSignal.timeout(10_000),
     });
     const html = await res.text();
+    if (!html.includes('lengthSeconds')) console.warn(`[shows] length lookup ${id}: HTTP ${res.status}, ${html.length} bytes, ${/consent|captcha|unusual traffic/i.test(html) ? 'consent/bot wall' : 'no length field'}`);
     const secs = html.match(/"lengthSeconds":"(\d+)"/)?.[1];
     if (secs && Number(secs) > 0) return Number(secs);
     const iso = html.match(/itemprop="duration" content="PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?"/);
@@ -232,7 +233,9 @@ async function videoSeconds(id: string): Promise<number | null> {
       const n = Number(iso[1] ?? 0) * 3600 + Number(iso[2] ?? 0) * 60 + Number(iso[3] ?? 0);
       if (n > 0) return n;
     }
-  } catch {}
+  } catch (e) {
+    console.warn(`[shows] length lookup ${id} failed: ${(e as Error).message}`);
+  }
   return null;
 }
 

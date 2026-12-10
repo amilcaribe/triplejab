@@ -1,18 +1,6 @@
 {
-  "generatedAt": "2026-12-10T13:48:11.193Z",
+  "generatedAt": "2026-12-10T13:52:12.364Z",
   "items": [
-    {
-      "title": "The FIVE fights that made Tyson Fury's memorable career 👏",
-      "url": "https://www.youtube.com/shorts/oaTYWBE0OFo",
-      "source": "Fight Your Corner",
-      "tag": "Show",
-      "publishedAt": "2026-12-10T12:45:30.000Z",
-      "id": "yt:oaTYWBE0OFo",
-      "type": "video",
-      "summary": "#FightYourCorner #Boxing #TonyBellew #CharlieParsons",
-      "videoId": "oaTYWBE0OFo",
-      "thumbnail": "https://i.ytimg.com/vi/oaTYWBE0OFo/hqdefault.jpg"
-    },
     {
       "title": "Is THIS the biggest worry that AJ will have on Friday night? 🤔",
       "url": "https://www.youtube.com/shorts/R9X0w4FuJrc",
@@ -96,18 +84,6 @@
       "summary": "#FightYourCorner #Boxing #TonyBellew #CharlieParsons",
       "videoId": "7LuvUGPwAWc",
       "thumbnail": "https://i.ytimg.com/vi/7LuvUGPwAWc/hqdefault.jpg"
-    },
-    {
-      "title": "\"Get up and get it done.\" Old-school coaching at full volume 🔊",
-      "url": "https://www.youtube.com/shorts/g6IE5zhEI3E",
-      "source": "Fight Your Corner",
-      "tag": "Show",
-      "publishedAt": "2026-12-07T18:10:01.000Z",
-      "id": "yt:g6IE5zhEI3E",
-      "type": "video",
-      "summary": "#FightYourCorner #Boxing #TonyBellew #CharlieParsons",
-      "videoId": "g6IE5zhEI3E",
-      "thumbnail": "https://i.ytimg.com/vi/g6IE5zhEI3E/hqdefault.jpg"
     },
     {
       "title": "John Fury says he's seen something in AJ that nobody else has 👀",
@@ -194,5 +170,11 @@
       "thumbnail": "https://i.ytimg.com/vi/IHGJG1VfqHE/hqdefault.jpg"
     }
   ],
-  "seen": {}
+  "seen": {
+    "5fauVDORwwQ": 101,
+    "9N_ObG-T_Ds": 42,
+    "7oI-wu0g0HQ": 36,
+    "g6IE5zhEI3E": 36,
+    "oaTYWBE0OFo": 59
+  }
 }

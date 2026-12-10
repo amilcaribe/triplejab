@@ -6,6 +6,90 @@
    "network": "DAZN",
    "bouts": [
     {
+     "a": "Christopher Diaz-Velez",
+     "b": "Alan Chaves",
+     "rounds": "10 rounds",
+     "detail": "lightweights",
+     "title": false
+    },
+    {
+     "a": "Angel Barrientes",
+     "b": "Alex Vallecillo",
+     "rounds": "10 rounds",
+     "detail": "junior featherweights",
+     "title": false
+    },
+    {
+     "a": "Kelvin Davis",
+     "b": "Arnold Gonzalez",
+     "rounds": "10 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Robeisy Ramirez",
+     "b": "Jesus Emmanuel Dominguez Acosta",
+     "rounds": "10 rounds",
+     "detail": "featherweights",
+     "title": false
+    },
+    {
+     "a": "Keon Davis",
+     "b": "Jorge Arturo Ibarra Rodriguez",
+     "rounds": "8 rounds",
+     "detail": "junior middleweights",
+     "title": false
+    },
+    {
+     "a": "Roberto Raul Rivera Gomez",
+     "b": "Jeremy Adorno",
+     "rounds": "8 rounds",
+     "detail": "junior lightweights",
+     "title": false
+    },
+    {
+     "a": "Quincey Williams",
+     "b": "Eric Sanchez-Medina",
+     "rounds": "8 rounds",
+     "detail": "junior middleweights",
+     "title": false
+    },
+    {
+     "a": "Yolber Bandomo",
+     "b": "Ronny Alvarez",
+     "rounds": "8 rounds",
+     "detail": "super middleweights",
+     "title": false
+    },
+    {
+     "a": "Pedro Veitia",
+     "b": "Willie Jones",
+     "rounds": "6 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Julio Solis",
+     "b": "Malik Lewis",
+     "rounds": "6 rounds",
+     "detail": "junior lightweights",
+     "title": false
+    },
+    {
+     "a": "Brandon Ortiz",
+     "b": "Martel Washpun",
+     "rounds": "4 rounds",
+     "detail": "junior featherweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "Cardiff, Wales",
+   "network": "DAZN",
+   "bouts": [
+    {
      "a": "Jeamie Tshikeva",
      "b": "Justis Huni",
      "rounds": "12 rounds",
@@ -701,5 +785,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-10T16:11:12.952Z"
+ "generatedAt": "2026-12-10T17:45:30.290Z"
 }

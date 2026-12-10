@@ -81,6 +81,18 @@
       "name": "The Ring Podcast",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLGihrTFnFlJ75eJggai69Bn5RROSJsSNT",
       "tag": "Fight News"
+    },
+    {
+      "name": "The Stomping Ground",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsN3-5i0AEgXwdjP1RdjUSA",
+      "handleUrl": "https://www.youtube.com/@thestompingground-",
+      "tag": "Fight News"
+    },
+    {
+      "name": "Froch on Fighting",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiph-qKawUbG1C0Tl5NRGlw",
+      "handleUrl": "https://www.youtube.com/@frochonfighting",
+      "tag": "Fight News"
     }
   ],
   "highlights": [
@@ -89,6 +101,37 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCurvRE5fGcdUgCYWgh-BDsg",
       "handleUrl": "https://www.youtube.com/@DAZNBoxing",
       "tag": "Highlights"
+    }
+  ],
+  "shows": [
+    {
+      "name": "Fight Your Corner",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC49BOhzU1DV_D6NPY08a_ig",
+      "handleUrl": "https://www.youtube.com/@fightyourcorner",
+      "tag": "Show"
+    },
+    {
+      "name": "The Ring",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8ybHJltwhtpk0cFKU4G8kQ",
+      "handleUrl": "https://www.youtube.com/@ringmagazine",
+      "tag": "Show",
+      "titleMatch": "\\bEp\\b\\.?",
+      "minMinutes": 30
+    },
+    {
+      "name": "talkSPORT Boxing",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVIoIHQIuIL5_ec2W3C9BAw",
+      "handleUrl": "https://www.youtube.com/@talkSPORTBoxing",
+      "tag": "Show",
+      "titleMatch": "\\bEP\\b",
+      "minMinutes": 30
+    },
+    {
+      "name": "All The Smoke Fight",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFPoJNd0d4k1H9A6UOlikcg",
+      "handleUrl": "https://www.youtube.com/@atsfight",
+      "tag": "Show",
+      "minMinutes": 30
     }
   ],
   "podcasts": [],

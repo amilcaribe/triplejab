@@ -1,5 +1,6 @@
 import cache from './feed-cache.json';
 import highlightsCache from './highlights.json';
+import showsCache from './shows.json';
 import type { FeedCache, FeedItem } from './types';
 import { detectLang } from './lang';
 
@@ -23,6 +24,7 @@ export const NAV = [
   { label: 'Articles', href: '/articles' },
   { label: 'Video', href: '/video' },
   { label: 'Highlights', href: '/highlights' },
+  { label: 'Shows', href: '/shows' },
   { label: 'Audio', href: '/audio' },
   { label: 'Schedule', href: '/schedule' },
   { label: 'Rankings', href: '/rankings' },
@@ -71,6 +73,7 @@ export const articles = items.filter((i) => i.type === 'article');
 export const videos = items.filter((i) => i.type === 'video');
 export const audio = items.filter((i) => i.type === 'audio');
 export const highlights: FeedItem[] = (highlightsCache as FeedCache).items;
+export const shows: FeedItem[] = (showsCache as FeedCache).items;
 
 /** Podcasts, played with Spotify's embedded player (always shows the newest episodes). */
 export const SPOTIFY_SHOWS = [

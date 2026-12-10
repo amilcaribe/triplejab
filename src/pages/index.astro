@@ -7,13 +7,14 @@ import GearRail from '../components/GearRail.astro';
 import Newsletter from '../components/Newsletter.astro';
 import Explorer from '../components/Explorer.astro';
 import RelTime from '../components/RelTime.astro';
-import { FEATURED, articles, videos, items } from '../data/site';
+import { FEATURED, articles, videos, items, shows } from '../data/site';
 import { LANGS } from '../data/lang';
 
 // Lead story: your pinned breakdown if set, otherwise the newest article (preferring one with an image).
 const leadArticle = FEATURED ? null : (articles.slice(0, 6).find((a) => a.image) ?? articles[0]);
 const headlines = articles.filter((a) => a !== leadArticle).slice(0, 8);
 const watch = videos.slice(0, 10);
+const featuredShows = shows.slice(0, 10);
 ---
 <Layout hreflang>
   <h1 class="sr-only">TripleJab: boxing news, fight video, podcasts, rankings and schedule</h1>
@@ -83,6 +84,24 @@ const watch = videos.slice(0, 10);
         </div>
         <div class="rail mt-6">
           {watch.map((v) => <VideoCard item={v} class="w-[300px] shrink-0 snap-start md:w-[360px]" />)}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- Featured Shows -->
+  {featuredShows.length > 0 && (
+    <section class="mt-16" aria-labelledby="shows">
+      <div class="mx-auto max-w-7xl px-5">
+        <div class="flex items-end justify-between">
+          <div>
+            <p class="label">Shows</p>
+            <h2 id="shows" class="section-title mt-1">Featured Shows</h2>
+          </div>
+          <a href="/shows" class="text-sm font-medium hover:underline underline-offset-2">All shows →</a>
+        </div>
+        <div class="rail mt-6">
+          {featuredShows.map((v) => <VideoCard item={v} class="w-[300px] shrink-0 snap-start md:w-[360px]" />)}
         </div>
       </div>
     </section>

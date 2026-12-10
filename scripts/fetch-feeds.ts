@@ -18,12 +18,14 @@ const SOURCES = new URL('../src/data/sources.json', import.meta.url);
 const CACHE = new URL('../src/data/feed-cache.json', import.meta.url);
 const HIGHLIGHTS = new URL('../src/data/highlights.json', import.meta.url);
 const HIGHLIGHTS_MAX = 60;
+const SHOWS = new URL('../src/data/shows.json', import.meta.url);
+const SHOWS_MAX = 200;
 const PER_FEED = 20;
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
-type Source = { name: string; url: string; tag: string; lang?: string };
-type Sources = { articles: Source[]; videos: Source[]; highlights?: Source[]; podcasts: Source[]; intl?: Record<string, Source[]> };
+type Source = { name: string; url: string; tag: string; lang?: string; titleMatch?: string; minMinutes?: number };
+type Sources = { articles: Source[]; videos: Source[]; highlights?: Source[]; shows?: Source[]; podcasts: Source[]; intl?: Record<string, Source[]> };
 
 type RawItem = Record<string, any>;
 const parser: Parser<Record<string, unknown>, RawItem> = new Parser({
@@ -164,34 +166,94 @@ async function fetchSource(src: Source, type: FeedType) {
 }
 
 /**
- * Highlights: videos from the highlight channels whose title contains "highlight(s)".
- * A channel feed only holds its 15 newest uploads, so matches accumulate in highlights.json
+ * Accumulating video collections (Highlights, Featured Shows).
+ * A channel feed only holds its 15 newest uploads, so matching videos accumulate in a JSON file
  * (newest first, capped) instead of being replaced each run. A failing feed keeps the old list.
+ * `match` decides per source which titles qualify.
  */
-async function refreshHighlights(sources: Source[]) {
-  const previous: FeedCache = existsSync(HIGHLIGHTS)
-    ? JSON.parse(await readFile(HIGHLIGHTS, 'utf8'))
+async function refreshCollection(
+  label: string,
+  file: URL,
+  max: number,
+  sources: Source[],
+  match: (src: Source, item: FeedItem, seen: Seen) => boolean | Promise<boolean>,
+) {
+  const previous: FeedCache & { seen?: Seen } = existsSync(file)
+    ? JSON.parse(await readFile(file, 'utf8'))
     : { generatedAt: '', items: [] };
-  const results = await Promise.allSettled(allowedSources(sources).map(async (src) => {
+  const seen: Seen = { ...(previous.seen ?? {}) };
+  const list = allowedSources(sources);
+  const results = await Promise.allSettled(list.map(async (src) => {
     const feed = await parser.parseURL(src.url);
-    return (feed.items ?? [])
+    const cands = (feed.items ?? [])
       .map((r) => normalize(r, src, 'video'))
-      .filter((x): x is FeedItem => x !== null && /\bhighlights?\b/i.test(x.title) && !isBlocked(x));
+      .filter((x): x is FeedItem => x !== null && !isBlocked(x));
+    const kept: FeedItem[] = [];
+    for (const c of cands) if (await match(src, c, seen)) kept.push(c);
+    return kept;
   }));
   const fresh: FeedItem[] = [];
   results.forEach((r, i) => {
     if (r.status === 'fulfilled') fresh.push(...r.value);
-    else console.warn(`[highlights] WARN ${sources[i].name}: ${(r.reason as Error)?.message ?? r.reason}`);
+    else console.warn(`[${label}] WARN ${list[i].name}: ${(r.reason as Error)?.message ?? r.reason}`);
   });
   const byId = new Map<string, FeedItem>();
   for (const it of [...fresh, ...previous.items]) if (!byId.has(it.id)) byId.set(it.id, it);
   const merged = [...byId.values()]
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
-    .slice(0, HIGHLIGHTS_MAX);
+    .slice(0, max);
   const changed = JSON.stringify(previous.items) !== JSON.stringify(merged);
-  if (changed) await writeFile(HIGHLIGHTS, JSON.stringify({ generatedAt: new Date().toISOString(), items: merged }, null, 2) + '\n');
-  console.log(`[highlights] ${changed ? 'CHANGED' : 'unchanged'}: ${merged.length} items (${fresh.length} matched this run)`);
+  const seenChanged = JSON.stringify(previous.seen ?? {}) !== JSON.stringify(seen);
+  if (changed || seenChanged) await writeFile(file, JSON.stringify({ generatedAt: previous.generatedAt || new Date().toISOString(), ...(changed ? { generatedAt: new Date().toISOString() } : {}), items: merged, seen }, null, 2) + '\n');
+  console.log(`[${label}] ${changed ? 'CHANGED' : 'unchanged'}: ${merged.length} items (${fresh.length} matched this run)`);
 }
+
+type Seen = Record<string, number>; // YouTube video id -> length in seconds (only real, non-zero lengths)
+
+/** Length of a YouTube video in seconds, read from its watch page. null when it can't be determined (retried next run). */
+async function videoSeconds(id: string): Promise<number | null> {
+  try {
+    const res = await fetch(`https://www.youtube.com/watch?v=${id}`, {
+      headers: { 'User-Agent': UA, 'Accept-Language': 'en-US,en;q=0.9', Cookie: 'CONSENT=YES+1; SOCS=CAI' },
+      signal: AbortSignal.timeout(10_000),
+    });
+    const html = await res.text();
+    const secs = html.match(/"lengthSeconds":"(\d+)"/)?.[1];
+    if (secs && Number(secs) > 0) return Number(secs);
+    const iso = html.match(/itemprop="duration" content="PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?"/);
+    if (iso) {
+      const n = Number(iso[1] ?? 0) * 3600 + Number(iso[2] ?? 0) * 60 + Number(iso[3] ?? 0);
+      if (n > 0) return n;
+    }
+  } catch {}
+  return null;
+}
+
+const refreshHighlights = (sources: Source[]) =>
+  refreshCollection('highlights', HIGHLIGHTS, HIGHLIGHTS_MAX, sources, (_s, i) => /\bhighlights?\b/i.test(i.title));
+
+/**
+ * Featured Shows. A source with no rules keeps the whole channel. Otherwise a video qualifies if its title
+ * matches `titleMatch` (e.g. "Ep.") OR it runs longer than `minMinutes`. Lengths are looked up once per video
+ * and remembered in shows.json (`seen`), so each run only checks new uploads.
+ */
+const refreshShows = (sources: Source[]) =>
+  refreshCollection('shows', SHOWS, SHOWS_MAX, sources, async (s, i, seen) => {
+    if (!s.titleMatch && !s.minMinutes) return true;
+    if (s.titleMatch && new RegExp(s.titleMatch, 'i').test(i.title)) return true;
+    if (!s.minMinutes || !i.videoId) return false;
+    if (seen[i.videoId] === undefined) {
+      const secs = await videoSeconds(i.videoId);
+      if (secs === null) return false;
+      seen[i.videoId] = secs;
+    }
+    if (seen[i.videoId] > s.minMinutes * 60) {
+      const m = Math.floor(seen[i.videoId] / 60);
+      i.duration = `${m}:${String(seen[i.videoId] % 60).padStart(2, '0')}`;
+      return true;
+    }
+    return false;
+  });
 
 const allowedSources = <T extends Source>(list: T[]) => {
   const blocked = new Set(BLOCKED_SOURCES.map((n) => n.toLowerCase()));
@@ -272,6 +334,7 @@ async function main() {
   console.log(summary.join('\n'));
 
   await refreshHighlights(sources.highlights ?? []);
+  await refreshShows(sources.shows ?? []);
 }
 
 main()

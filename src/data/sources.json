@@ -54,6 +54,16 @@
       "name": "talkSPORT",
       "url": "https://talksport.com/boxing/feed/",
       "tag": "International"
+    },
+    {
+      "name": "The Sun (Google News)",
+      "url": "https://news.google.com/rss/search?q=boxing+site:thesun.co.uk+when:3d&hl=en-GB&gl=GB&ceid=GB:en",
+      "tag": "International"
+    },
+    {
+      "name": "talkSPORT (Google News)",
+      "url": "https://news.google.com/rss/search?q=boxing+site:talksport.com+when:3d&hl=en-GB&gl=GB&ceid=GB:en",
+      "tag": "International"
     }
   ],
   "videos": [

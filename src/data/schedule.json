@@ -36,56 +36,56 @@
     {
      "a": "Joe Cordina",
      "b": "Mauricio Lara",
-     "rounds": "rounds TBA",
+     "rounds": "10 rounds",
      "detail": "lightweights",
      "title": false
     },
     {
      "a": "Hayato Tsutsumi",
      "b": "Victor Pasillas",
-     "rounds": "rounds TBA",
+     "rounds": "12 rounds",
      "detail": "featherweights",
      "title": false
     },
     {
      "a": "Constantino Nanga",
      "b": "Lerrone Richards",
-     "rounds": "rounds TBA",
+     "rounds": "8 rounds",
      "detail": "light heavyweights",
      "title": false
     },
     {
      "a": "Reito Tsutsumi",
      "b": "Muheeb Fazeldin",
-     "rounds": "rounds TBA",
+     "rounds": "8 rounds",
      "detail": "junior lightweights",
      "title": false
     },
     {
      "a": "Mikie Tallon",
      "b": "Sean Bruce",
-     "rounds": "rounds TBA",
+     "rounds": "6 rounds",
      "detail": "junior bantamweights",
      "title": false
     },
     {
      "a": "Mohammed Alakel",
      "b": "Rogger Rivera",
-     "rounds": "rounds TBA",
+     "rounds": "6 rounds",
      "detail": "junior lightweights",
      "title": false
     },
     {
      "a": "Odel Kamara",
      "b": "Patrik Matejcek",
-     "rounds": "rounds TBA",
+     "rounds": "4 rounds",
      "detail": "junior middleweights",
      "title": false
     },
     {
      "a": "Roman Fury",
      "b": "Adam Kolarik",
-     "rounds": "rounds TBA",
+     "rounds": "4 rounds",
      "detail": "heavyweights",
      "title": false
     }
@@ -659,5 +659,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-11T16:15:14.655Z"
+ "generatedAt": "2026-12-11T23:40:10.718Z"
 }

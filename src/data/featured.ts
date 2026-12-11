@@ -4,7 +4,7 @@ import type { FeedItem } from './types';
  * Automatic lead-story scoring. The homepage lead (and the fetch script, when it decides which
  * stories are worth looking up a picture for) both use this, so nobody has to pick a featured story by hand.
  *
- * Score = freshness (0-40, fades over 48h) + star power (15 per recognised name, up to 3)
+ * Score = freshness (0-50, fades over 36h) + star power (15 per recognised name, up to 2)
  *       + big-fight / analysis wording + a strong picture (+20) - promo, betting and stream-guide filler.
  */
 const STAR_PATTERNS = [
@@ -25,11 +25,11 @@ const HOUR = 36e5;
 
 export function leadScore(item: FeedItem, now: number = Date.now()): number {
   const hours = Math.max(0, (now - Date.parse(item.publishedAt)) / HOUR);
-  let score = Math.max(0, 1 - hours / 48) * 40;
+  let score = Math.max(0, 1 - hours / 36) * 50;
   const stars = STARS.filter((r) => r.test(item.title)).length;
-  score += Math.min(stars, 3) * 15;
+  score += Math.min(stars, 2) * 15;
   if (BIG_FIGHT.test(item.title)) score += 6;
-  if (ANALYSIS.test(item.title)) score += 10;
+  if (ANALYSIS.test(item.title)) score += 14;
   if (FILLER.test(item.title)) score -= 12;
   if (PROMO.test(item.title)) score -= 60;
   if (item.image) score += 20;

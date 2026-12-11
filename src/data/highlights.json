@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-06T07:50:39.127Z",
+  "generatedAt": "2026-12-11T01:24:32.588Z",
   "items": [
+    {
+      "title": "HIGHLIGHTS | Justis Huni vs. Jeamie TKV",
+      "url": "https://www.youtube.com/watch?v=2ZQRpSWKr3c",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-11T00:55:38.000Z",
+      "id": "yt:2ZQRpSWKr3c",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "2ZQRpSWKr3c",
+      "thumbnail": "https://i.ytimg.com/vi/2ZQRpSWKr3c/hqdefault.jpg"
+    },
+    {
+      "title": "HIGHLIGHTS | Sam Gilley vs. Brad Pauls",
+      "url": "https://www.youtube.com/watch?v=Q1uDpH1fmes",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-11T00:52:24.000Z",
+      "id": "yt:Q1uDpH1fmes",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "Q1uDpH1fmes",
+      "thumbnail": "https://i.ytimg.com/vi/Q1uDpH1fmes/hqdefault.jpg"
+    },
+    {
+      "title": "HIGHLIGHTS | Simon Ibekwe vs. Tom Schwarz",
+      "url": "https://www.youtube.com/watch?v=pbOu0Y7G69M",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-11T00:41:53.000Z",
+      "id": "yt:pbOu0Y7G69M",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "pbOu0Y7G69M",
+      "thumbnail": "https://i.ytimg.com/vi/pbOu0Y7G69M/hqdefault.jpg"
+    },
     {
       "title": "FULL CARD HIGHLIGHTS | David Benavidez vs. Michał Cieślak",
       "url": "https://www.youtube.com/watch?v=BZOJ2MJ34y0",
@@ -481,5 +517,6 @@
       "videoId": "Ub2ibMU7ffk",
       "thumbnail": "https://i.ytimg.com/vi/Ub2ibMU7ffk/hqdefault.jpg"
     }
-  ]
+  ],
+  "seen": {}
 }

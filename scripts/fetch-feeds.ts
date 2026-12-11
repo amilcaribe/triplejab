@@ -328,7 +328,7 @@ async function attachLeadImages(list: FeedItem[], previous: FeedItem[]) {
   }
   const now = Date.now();
   const todo = list
-    .filter((i) => i.type === 'article' && !i.lang && i.image === undefined && now - Date.parse(i.publishedAt) < 72 * 36e5)
+    .filter((i) => i.type === 'article' && !i.lang && i.image === undefined && !/news\.google\./.test(i.url) && now - Date.parse(i.publishedAt) < 72 * 36e5)
     .sort((a, b) => leadScore(b, now) - leadScore(a, now))
     .slice(0, 6);
   const found = await Promise.all(todo.map(async (it) => [it, await pageImage(it.url)] as const));

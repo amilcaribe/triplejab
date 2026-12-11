@@ -39,6 +39,21 @@
       "name": "Sky Sports Boxing",
       "url": "https://www.skysports.com/rss/12183",
       "tag": "International"
+    },
+    {
+      "name": "The Sun",
+      "url": "https://www.thesun.co.uk/sport/boxing/feed/",
+      "tag": "International"
+    },
+    {
+      "name": "Daily Mail",
+      "url": "https://www.dailymail.com/sport/boxing/index.rss",
+      "tag": "International"
+    },
+    {
+      "name": "talkSPORT",
+      "url": "https://talksport.com/boxing/feed/",
+      "tag": "International"
     }
   ],
   "videos": [
@@ -99,6 +114,18 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVWOw8Lp5F2_cf43KmrssbQ",
       "handleUrl": "https://www.youtube.com/@HatmanStrikesBack",
       "tag": "Fight News"
+    },
+    {
+      "name": "Sun Boxing",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYibPvaiqnIrK5V4aVorElg",
+      "handleUrl": "https://www.youtube.com/@Sun_Boxing",
+      "tag": "International"
+    },
+    {
+      "name": "Daily Mail Boxing",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgIe6cvfRd9kQYoRCGcRTBQ",
+      "handleUrl": "https://www.youtube.com/@DailyMail-Boxing",
+      "tag": "International"
     }
   ],
   "highlights": [

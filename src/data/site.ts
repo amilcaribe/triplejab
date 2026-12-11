@@ -44,7 +44,16 @@ export const FEATURED: null | {
   url: string;
   image?: string;
   label?: string;
-} = null;
+  /** ISO time. The pin switches itself off after this and the automatic pick takes over. */
+  until?: string;
+} = {
+  title: 'Tyson Fury vs. Anthony Joshua: Big-fight preview and prediction',
+  summary: 'Tyson Fury and Anthony Joshua are no longer the fighters they once were.',
+  url: 'https://www.boxingscene.com/articles/tyson-fury-vs-anthony-joshua-big-fight-preview-and-prediction',
+  image: 'https://photo2.boxingscene.com/uploads/tyson-fury-and-anthony-joshua-face-off-during-the-official-f2ze8w.jpg',
+  label: 'Featured \u00b7 BoxingScene',
+  until: '2026-12-11T23:00:00Z',
+};
 
 const feed = cache as FeedCache;
 export const generatedAt = feed.generatedAt;

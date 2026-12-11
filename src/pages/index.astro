@@ -7,11 +7,13 @@ import GearRail from '../components/GearRail.astro';
 import Newsletter from '../components/Newsletter.astro';
 import Explorer from '../components/Explorer.astro';
 import RelTime from '../components/RelTime.astro';
-import { FEATURED, articles, videos, items, shows } from '../data/site';
+import { FEATURED as FEATURED_PIN, articles, videos, items, shows } from '../data/site';
 import { LANGS } from '../data/lang';
 import { pickLead } from '../data/featured';
 
-// Lead story: a pinned FEATURED override if one is set, otherwise picked automatically (fresh, big names, strong picture; see data/featured.ts).
+// A pinned FEATURED story only counts until its `until` time; after that (or if none is set) the lead is picked automatically
+// (fresh, big names, strong picture; see data/featured.ts).
+const FEATURED = FEATURED_PIN && (!FEATURED_PIN.until || Date.now() < Date.parse(FEATURED_PIN.until)) ? FEATURED_PIN : null;
 const leadArticle = FEATURED ? null : (pickLead(articles) ?? articles[0]);
 const headlines = articles.filter((a) => a !== leadArticle).slice(0, 8);
 const watch = videos.slice(0, 10);

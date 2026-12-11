@@ -1,167 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-10",
-   "venue": "Cardiff, Wales",
-   "network": "DAZN",
-   "bouts": [
-    {
-     "a": "Christopher Diaz-Velez",
-     "b": "Alan Chaves",
-     "rounds": "10 rounds",
-     "detail": "lightweights",
-     "title": false
-    },
-    {
-     "a": "Angel Barrientes",
-     "b": "Alex Vallecillo",
-     "rounds": "10 rounds",
-     "detail": "junior featherweights",
-     "title": false
-    },
-    {
-     "a": "Kelvin Davis",
-     "b": "Arnold Gonzalez",
-     "rounds": "10 rounds",
-     "detail": "welterweights",
-     "title": false
-    },
-    {
-     "a": "Robeisy Ramirez",
-     "b": "Jesus Emmanuel Dominguez Acosta",
-     "rounds": "10 rounds",
-     "detail": "featherweights",
-     "title": false
-    },
-    {
-     "a": "Keon Davis",
-     "b": "Jorge Arturo Ibarra Rodriguez",
-     "rounds": "8 rounds",
-     "detail": "junior middleweights",
-     "title": false
-    },
-    {
-     "a": "Roberto Raul Rivera Gomez",
-     "b": "Jeremy Adorno",
-     "rounds": "8 rounds",
-     "detail": "junior lightweights",
-     "title": false
-    },
-    {
-     "a": "Quincey Williams",
-     "b": "Eric Sanchez-Medina",
-     "rounds": "8 rounds",
-     "detail": "junior middleweights",
-     "title": false
-    },
-    {
-     "a": "Yolber Bandomo",
-     "b": "Ronny Alvarez",
-     "rounds": "8 rounds",
-     "detail": "super middleweights",
-     "title": false
-    },
-    {
-     "a": "Pedro Veitia",
-     "b": "Willie Jones",
-     "rounds": "6 rounds",
-     "detail": "middleweights",
-     "title": false
-    },
-    {
-     "a": "Julio Solis",
-     "b": "Malik Lewis",
-     "rounds": "6 rounds",
-     "detail": "junior lightweights",
-     "title": false
-    },
-    {
-     "a": "Brandon Ortiz",
-     "b": "Martel Washpun",
-     "rounds": "4 rounds",
-     "detail": "junior featherweights",
-     "title": false
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "venue": "Cardiff, Wales",
-   "network": "DAZN",
-   "bouts": [
-    {
-     "a": "Jeamie Tshikeva",
-     "b": "Justis Huni",
-     "rounds": "12 rounds",
-     "detail": "heavyweights",
-     "title": false
-    },
-    {
-     "a": "Sam Gilley",
-     "b": "Brad Pauls",
-     "rounds": "10 rounds",
-     "detail": "middleweights",
-     "title": false
-    },
-    {
-     "a": "Simon Ibekwe",
-     "b": "Tom Schwarz",
-     "rounds": "8 rounds",
-     "detail": "heavyweights",
-     "title": false
-    },
-    {
-     "a": "Garan Croft",
-     "b": "Harley Collison",
-     "rounds": "8 rounds",
-     "detail": "middleweights",
-     "title": false
-    },
-    {
-     "a": "Ioan Croft",
-     "b": "Dmitri Protkunas",
-     "rounds": "8 rounds",
-     "detail": "super middleweights",
-     "title": false
-    },
-    {
-     "a": "Arlo Stephens",
-     "b": "Lamah Griggs",
-     "rounds": "6 rounds",
-     "detail": "heavyweights",
-     "title": false
-    },
-    {
-     "a": "Ellis Panter",
-     "b": "Christian Lopez Flores",
-     "rounds": "4 rounds",
-     "detail": "welterweights",
-     "title": false
-    },
-    {
-     "a": "Juan David Cuervo",
-     "b": "Ezequiel Gregores",
-     "rounds": "4 rounds",
-     "detail": "welterweights",
-     "title": false
-    },
-    {
-     "a": "Ryan Jones",
-     "b": "Cesar Ignacio Paredes",
-     "rounds": "4 rounds",
-     "detail": "lightweights",
-     "title": false
-    },
-    {
-     "a": "Isa Akram",
-     "b": "Jorge Luis Huerta Balleza",
-     "rounds": "4 rounds",
-     "detail": "junior lightweights",
-     "title": false
-    }
-   ]
-  },
-  {
    "date": "2026-12-11",
    "venue": "Cardiff, Wales",
    "network": "Netflix",
@@ -333,6 +172,41 @@
      "rounds": "12 rounds",
      "detail": "for Samedov's WBA interim junior lightweight title",
      "title": false
+    },
+    {
+     "a": "Callum Peters",
+     "b": "Winston Hill",
+     "rounds": "10 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Kirra Ruston",
+     "b": "Sanderson Diaz",
+     "rounds": "10 rounds",
+     "detail": "light heavyweights",
+     "title": false
+    },
+    {
+     "a": "Demsey McKean",
+     "b": "Lasher Kurun",
+     "rounds": "10 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Hassan Hamdan",
+     "b": "Riley Allan",
+     "rounds": "8 rounds",
+     "detail": "junior middleweights",
+     "title": false
+    },
+    {
+     "a": "Koen Mazoudier",
+     "b": "Jed Morris",
+     "rounds": "8 rounds",
+     "detail": "super middleweights",
+     "title": false
     }
    ]
   },
@@ -354,26 +228,26 @@
      "rounds": "12 rounds",
      "detail": "junior lightweights",
      "title": false
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "venue": "Kissimmee, Florida",
-   "network": "",
-   "bouts": [
+    },
     {
-     "a": "Luis Alberto Lopez",
-     "b": "Angel Daniel Garcia",
+     "a": "Brandon Mosqueda",
+     "b": "Can Xu",
      "rounds": "10 rounds",
-     "detail": "junior lightweights",
+     "detail": "featherweights",
      "title": false
     },
     {
-     "a": "Dominic Valle",
-     "b": "Frency Fortunato Saya",
+     "a": "Ishmael Davis",
+     "b": "Junaid Bostan",
      "rounds": "10 rounds",
-     "detail": "lightweights",
+     "detail": "junior middleweights",
+     "title": false
+    },
+    {
+     "a": "Leo Atang",
+     "b": "Mateus Munhoz Da Penha",
+     "rounds": "6 rounds",
+     "detail": "heavyweights",
      "title": false
     }
    ]
@@ -785,5 +659,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-10T17:45:30.290Z"
+ "generatedAt": "2026-12-11T14:46:31.531Z"
 }

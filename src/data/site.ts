@@ -33,7 +33,7 @@ export const NAV = [
 
 /**
  * Featured original editorial slot ("Featured Breakdown").
- * Set to an object to pin your own essay above the wire; leave null to lead with the newest headline.
+ * Optional manual override: set an object to pin a story. Leave null and the homepage lead is picked automatically (see data/featured.ts).
  */
 /** Spotify show ID for the podcast player (open.spotify.com/show/<id>). */
 export const SPOTIFY_SHOW = '28xNYA1gQpqFVyfrkHoy6T';
@@ -44,13 +44,7 @@ export const FEATURED: null | {
   url: string;
   image?: string;
   label?: string;
-} = {
-  title: 'Tyson Fury vs Anthony Joshua: Final Press Conference',
-  summary: 'Watch the full final press event before the fight.',
-  url: 'https://www.badlefthook.com/boxing-news/120874/tyson-fury-vs-anthony-joshua-final-press-conference-boxing-news-2026',
-  image: 'https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/12/gettyimages-2308287282.jpg',
-  label: 'Featured · Bad Left Hook',
-};
+} = null;
 
 const feed = cache as FeedCache;
 export const generatedAt = feed.generatedAt;

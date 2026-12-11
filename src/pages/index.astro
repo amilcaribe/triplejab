@@ -9,9 +9,10 @@ import Explorer from '../components/Explorer.astro';
 import RelTime from '../components/RelTime.astro';
 import { FEATURED, articles, videos, items, shows } from '../data/site';
 import { LANGS } from '../data/lang';
+import { pickLead } from '../data/featured';
 
-// Lead story: your pinned breakdown if set, otherwise the newest article (preferring one with an image).
-const leadArticle = FEATURED ? null : (articles.slice(0, 6).find((a) => a.image) ?? articles[0]);
+// Lead story: a pinned FEATURED override if one is set, otherwise picked automatically (fresh, big names, strong picture; see data/featured.ts).
+const leadArticle = FEATURED ? null : (pickLead(articles) ?? articles[0]);
 const headlines = articles.filter((a) => a !== leadArticle).slice(0, 8);
 const watch = videos.slice(0, 10);
 const featuredShows = shows.slice(0, 10);

@@ -13,6 +13,7 @@ import { existsSync } from 'node:fs';
 import { EXCLUDE_KEYWORDS, ALWAYS_KEEP_KEYWORDS, BLOCKED_KEYWORDS, BLOCKED_SOURCES } from '../src/data/filters.ts';
 import type { FeedItem, FeedCache, FeedType } from '../src/data/types.ts';
 import { detectLang } from '../src/data/lang.ts';
+import { leadScore } from '../src/data/featured.ts';
 
 const SOURCES = new URL('../src/data/sources.json', import.meta.url);
 const CACHE = new URL('../src/data/feed-cache.json', import.meta.url);
@@ -287,6 +288,59 @@ const allowedSources = <T extends Source>(list: T[]) => {
   return list.filter((s) => !blocked.has(s.name.toLowerCase()));
 };
 
+// ---- Lead-story pictures -------------------------------------------------------------------
+// Several feeds (BoxingScene, Bad Left Hook, Fightnews) ship no image. For the few stories most likely to
+// lead the homepage we read the article page's og:image once and remember it in the cache.
+// '' = the page has no usable picture (never retried); undefined = not looked up yet or lookup failed (retried).
+const OG_PATTERNS = [
+  /<meta[^>]+(?:property|name)=["']og:image(?::secure_url)?["'][^>]*content=["']([^"']+)["']/i,
+  /<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']og:image["']/i,
+  /<meta[^>]+(?:property|name)=["']twitter:image["'][^>]*content=["']([^"']+)["']/i,
+];
+
+async function pageImage(url: string): Promise<string | null> {
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'en-US,en;q=0.9' }, signal: AbortSignal.timeout(8_000) });
+    if (!res.ok) {
+      console.warn('[images] ' + url + ': HTTP ' + res.status);
+      return null;
+    }
+    const html = (await res.text()).slice(0, 300_000);
+    for (const re of OG_PATTERNS) {
+      const m = html.match(re);
+      if (!m) continue;
+      try {
+        const abs = new URL(decodeHTML(m[1]), url).href;
+        if (/^https?:/.test(abs) && !/logo|placeholder|default|favicon|sprite/i.test(abs)) return abs;
+      } catch {}
+    }
+    return '';
+  } catch (e) {
+    console.warn('[images] ' + url + ': ' + (e as Error).message);
+    return null;
+  }
+}
+
+async function attachLeadImages(list: FeedItem[], previous: FeedItem[]) {
+  const prev = new Map(previous.map((i) => [i.id, i.image]));
+  for (const it of list) {
+    if (it.type === 'article' && it.image === undefined && prev.get(it.id) !== undefined) it.image = prev.get(it.id);
+  }
+  const now = Date.now();
+  const todo = list
+    .filter((i) => i.type === 'article' && !i.lang && i.image === undefined && now - Date.parse(i.publishedAt) < 72 * 36e5)
+    .sort((a, b) => leadScore(b, now) - leadScore(a, now))
+    .slice(0, 6);
+  const found = await Promise.all(todo.map(async (it) => [it, await pageImage(it.url)] as const));
+  let got = 0;
+  for (const [it, img] of found) {
+    if (img === null) continue;
+    it.image = img;
+    if (img) got++;
+  }
+  if (todo.length) console.log('[images] looked up ' + todo.length + ' stories, found ' + got + ' pictures');
+}
+
 async function main() {
   const sources: Sources = JSON.parse(await readFile(SOURCES, 'utf8'));
   const previous: FeedCache = existsSync(CACHE)
@@ -348,6 +402,7 @@ async function main() {
   });
 
   deduped.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+await attachLeadImages(deduped, previous.items);
 
   // Only rewrite the cache when the content actually changed. Running every 10 minutes,
   // a fresh timestamp each time would commit (and trigger a site rebuild) on every run.

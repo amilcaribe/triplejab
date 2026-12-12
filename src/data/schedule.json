@@ -1,97 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-11",
-   "venue": "Cardiff, Wales",
-   "network": "Netflix",
-   "bouts": [
-    {
-     "a": "Tyson Fury",
-     "b": "Anthony Joshua",
-     "rounds": "12 rounds",
-     "detail": "for the vacant WBA \"super\" heavyweight title - Follow live... - Boxing experts, celebrities make predictions - The fight by the numbers",
-     "title": true
-    },
-    {
-     "a": "Deontay Wilder",
-     "b": "Martin Bakole",
-     "rounds": "10 rounds",
-     "detail": "heavyweights",
-     "title": false
-    },
-    {
-     "a": "Moses Jolly",
-     "b": "Igor Adiel Macedo",
-     "rounds": "10 rounds",
-     "detail": "heavyweights",
-     "title": false
-    },
-    {
-     "a": "Da'Mazion Vanhouter",
-     "b": "Michael Essomba",
-     "rounds": "10 rounds",
-     "detail": "heavyweights",
-     "title": false
-    },
-    {
-     "a": "Joe Cordina",
-     "b": "Mauricio Lara",
-     "rounds": "10 rounds",
-     "detail": "lightweights",
-     "title": false
-    },
-    {
-     "a": "Hayato Tsutsumi",
-     "b": "Victor Pasillas",
-     "rounds": "12 rounds",
-     "detail": "featherweights",
-     "title": false
-    },
-    {
-     "a": "Constantino Nanga",
-     "b": "Lerrone Richards",
-     "rounds": "8 rounds",
-     "detail": "light heavyweights",
-     "title": false
-    },
-    {
-     "a": "Reito Tsutsumi",
-     "b": "Muheeb Fazeldin",
-     "rounds": "8 rounds",
-     "detail": "junior lightweights",
-     "title": false
-    },
-    {
-     "a": "Mikie Tallon",
-     "b": "Sean Bruce",
-     "rounds": "6 rounds",
-     "detail": "junior bantamweights",
-     "title": false
-    },
-    {
-     "a": "Mohammed Alakel",
-     "b": "Rogger Rivera",
-     "rounds": "6 rounds",
-     "detail": "junior lightweights",
-     "title": false
-    },
-    {
-     "a": "Odel Kamara",
-     "b": "Patrik Matejcek",
-     "rounds": "4 rounds",
-     "detail": "junior middleweights",
-     "title": false
-    },
-    {
-     "a": "Roman Fury",
-     "b": "Adam Kolarik",
-     "rounds": "4 rounds",
-     "detail": "heavyweights",
-     "title": false
-    }
-   ]
-  },
-  {
    "date": "2026-12-12",
    "venue": "Yekaterinburg, Russia",
    "network": "DAZN",
@@ -659,5 +568,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-12T02:25:08.992Z"
+ "generatedAt": "2026-12-12T05:10:27.319Z"
 }

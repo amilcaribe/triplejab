@@ -1,6 +1,105 @@
 {
-  "generatedAt": "2026-12-12T17:24:28.953Z",
+  "generatedAt": "2026-12-12T18:19:47.421Z",
   "items": [
+    {
+      "title": "'NO.1?!' Joe Calzaghe RANKS Best British Fighter of All Time...",
+      "url": "https://www.youtube.com/watch?v=BnQeBbXfn2o",
+      "source": "talkSPORT Boxing",
+      "tag": "International",
+      "publishedAt": "2026-12-12T18:00:04.000Z",
+      "id": "yt:BnQeBbXfn2o",
+      "type": "video",
+      "summary": "Joe Calzaghe speaks to Gareth A Davies about who he thinks is the best British fighter of all time!",
+      "videoId": "BnQeBbXfn2o",
+      "thumbnail": "https://i.ytimg.com/vi/BnQeBbXfn2o/hqdefault.jpg"
+    },
+    {
+      "title": "Российский боксер Дмитрий Бивол одержал победу над британцем Каллумом Смитом",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQjVOZUQ0VmFEQ3o2bFRITS1KX19mVTJhU080Q2FHcl9jU2VoSUtPVkYyRTE4NDRYdDlhS195OHd3UzdQVHd6a3pyYVV4S3NjMzBtRENlUzN0RFRqUUNSaUMxUF9OZnB1SFVaRUtseFJTM2J3NFVzVmZ6OXB2ME5oa0xZRDZTOXVCRzZsRHpjZk8yTFBLNkxlN2RLaTFTaDVJRXFxazhCZ19MOWV3SVhjV2pNcFFLOU5PUFRLbFdDUU1XNDc0eDFZR2QyUjFaZ1RyRUp6M2x3?oc=5",
+      "source": "Правила жизни",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T17:58:00.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmi1gfbvv95cuxqqjvozuq0vmfeq3o2bfrits1kx19mvtjhu080q2fhcl9ju2vosutpvkyyrte4ndryddlhs195ohd3uzdqvhd6a3pyyvv4s3njmzbtrenluzn0rfrquunsaumxuf9oznb1sfvarutsefjtm2j3nfvzvmz6oxb2me5oa0xzrdztoxvcrzzsrhpjzk8ytfblnkxln2rlatftadvjrxfxazhcz19mowv3svhjv2pncfflou5pufrlbfdduu1xndc0edfzr2qyujfaz1ryrup6m2x3",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Dmitry Bivol vs Callum Smith: Live blog, round-by-round and results",
+      "url": "https://www.badlefthook.com/live-boxing-updates/121080/dmitry-bivol-vs-callum-smith-live-blog-round-by-round-results-dazn-boxing-news-2026",
+      "source": "Bad Left Hook",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T17:56:58.000Z",
+      "id": "ar:www.badlefthook.com/live-boxing-updates/121080/dmitry-bivol-vs-callum-smith-live-blog-round-by-round-results-dazn-boxing-news-2026",
+      "type": "article",
+      "summary": "Dmitry Bivol will face Callum Smith for a trio of light heavyweight titles today in Yekaterinburg, Russia."
+    },
+    {
+      "title": "Бивол победил Смита и защитил чемпионские пояса по версиям WBA, WBO и IBF",
+      "url": "https://news.sportbox.ru/Vidy_sporta/Boks/spbnews_NI2395934_Bivol_pobedil_Smita_i_zashhitil_chempionskije_pojasa_po_versijam_WBA_WBO_i_IBF",
+      "source": "Sportbox",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T17:48:33.000Z",
+      "lang": "ru",
+      "feed": "Sportbox",
+      "id": "ar:news.sportbox.ru/vidy_sporta/boks/spbnews_ni2395934_bivol_pobedil_smita_i_zashhitil_chempionskije_pojasa_po_versijam_wba_wbo_i_ibf",
+      "type": "article",
+      "summary": "Чемпион мира по версиям Всемирной боксерской ассоциации (WBA), Всемирной боксерской организации (WBO) и Международной боксерской федерации (IBF) в полутяжело…",
+      "image": "https://s-cdn.sportbox.ru/images/styles/690_388/fp_fotos/6a/58/67a34923551bd356c4011d7077b69be76b1d7f83ee18d709058926.jpg"
+    },
+    {
+      "title": "Anthony Joshua tells Tyson Fury not to retire after defeat",
+      "url": "https://www.boxingscene.com/articles/anthony-joshua-tells-tyson-fury-not-to-retire-after-defeat",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T17:35:25.000Z",
+      "id": "ar:www.boxingscene.com/articles/anthony-joshua-tells-tyson-fury-not-to-retire-after-defeat",
+      "type": "article",
+      "summary": "Anthony Joshua believes Tyson Fury should continue boxing after he defeated his long-time rival at Cardiff’s Principality Stadium."
+    },
+    {
+      "title": "Junior And Elite Non-Olympic Weight Class Crowned On Day Five Of 2026 USA Boxing National Championships",
+      "url": "https://fightnews.com/junior-and-elite-non-olympic-weight-class-crowned-on-day-five-of-2026-usa-boxing-national-championships/202573",
+      "source": "Fightnews",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T17:32:34.000Z",
+      "id": "ar:fightnews.com/junior-and-elite-non-olympic-weight-class-crowned-on-day-five-of-2026-usa-boxing-national-championships/202573",
+      "type": "article",
+      "summary": "USA Boxing crowned 31 champions on Friday at the 2026 USA Boxing National Championships inside the CAJUNDOME in The post Junior And Elite Non-Olympic Weight…"
+    },
+    {
+      "title": "Shinard Bunch Upsets Gabriel Maestre; Dennis Thompson Scores 54-Second Stoppage At South Philly Showdown: Round 3",
+      "url": "https://fightnews.com/shinard-bunch-upsets-gabriel-maestre-dennis-thompson-scores-54-second-stoppage-at-south-philly-showdown-round-3/202559",
+      "source": "Fightnews",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T17:26:49.000Z",
+      "id": "ar:fightnews.com/shinard-bunch-upsets-gabriel-maestre-dennis-thompson-scores-54-second-stoppage-at-south-philly-showdown-round-3/202559",
+      "type": "article",
+      "summary": "Report & Photos By David Algranati Rising Star Promotions returned to Philadelphia’s 2300 Arena for the third The post Shinard Bunch Upsets Gabriel Maestre;…"
+    },
+    {
+      "title": "« Pour passer une nuit pareille, les gens seraient prêts à mourir » : considéré comme fini, Anthony Joshua a retrouvé son étoile",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTUVEdlpkS0ktcW1qX3dZT3BNeTZHTDFCWk8tSkxwY05ocEZfUUVPUVM5Sy1aYjEwWWt3bERmQ3ZhaDN1VFVUVkVCVVk0V05IYkQxeTRGWXFDYkYxeTZrSW1KbS1UYXBGb2N3dGR6aUg3eVZURENEOXRiVHBjNzllWUpmZG9mcFBxMGNvVmFBUFllTVctVWFKRGpBdUVqRnY4WVN2ekgzWEZ6U2x3VnNYVFdrQlFBNmlkY1VieXBOalJrMXFlYTNtWF9GTndfcWhOOG1td29JRS1xaEhUWk1IUDhmOGtNdVVMNzZYQVVR?oc=5",
+      "source": "L'Équipe",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T17:02:40.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmi7gfbvv95cuxptuvedlpks0ktcw1qx3dzt3bnetzhtdfcwk8tskxwy05ocezfuuvpuvm5sy1ayjewwwt3bermq3zhadn1vfvuvkvcvvk0v05iykqxetrgwxfdykyxetzrsw1kbs1uyxbgb2n3dgr6aug3evzureneoxrivhbjnzllwupmzg9mcfbxmgnvvmfbuflltvctvwfkrgpbduvqrny4wvn2ekgzwez6u2x3vnnyvfdrqlfbnmlky1viexboaljrmxflytntwf9gtndfcwhoog1td29jrs1xaehuwk1iudhmogtndvvmnzzyqvvr",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "The Chase’s Mark Labbett in ICU as girlfriend Hayley keeps vigil",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdjBGeG8tbVoyOUFzQzU3MVRlc2pDZ1YxbUsxX2sySFJsZXVSMkVpR0RQVjNKcmxfaE5SbVR4LVNQU0YtdFdNS3AtNmFlUXhqcnMzcU1obTVZOGNLY0dmTVJVVzZSLTlfOEx1SXRJdW1lNndlYkxzVEs5aTJSa3FWa2tSQTZucmFxQWlkcQ?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmijafbvv95cuxndjbgeg8tbvoyoufzqzu3mvrlc2pdz1yxbusxx2sysfjszxvsmkvpr0rqvjnkcmxfae5sbvr4lvnqu0ytdfdns3atnmfluxhqcnmzcu1obtvzognly0dmtvjvvzzsltlfoex1sxrjdw1lnndlykxzves5atjsa3fwa2tsqtzucmfxqwlkcq",
+      "type": "article",
+      "summary": ""
+    },
     {
       "title": "Day Four: WBO-IBF Unified Convention Report",
       "url": "https://fightnews.com/day-four-wbo-ibf-unified-convention-report/202545",
@@ -58,6 +157,18 @@
       "summary": ""
     },
     {
+      "title": "Дмитрий Бивол — Каллум Смит: где смотреть бой, на каком канале",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDVlWF85bDloaXFrUTREUDd2bWNXbW1iVThJWTJvSG5FX1dzeDBCdlp5c2pkdWdhd2tGOUx2azVBUzV6UEJxZjhfdWVlblU3ZTc2eHQ4MFpFbnRTRGs0aE5uTzN2Wkhqc2U1LThwVDUxMG0yS1l0YmFTS0R4MHVJWFZObDVDVDJNXzdOdWVoV0JNRDZuckl0eTNudksyTmFYcnc5ejFpdFJfbTE2?oc=5",
+      "source": "https://www.championat.ru/",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T16:29:34.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmirafbvv95cuxordvlwf85bdloaxfrutreudd2bwnxbw1ivthjwtjvsg5fx1dzedbcdlp5c2pkdwdhd2tgoux2azvbuzv6uejxzjhfdwvlblu3ztc2ehq4mfpfbnrtrgs0ae5utzn2wkhqc2u1lthwvduxmg0ys1l0ymfts0r4mhvjwfzobdvdvdjnxzdodwvov0jnrdzuckl0etnudksytmfycnc5ejfpdfjfbte2",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Apollonia Llewellyn shows off underboob in Playboy bikini in the snow as fans label ring girl ‘outstanding’",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUFl2SnBGYnY0QmRtWjQwU1BCT2RFM0FFRU5LX21iLVlOV2JlVTZ6Q3VMNUJBd2VTNmkwT0VaalJrRF9wRGc1NWQtWmJyUjNNMllQYUs5U21TMzJjeExfd0VTSDBxTGJpYklYeTlGSXhreWRqVGw3Nl9fMVdXYXlrbWlYLURVREh3RWxNUUVFcnk?oc=5",
       "source": "The Sun",
@@ -79,14 +190,24 @@
       "image": "https://i.dailymail.com/1s/2026/12/12/08/113047345-0-image-m-12_1797064367796.jpg"
     },
     {
+      "title": "Hollywood’s ‘bad guy’ dead at 74 after roles in Die Hard & Lethal Weapon",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VNWpEX1NUNGg0c2M4Ni1JZEJ4UVJlVVBjdVJ0amJuajNWTm1xTHM4elZpVHdlMHkxZGJNTnhHSkItdEloVzk5VzlLeUd4OXRqaUVlZEdHWUZ2YnJiU01ra2ptWE9KQWUyNldacGNqc1ZxcE5wZkE?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-12T16:28:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmidkfvx3lxte1vnwpex1nungg0c2m4ni1jzej4uvjlvvbjdvj0amjuajnwtm1xthm4elzpvhdlmhkxzgjntnhhskitdelovzk5vzlleud4oxrqauvlzedhwuz2ynjiu01ra2ptwe9kqwuynldacgnqc1zxce5wzke",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Canelo Álvarez revela dónde quiere retirarse del boxeo",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnlETWtPbVpqRGRvZmQ2QWx3eEtrQ0RaVTZ1MFM1aDFReTQyb0dLdnJHbXNxek44WEIwYnoxR3pZc2pEQU45alhMZGdjU253bHY3N3RYeF9obVVUdEdMUUhpMG1MeFRUc05YdlVERnFmcThHbjBmUW1RdFQ0dVdYM3dmVDlzZU9DbHh5M2FIVlZfMDAtbDZkWnNwWHowLVhXYlRUdFUxZjJLcllw0gGyAUFVX3lxTE44NXJRQ1hvMWtxNlpCVVVBZTRGcVpSUUpWck5saWxLZ2N4WEY0ZEVndkZyN2VPTXNpMzU2ME1mZldsOGkxQld1UUhWWVNBQWRNVnBTczJqVFRDTU1oby05R0xXX3E3ZDJ0SzctY0xocFpiVUtHQ0FKN3lJS0lGR3J1VHZWMmFVRm9CX3ExWTF3OXVHTnpuN190Y283Z3NicUlIUzNvZEQ2amwxd0NDMVRBT0E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODVyUUNYbzFrcTZaQlVVQWU0RnFaUlFKVnJObGlsS2djeFhGNGRFZ3ZGcjdlT01zaTM1NjBNZmZXbDhpMUJXdVFIVllTQUFkTVZwU3MyalRUQ01NaG8tOUdMV19xN2QydEs3LWNMaHBaYlVLR0NBSjd5SUtJRkdydVR2VjJhVUZvQl9xMVkxdzl1R056bjdfdGNvN2dzYnFJSFMzb2RENmpsMXdDQzFUQU9B0gGyAUFVX3lxTE44NXJRQ1hvMWtxNlpCVVVBZTRGcVpSUUpWck5saWxLZ2N4WEY0ZEVndkZyN2VPTXNpMzU2ME1mZldsOGkxQld1UUhWWVNBQWRNVnBTczJqVFRDTU1oby05R0xXX3E3ZDJ0SzctY0xocFpiVUtHQ0FKN3lJS0lGR3J1VHZWMmFVRm9CX3ExWTF3OXVHTnpuN190Y283Z3NicUlIUzNvZEQ2amwxd0NDMVRBT0E?oc=5",
       "source": "El Informador",
       "tag": "Fight News",
       "publishedAt": "2026-12-12T16:28:00.000Z",
       "lang": "es",
       "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmirafbvv95cuxnynletwtpbvpqrgrvzmq2qwx3eetrq0ravtz1mfm1adfretqyb0dldnjhbxnxek44weiwynoxr3pzc2pequ45alhmzgdju253bhy3n3ryef9obvvudedmuuhpmg1mefruc05ydlvernfmcthhbjbmuw1rdfq0dvdym3dmvdlzzu9dbhh5m2fivlzfmdatbdzkwnnwwhowlvhxylrudfuxzjjlcllw0ggyaufvx3lxte44nxjrq1hvmwtxnlpcvvvbztrgcvpsuupwck5sawxlz2n4wey0zevndkzyn2vptxnpmzu2me1mzldsogkxqld1uuhwwvnbqwrnvnbtczjqvfrdtu1oby05r0xxx3e3zdj0szcty0xocfpivuthq0fkn3ljs0lgr3j1vhzwmmfvrm9cx3exwtf3oxvhtnpun190y283z3niculiuznvzeq2amwxd0ndmvrbt0e",
+      "id": "ar:news.google.com/rss/articles/cbmisgfbvv95cuxoodvyuunybzfrctzaqlvvqwu0rnfaulfkvnjobglss2djefhgngrfz3zgcjdlt01zatm1njbnzmzxbdhpmujxdvfivlltqufktvzwu3myalruq01nag8toudmv19xn2qydes3lwnmahbaylvlr0nbsjd5sutjrkdydvr2vjjhvuzvql9xmvkxdzl1r056bjdfdgnvn2dzynfjsfmzb2renmpsmxddqzfuqu9b0ggyaufvx3lxte44nxjrq1hvmwtxnlpcvvvbztrgcvpsuupwck5sawxlz2n4wey0zevndkzyn2vptxnpmzu2me1mzldsogkxqld1uuhwwvnbqwrnvnbtczjqvfrdtu1oby05r0xxx3e3zdj0szcty0xocfpivuthq0fkn3ljs0lgr3j1vhzwmmfvrm9cx3exwtf3oxvhtnpun190y283z3niculiuznvzeq2amwxd0ndmvrbt0e",
       "type": "article",
       "summary": ""
     },
@@ -104,14 +225,29 @@
       "image": "https://s-cdn.sportbox.ru/images/styles/690_388/fp_fotos/63/03/e97047b50debc584b983bf8d0669c5ea6b1d74e695edf476254636.jpg"
     },
     {
-      "title": "Dmitry Bivol vs Callum Smith: Live blog, round-by-round and results",
-      "url": "https://www.badlefthook.com/live-boxing-updates/121080/dmitry-bivol-vs-callum-smith-live-blog-round-by-round-results-dazn-boxing-news-2026",
-      "source": "Bad Left Hook",
+      "title": "Шарабутдин Атаев нокаутировал Рамиреса в 12-м раунде, став регулярным чемпионом WBA",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEtQMUJJSVozUXotYS1zWkJSc1dHaEQ1RllQeWhaU2VPYS0xWjg3ZEdDY0RORlZHcWVFazdpel95QkNBNTI0LTBXdGtxZGlHSW5YNUN1S2MtMkcxaGJ6bS16bDZiMDdlQ21acVhGX0lhYWdCVDM3dVBieU9zemhGbXJrcDdWaTE1NVlZbUlQSjBlM0ZqSGt1cERWMHRERTZEM3JudnVDUHFPWDRCZ1k3aVk2by0zMUlGaWJfNFNFcjd1Y0dXUEJkdUpqYUVqNzRJT1E?oc=5",
+      "source": "https://www.championat.ru/",
       "tag": "Fight News",
-      "publishedAt": "2026-12-12T16:19:05.000Z",
-      "id": "ar:www.badlefthook.com/live-boxing-updates/121080/dmitry-bivol-vs-callum-smith-live-blog-round-by-round-results-dazn-boxing-news-2026",
+      "publishedAt": "2026-12-12T16:19:09.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmi0gfbvv95cuxnmetqmujjsvozuxotys1zwkjsc1dhaeq1rllqewhau2vpys0xwjg3zeddy0rorlzhcwvfazdpel95qknbnti0ltbxdgtxzglhsw5ynun1s2mtmkcxagj6bs16bdzimddlq21acvhgx0lhywdcvdm3dvbieu9zemhgbxjrcddwate1nvlzbulqsjblm0zqsgt1cerwmhrertzem3judnvduhfpwdrcz1k3avk2by0zmulgawjfnfnfcjd1y0dxuejkdupqyuvqnzrjt1e",
       "type": "article",
-      "summary": "Dmitry Bivol will face Callum Smith for a trio of light heavyweight titles today in Yekaterinburg, Russia."
+      "summary": ""
+    },
+    {
+      "title": "\"Papa rentre à la maison\": Joshua demande pardon pour son absence à la naissance de sa fille (qu’il n’a toujours pas rencontrée)",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/papa-rentre-a-la-maison-joshua-demande-pardon-pour-son-absence-a-la-naissance-de-sa-fille-qu-il-n-a-toujours-pas-rencontree_AV-202612120289.html",
+      "source": "RMC Sport",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T16:13:27.000Z",
+      "lang": "fr",
+      "feed": "RMC Sport",
+      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/papa-rentre-a-la-maison-joshua-demande-pardon-pour-son-absence-a-la-naissance-de-sa-fille-qu-il-n-a-toujours-pas-rencontree_av-202612120289.html",
+      "type": "article",
+      "summary": "Dans le choc des poids lourds attendu depuis dix ans au Royaume-Uni, Anthony Joshua l'a emporté à la décision majoritaire contre Tyson Fury dans la nuit de v…",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/8DLA2Wr9Vzjq8CiCxMyXZnJjhKg=/206x155:1966x1145/800x0/images/Anthony-Joshua-lors-de-la-pesee-avant-son-combat-contre-Tyson-Fury-le-10-decembre-2026-2400553.jpg"
     },
     {
       "title": "MARTIN BAKOLE REACTS TO ANTHONY JOSHUA BEATING TYSON FURY AND KNOCKING OUT DEONTAY WILDER",
@@ -204,6 +340,26 @@
       "id": "ar:www.boxingscene.com/articles/anthony-joshua-explains-decision-to-miss-birth-of-daughter-ahead-of-tyson-fury-fight",
       "type": "article",
       "summary": "Anthony Joshua has explained why he missed the birth of his baby daughter while preparing for Friday's victory over Tyson Fury."
+    },
+    {
+      "title": "Ipswich fans boo as they equal unwanted record with horror start",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHJleWc2LUVGQ2dNMXJic09PR0JXWHBXUzJwODNkUlRUbFNPNTI1RUZraUV0Y3dSdDFoeGZKbDh2djRlNHdSZXYwOFYyZUd2NlVSSE8tT0VnWEhxNnc1X0FtTmhLVUtkZDlndWtQclNNM2cyWTNXQmtzOER1bnJyTkQ4ZmJKS2JibnpR?oc=5",
+      "source": "talkSPORT",
+      "tag": "International",
+      "publishedAt": "2026-12-12T15:42:05.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmiiwfbvv95cuxqmhjlewc2luvgq2dnmxjic09pr0jxwhbxuzjwodnkulrubfnpnti1ruzrauv0y3dsddfoegzkbdh2djrlnhdszxywofyyzud2nlvsse8tt0vnwehxnnc1x0fttmhlvutkzdlndwtqclnnm2cywtnxqmtzoer1bnjytkq4zmjks2jibnpr",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "UK nuclear agency hit by major cyber incident as it’s forced to shut down systems in latest blow to Britain’s security",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcUNZMFZnUmJuMEJXQ3pEbkhKdEpDNGZZTVJyMm5Bd3dfZ3ZMOS0taDdRVnVCMW9MSUdidW9EdkM2bVVpNWRLQ1dCaVNkMC0ycWdGZTZyMi1Vbkx2M0xRVjRrTmtzUTlMUXRzX3dRR3M5VEotT2pfcEh1X01wSzRpSzRzdw?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-12T15:42:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmigwfbvv95cuxncunzmfznumjumejxq3pebkhkdepdngzztvjymm5bd3dfz3zmos0taddrvnvcmw9msudidw9edkm2bvvpnwrlq1dcavnkmc0ycwdgztzymi1vbkx2m0xrvjrrtmtzutlmuxrzx3drr3m5veott2pfceh1x01wszrpszrzdw",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "Joshua vence por decisión unánime a Fury en la Super Batalla Británica",
@@ -356,6 +512,18 @@
       "summary": ""
     },
     {
+      "title": "Боксер Муртазалиев заявил, что ставит задачу вновь стать чемпионом мира",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObS04M0s0Q0x0cjRFQmlGajhhcnp4dTRQWnpZWDBlRmltXzRoU016YXdsSlBpeXRQLS0zeG9DTUJkOWtTZ1dKSzd3cE1EVGNMR3FCQ3dGeDdlYWR0SkRCRVlKRi1QUndPVHU4SVlLUUh6SzdYYk9xVWNQNWItSU5BZC1VLXh1OWQtZVRHRnNIU001MFBGd1Y3NmxCbDJkclFMcTNqVzJ1OXhpcjNrRTNNZFh0Q3lZZy1fcjNDX0pn?oc=5",
+      "source": "Матч ТВ",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T15:19:03.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmivgfbvv95cuxobs04m0s0q0x0cjrfqmlgajhhcnp4dtrqwnpzwdblrmltxzrou016yxdsslbpexrqls0zeg9dtujkowttz1dkszd3ce1evgnmr3fcq3dgeddlywr0skrcrvlkri1qundpvhu4svlluuh6szdyyk9xvwnqnwitsu5bzc1vlxh1owqtzvrhrnniu001mfbgd1y3nmxcbdjkclfmctnqvzj1oxhpcjnrrtnnzfh0q3lzzy1fcjndx0pn",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "🤣 TYSON FURY FANBOYS ARE ON DAMAGE CONTROL!!!",
       "url": "https://www.youtube.com/watch?v=KY3UTuYWdJc",
       "source": "HatmanStrikesBack",
@@ -381,18 +549,6 @@
       "image": "https://s-cdn.sportbox.ru/images/styles/690_388/fp_fotos/e3/1e/8f9830d2897e7a71d900904762f1e5376b1d65b8eebc9639473581.jpg"
     },
     {
-      "title": "Grandes campeones y leyendas del boxeo se reúnen en el Meet the Champions de UN1FIED WBO IBF",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTTQ5RF9vTXZ1SnVuS0FoWGhtT2FzdmpGTFJ4ZVRVN2tORVUwdU9CeUNEbWlVS2w0dTlTQlpfNFVYeEpGWFlHTEVOTTd4R2pCM25jYzBUdC1CY096VGJKbk5SWVRkRXpVT3ZGZXNJdk9hekduQ09iX0NFckNtbDBtU3BJR25DLXNsOGNid2w1dURVbFRaOTI3N25DUlJYZDhnc2pLdHplS2dldFZVTmMxYnNfNFhiRmw4SWfSAbIBQVVfeXFMTlc4SzBBS3FuZ0JqRDYtNVhEaFg0VHIyaXdtV2w5WlpQVy0xZ0t4dkhoRFpkMV9qc0cyRF9zRzNfQ1lEVnNJQkVKQWdadmRXMVVxZ3U2Wng0UHRCOGQ0YjdIRlM1QzdITllRZXhranZfSk1LTU5ZMUJhdEo1VHhxbE8xaThUNmRCVEoteU9rZXZNSVg1SnJXMTFaUXlJVXlOU29SbklDMFR4djhhMnJPMkVoZw?oc=5",
-      "source": "NotiFight",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T15:09:00.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmiugfbvv95cuxottq5rf9vtxz1snvus0fowghtt2fzdmpgtfj4zvrvn2torvuwdu9ceunebwlvs2w0dtltqlpfnfvyeepgwflhtevottd4r2pcm25jyzbudc1cy096vgjkbk5swvrkrxpvt3zgzxnjdk9hekduq09ix0nfckntbdbtu3bjr25dlxnsognid2w1durvbfraoti3n25duljyzdhnc2pldhpls2dldfzvtmmxynnfnfhirmw4swfsabibqvvfexfmtlc4szbbs3fuz0jqrdytnvheafg0vhiyaxdtv2w5wlpqvy0xz0t4dkhorfpkmv9qc0cyrf9zrznfq1levnnjqkvkqwdadmrxmvvxz3u2wng0uhrcogq0yjdirlm1qzditllrzxhranzfsk1ltu5zmujhdeo1vhhxbe8xathunmrcveoteu9rzxznsvg1snjxmtfauxljvxlou29sbkldmfr4djhhmnjpmkvozw",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "The Jeff Fenech Way",
       "url": "https://www.boxingscene.com/articles/the-jeff-fenech-way",
       "source": "BoxingScene",
@@ -403,6 +559,18 @@
       "summary": "Jeff Fenech will not be in Tim Tszyu’s corner for his fight with Erislandy Lara, but his successor has ensured that on Sunday afternoon his methods will be…"
     },
     {
+      "title": "プロボクシング・バンタム級の井上尚弥がWBO王座を獲得し日本人初の４団体統一王者に／今日は？",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WZnJwbE5aZlAzVElWU0liMEpLRmhxNmhlWklhcDFUS0wzRjBHcGNpWHlTQUVJOVYtU19Ia09wbkZoZDNSaUZqa3hhc2djTFlOTzZCSjF3SlJ1TTIta3QtVDRwNElTSVpCNDlRUXRsWdIBd0FVX3lxTE5ORUIwZUZBdDBlbXd0RllCM1VGTHltNFhlR3BIZm0xMERDemtmM1pIOXh0WTlYNXd6ZDZwcFhVbTFZX25RSVBRckM5Q2pwRFZYN1hZNHlKUjlibl9xTHMtRkczcnFuMElGVkZibGVQRkY5ejdxblIw?oc=5",
+      "source": "日刊スポーツ",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmib0fvx3lxte5wznjwbe5azlazvelwu0limeplrmhxnmhlwklhcdfus0wzrjbhcgnpwhltquvjovytu19ia09wbkzozdnsauzqa3hhc2djtflotzzcsjf3slj1ttita3qtvdrwneltsvpcndlruxrswdibd0fvx3lxte5oruiwzuzbddblbxd0rllcm1vgthltnfhlr3bizm0xmerdemtmm1pioxh0wtlynxd6zdzwcfhvbtfzx25rsvbrckm5q2pwrfzyn1hznhlkujlibl9xthmtrkczcnfumelgvkzibgvqrky5ejdxbliw",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Une légende de la boxe réagit au choc Joshua vs. Fury",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3VvOEFGR3pOY0F3Y0sxMzd4NUdUelFHOWl3S2RSdHZwcG5tM2RuX2RZUGszVEtxeEttQ19JY2NqSWxBUV9PU3EzOVhkdk9DZERXNWFIc0Z4U01XY3ZTOU8wdS1veTU5OG52c3FxX2dxUkw5QTloNG55Q2wtUW5xRlN2bVctWklEc09n?oc=5",
       "source": "La Sueur",
@@ -411,6 +579,18 @@
       "lang": "fr",
       "feed": "Google News (FR)",
       "id": "ar:news.google.com/rss/articles/cbmiiwfbvv95cuxpa3vvoefgr3poy0f3y0sxmzd4nuduelfhowl3s2rsdhzwcg5tm2rux2rzugszvetxeettq19jy2nqswxbuv9pu3ezovhkdk9dzerxnwfic0z4u01xy3ztou8wds1vetu5og52c3fxx2dxukw5qtlong55q2wtuw5xrln2bvctwklec09n",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Kieferbruch? Joshua nach Sieg gegen Fury wohl schwerer verletzt",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdGtadWh6TGNnQzlzclhaY3hmaVgtZWFMLW1rNkJ6eVRHUUZnOTBIc29pYmgtVjM5Z29aQ0V6NTdxS1RZaWcwNkVoc0lnM3h2djRVV09pa3JvT1NidHRzcEtFam1zTmFtb3BnN1phUHFnWDlyTDdabHRFOVE3UzFQd1hHSXZPWlQxMGFhdHQyQjk4N1ZDTlU3M2pheEVsV05WZVE?oc=5",
+      "source": "Kicker",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T14:49:33.000Z",
+      "lang": "de",
+      "feed": "Google News (DE)",
+      "id": "ar:news.google.com/rss/articles/cbmiogfbvv95cuxndgtadwh6tgnnqzlzclhay3hmavgtzwfmlw1rnkj6evrhuuznotbic29pymgtvjm5z29aq0v6ntdxs1rzawcwnkvoc0lnm3h2djrvv09pa3jvt1nidhrzcetfam1ztmftb3bnn1phuhfnwdlytddabhrfove3uzfqd1hhsxzpwlqxmgfhdhqyqjk4n1zdtlu3m2pheevsv05wzve",
       "type": "article",
       "summary": ""
     },
@@ -509,6 +689,18 @@
       "summary": ""
     },
     {
+      "title": "Смотрим большой бокс с участием Цзю и Самедов на телеканале «МАТЧ!» | TV Mag, «Триколор», 2026",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQakVDRG5KWU9vWmQwelJyMHBkSThROXBlUlR6NzQ0ckhxT2ZuVFJXTnJMa1lQODUwcXR6WWRaQ0ZSS0drWEZCUjZmbm9PM2J5ejR4SEJYUmJsdUNRZ0ZlVDNwLVpQYzE1XzBBdHoxeS1wM21SZ1N1WGctWGpJNV8wQTc0TlY?oc=5",
+      "source": "tvmag.ru",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T14:00:41.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmihafbvv95cuxqakvdrg5kwu9vwmqweljymhbksthroxblulr6nzq0ckhxt2zuvfjxtnjma1lqoduwcxr6wwraq0zss0drwezcujzmbm9pm2j5ejr4sejyumjsdunrz0zlvdnwlvpqyze1xzbbdhoxes1wm21sz1n1wgctwgpjnv8wqtc0tly",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "“RETIRE!” Filip Hrgovic On FINISHED Tyson Fury 👀 #filiphrgovic #tysonfury",
       "url": "https://www.youtube.com/shorts/MwMAKL0y5bI",
       "source": "The Stomping Ground",
@@ -563,18 +755,6 @@
       "lang": "fr",
       "feed": "Google News (FR)",
       "id": "ar:news.google.com/rss/articles/cbmihgjbvv95cuxpzk1on01aqlmystjrmlrldl9xexbqadl4cvdwx1dwnezqchfhx2vsy0vxv0dlrtrza1r5dzytexprzjhcv3hxbdlcbzhtulfplxzsafdyrgq2c3r3t0ttdurzyjrfajlrru9itk9xrnrrcwjzt2nutmy5ohm3wvfvadjrykxfn2f6stfucxhkbdk0thi0cei3wun1evk1vfzfx0zume40aznqd2rwakpsxzrzwkj2dthdd2u4uva5t2fonhezb0d1t2cydgzprkpirfazzvjieev3bmjoelhuedhzmmhmatdwwdhtejfrefu0zglidfbty01dogq4t3pmejawnjb3",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Дмитрий Бивол — Каллум Смит: где смотреть бой, на каком канале",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDVlWF85bDloaXFrUTREUDd2bWNXbW1iVThJWTJvSG5FX1dzeDBCdlp5c2pkdWdhd2tGOUx2azVBUzV6UEJxZjhfdWVlblU3ZTc2eHQ4MFpFbnRTRGs0aE5uTzN2Wkhqc2U1LThwVDUxMG0yS1l0YmFTS0R4MHVJWFZObDVDVDJNXzdOdWVoV0JNRDZuckl0eTNudksyTmFYcnc5ejFpdFJfbTE2?oc=5",
-      "source": "https://www.championat.ru/",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T13:46:31.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmirafbvv95cuxordvlwf85bdloaxfrutreudd2bwnxbw1ivthjwtjvsg5fx1dzedbcdlp5c2pkdwdhd2tgoux2azvbuzv6uejxzjhfdwvlblu3ztc2ehq4mfpfbnrtrgs0ae5utzn2wkhqc2u1lthwvduxmg0ys1l0ymfts0r4mhvjwfzobdvdvdjnxzdodwvov0jnrdzuckl0etnudksytmfycnc5ejfpdfjfbte2",
       "type": "article",
       "summary": ""
     },
@@ -669,14 +849,12 @@
       "summary": "Anthony Joshua paid tribute to his late friends after defeating Tyson Fury to become a three-time heavyweight titleholder in Cardiff, Wales."
     },
     {
-      "title": "Boxe. Malgré sa victoire face à Tyson Fury dans la « Bataille d’Angleterre », Anthony Joshua souffre d’une fracture de la mâchoire - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQOG02b1FZVG5nZGNKaEZuck5ENjdudXFYUGlYbTZCMWV4ZHBMbUJ4QmQzN084T2dmMkppRmotR1F4VTVaWGRYd2ZHVFlDMHBXTU9FWjNyZmJqZG02NnNnaGFIWlR6YmE1ZGpMQWRIck5jTXJUM0o4X2FYc0o2Y2Q0VE43OW81aFl6WlhBYjlIUk50UWc5Tm9mV0R1dkN2Z2swLUZibXUxNDhGOXVkQXJBdDFsNW44azM5RFJKU2wxTEhVWFp6WW9Od25fY3N3MHFLWXZBMURXU2N6eldxclAwcGRYTTVjZVJRTlRrMTBfdGhHdE1oaG5zdDgwbGc5Vy1mUHVlOE9CN2FKRnQ2UFhZMlRWQ0VPcDJ2SllCZGFjTGdHMUJL?oc=5",
-      "source": "Google News (FR)",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T13:11:06.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmipajbvv95cuxqog02b1fzvg5nzgnkaezuck5enjdudxfyuglybtzcmwv4zhbmbuj4qmqzn084t2dmmkpprmotr1f4vtvawgryd2zhvfldmhbxtu9fwjnyzmjqzg02nnnnagfiwlr6yme1zgpmqwrick5jtxjum0o4x2fyc0o2y2q0ve43ow81afl6wlhbyjliuk50uwc5tm9mv0r1dkn2z2swluzibxuxndhgoxvkqxjbddfsnw44azm5rfjku2wxtehvwfp6ww9od25fy3n3mhflwxzbmurxu2n6eldxclawcgryttvjzvjrtlrrmtbfdghhde1oag5zddgwbgc5vy1muhvloe9cn2fkrnq2ufhzmlrwq0vpcdj2sllczgfjtgdhmujl",
+      "title": "Germany ace, 26, crashes £200k Lamborghini into lamppost with star 'shaken'",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWp0R2IxMGZ3aUd0N2JnRHJFT3VDYlBhSHZnRklpWWN2Nk1Bd3lWM05FcXdVZEdyZzlYWnFzRTBIMnJxZm14bVJsTFdXYXNUQ0V3bjZFWF9zbUtuRG9KWF9kekdkUlY1UmVSY1ZOWmdkdlB0a1NWWjQwRFA5QU9KdUVaN0FkM0ltdUY3MkdXS05oV1BiN2dYMi1QSWlfWEY4Wm53Xw?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-12T13:10:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmipafbvv95cuxnmwp0r2ixmgz3aud0n2jnrhjft3vdylbhshznrklpwwn2nk1bd3lwm05fcxdvzedyzzlywnfzrtbimnjxzm14bvjstfdxyxnuq0v3bjzfwf9zbuturg9kwf9kekdkuly1umvsy1zowmdkdlb0a1nwwjqwrfa5qu9kduvan0fkm0ltduy3mkdxs05ov1bin2dymi1qswlfwey4wm53xw",
       "type": "article",
       "summary": ""
     },
@@ -830,6 +1008,18 @@
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797076547781176833/Canelo-Alvarez.jpg"
     },
     {
+      "title": "Султан Заурбек официально получил бой за титул с непобежденным соперником",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORndscTNhZm9iMjM1TjJ3UUF5aER3Wkl4VlItd243cXY4RUgwckx2Z0VaY2R2emRsYlFrRVp1SEhGczJVSXVFeXp1d3Nxdy1vdXVIdkUzbFdmR1pCU1NWdE1xMmhGSmVON2duRTdERFU2Qm9md1hHZ095eDRBZmdfTTdJaFNmZE1wVDdkUTUzVHdJUmZhVEZlYnNnTEFFdU0zbGc?oc=5",
+      "source": "Sports.kz",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T12:09:52.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmiogfbvv95cuxorndsctnhzm9imjm1tjj3uuf5aer3wkl4vlitd243cxy4rugwckx2z0vay2r2emrsylfrrvp1sehgczjvsxvfexp1d3nxdy1vdxvidkuzbfdmr1pcu1nwde1xmmhgsmvon2durtderfu2qm9md1hhz095edrbzmdfttdjafnmze1wvddkutuzvhdjumzhvezlynnnteffdu0zbgc",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Boxe vargengrandense se destaca em torneio em Minas",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeHh4eGJLbW1ESlJoMWJXZGdEbks0SmZBamh5NElFTEdKWWZHLWE3OUpUdlFHd2F2MnpKX093OGJKZ2lZQWNVblJLSnh5VVhPcUQ3clRFVENzODdJTm5RcHlXbTVsUm1BQWZ5UFFNRmc4T1VIQVl2N3UyUm5ub3NnY3lqcVZieDYzMXBpTmZiTEJ2bGxsTGc?oc=5",
       "source": "Gazeta de Vargem Grande",
@@ -876,6 +1066,18 @@
       "thumbnail": "https://i.ytimg.com/vi/PXgQCOEFeMI/hqdefault.jpg"
     },
     {
+      "title": "五輪金のジョシュアが勝利 ボクシングのヘビー級対決",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yOXY3aktaQU8xMG15QjRfQW44SGs0b2czbU1JMXFGaDZlblBCb3RrcmZ1aC1TcDl5Y2FWM00xV3ZOOXVINndXZHdBTkFzdjhFRFRuRmg5YUp5bnNpYmpJUlZ3VTRfRDZPN3R0TkdR?oc=5",
+      "source": "朝日新聞",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T12:02:17.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmibkfvx3lxte9yoxy3aktaqu8xmg15qjrfqw44sgs0b2czbu1jmxfgadzlblbcb3rrcmz1ac1tcdl5y2fwm00xv3zooxvinndxzhdbtkfzdjhfrfrurmg5yup5bnnpympjulz3vtrfrdzpn3r0tkdr",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "A 12-round 'clinch-fest'? What can we take away from AJ's win over Fury?",
       "url": "https://www.skysports.com/watch/video/13622928/fury-vs-joshua-fight-week-daily-what-can-we-take-away-from-ajs-win-over-fury",
       "source": "Sky Sports Boxing",
@@ -887,14 +1089,24 @@
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-aj-fury_7431095.jpg?20261212123846"
     },
     {
-      "title": "五輪金のジョシュアが勝利 ボクシングのヘビー級対決",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YcnhKRXpQUEJRdktrNEx4SkxMbVd5X1gyTWFLRHY0Vi1LU0J6ekJGQlVHeUdEZmR2bFVPTFZZRXhabVJMS0dyeEY4M3FoQkNuRjlTSk9TdEV5dUVBY2NZOVJIY09DcmJHbXc?oc=5",
-      "source": "山陽新聞",
+      "title": "EastEnders legend forced to quit panto role after ‘serious family emergency’",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUTdSdTlqSWdFaE5yR2hDYVBEOW1MVVB1cHhRbHp5OVl5WDRWMEpKR0lndjlfQU1XdHM1aWJzWndSQS1sUlBITkxNdGZpb2RLVGhLbThrQ3FhX0xweXVOQlJ1U0JHNFhXMUZSWUNmQktOamVZUFlweDdIbTlHNVl5MXN0cXdUb3Jrd2MyQVpOdmIzS0hKX053X3owalg?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-12T12:01:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbminafbvv95cuxoutdsdtlqswdfae5yr2hdyvbeow1mvvb1chhrbhp5ovl5wdrwmepkr0lndjlfqu1xdhm1awjzwndsqs1sulbitkxndgzpb2rlvghlbthrq3fhx0xwexvoqlj1u0jhnfhxmuzswunmqktoamvzuflweddibtlhnvl5mxn0cxdub3jrd2myqvpodmizs0hkx053x3owalg",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "【ボクシング】渡嘉敷勝男氏「フェザーのタイトルを取るにはふさわしい相手」",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQelJ5cExqdFFiY2IzNGVCMmNwY3JjOHJwX1JuZU5MR3R3UGc1RUc5aXhEbEtfLVRUU25YTUs5dEJWMEdvU2NVSl9pNlJwWTdaVG5vOG9QTndQUXdtREt2aEdsUDJoNGxuUjhaNWV6c3pmWm90dmtmcnB2U2h0ZDVIbDItTkQ3U2ZrdjZNUlFibDZHTUxw?oc=5",
+      "source": "サンスポ",
       "tag": "Fight News",
-      "publishedAt": "2026-12-12T11:57:00.000Z",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
       "lang": "jp",
       "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmiakfvx3lxte1ycnhkrxpquejrdktrnex4skxmbvd5x1gytwflrhy0vi1lu0j6ekjgqlvheudezmr2bfvptfzzrxhabvjms0dyeey4m3foqknurjltsk9tdev5duvby2nzovjiy09dcmjhbxc",
+      "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxqelj5cexqdffiy2izngvcmmnwy3jjohjwx1juzu5mr3r3ugc1ruc5axhebetflvruu25ytus5dejwmedvu2nvsl9pnljwwtdavg5vog9qtndquxdtret2aedsudjongxuujhanwv6c3pmwm90dmtmcnb2u2h0zdvibdittkq3u2zrdjznulfibdzhtuxw",
       "type": "article",
       "summary": ""
     },
@@ -978,18 +1190,6 @@
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797074967397619997/Anthony-Joshua-and-Tyson-Fury.jpg"
     },
     {
-      "title": "Новости бокса в России и мире — 12 декабря",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIcC1JVG5TbzdtSUtZVGdOdDJ1YW54elVZamd1VTMyRTh5bUNhZ0l2VmlpLVFXS21wT1JuWjVJUEFnQ1M4MnNOVzNlM1R0Smttb0xURFZxcUJSVDNvUkNweVNuNzBuTm8xVWNvZWVfbzZZcXZhZmpn?oc=5",
-      "source": "Rusbiathlon",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T11:32:28.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmid0fvx3lxtfbicc1jvg5tbzdtsutzvgdoddj1yw54elvzamd1vtmyrth5bunhz0l2vmlplvfxs21wt1juwjvjuefnq1m4mnnovznlm1r0smttb0xurfzxcujsvdnvuknwevnunzbutm8xvwnvzwvfbzzzcxzhzmpn",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Anthony Joshua vence Tyson Fury e recebe bolsa de US$ 100 milhões no boxe",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVW5tTklBX3FOZ2NGRXJWUVU3ZmNoamlVdy1aTHFTU3FoMFlZSEw4TDZQbzRxb0Y1b1BsamNvT0o1NVJsYktPNTF5SjNqSHl3V1RKbWRoaWZNaXRkZENPdE9aSmtKY2lTM3RfdDQ4cWRFSFd2Q21UT0MxeWZaZ2FaNnl4TXYwZFl1X2d5bWN2WU04QVRPakJuVlJ2ZzVfTEM4Y1Z3VmcxV0ZuOEtkZFE?oc=5",
       "source": "Times Brasil | CNBC",
@@ -1048,18 +1248,6 @@
       "thumbnail": "https://i.ytimg.com/vi/S2Z12uxDcjM/hqdefault.jpg"
     },
     {
-      "title": "Юная спртсменка из Лаишевского района завоевала золото на Первенстве Татарстана по боксу",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaFBiM2EwbjYxVmJqbjV1SVpvR2U3US1NMjYyLWRUTEs4ZS1HczFsVmFvRU5JNjlMWVh2NXJRRmFZczNZSjVNS3VmRFVNOHJVVXltemQya1VVTkpzUVpiNGJwNFlEZ0ZsRFhjTVVGYmlNYUZ0Q2taV2NMSENBdTNua1prdlRxOWlCMFhJS2hxNXJTZVJ4emlGQUxXRzE0ckZJNmY1WFlCWldCRVM4U0tBRkdrU0FFbjBXd01LcmphZXhQdw?oc=5",
-      "source": "Новости Лаишево",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T11:12:35.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmiwgfbvv95cuxnafbim2ewbjyxvmjqbjv1svpvr2u3us1nmjyylwrutes4zs1hczfsvmfvru5jnjlmwvh2nxjrrmfzcznzsjvns3vmrfvnohjvvxltemqya1vvtkpzuvpingjwnflez0zsrfhjtvvgymlnyuz0q2tav2nmsenbdtnua1prdlrxowlcmfhjs2hxnxjtzvj4emlgquxxrze0ckzjnmy1wflcwldcrvm4u0tbrkdru0ffbjbxd01lcmphzxhqdw",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "“TYSON CONSOLED ME!” Ben Davison On IMMEDIATE Fury Reaction After Fight 👀 #bendavison #tysonfury",
       "url": "https://www.youtube.com/shorts/Z6h0_7eQbLo",
       "source": "The Stomping Ground",
@@ -1116,18 +1304,6 @@
       "summary": "Conor McGregor and Oleksandr Usyk embrace after Anthony Joshua's win over Tyson Fury.",
       "videoId": "5swq2ACBDzQ",
       "thumbnail": "https://i.ytimg.com/vi/5swq2ACBDzQ/hqdefault.jpg"
-    },
-    {
-      "title": "Дмитрий Бивол — Каллум Смит: ориентировочное время начала боя — 19:30 мск",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd3BGcjVuN1dYWGx2c0FiaXgzX1hzaDlhSzFoWGNTWjdQSEpFd1lLaWo0bG9fRWN5aWI1Rko1UmkyNWNsV0VtVnBQNkljaDBQV05qcDhKdHhhVk40SFl5OEJOUHdjOWc1SjBFTGlwRmswTlFwQ3R3Q0dpTWxud2NyR3N0Wk8wbjBJbktMV2VXQnpGTm1HVnozV2xNUXhyNVViNktzSlowVW0tdUZCWlY1NHM5ejZ6MzVPT25IXzVqTGI?oc=5",
-      "source": "https://www.championat.ru/",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T11:00:06.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmiwafbvv95cuxpd3bgcjvun1dywgx2c0fiaxgzx1hzadlhszfowgntwjdqsepfd1llawo0bg9frwn5awi1rko1umkynwnsv0vtvnbqnkljadbqv05qcdhkdhhhvk40sfl5oejouhdjowc1sjbftglwrmswtlfwq3r3q0dptwxud2nyr3n0wk8wbjbjbktmv2vxqnpgtm1hvnozv2xnuxhynvvinktzslowvw0tduzcwly1nhm5ejz6mzvpt25ixzvqtgi",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Anthony Joshua besiegt Tyson Fury und ist zum dritten Mal Box-Weltmeister im Schwergewicht",
@@ -1250,18 +1426,6 @@
       "lang": "es",
       "feed": "Google News (ES)",
       "id": "ar:news.google.com/rss/articles/cbmi7gfbvv95cuxpbkk1qkzmejvsbgxcudduoehmr0lmvhdqv1vvzhrynevmahrjz2hjx3dwmurnlwpreellsedocnvcctc0evfnnkhmvulguudsograbecwy0hztejasnrpsljez3qyd1fcyvb6dzbvofu1qm1teurqsg9hnldnv1dtsgftstjiatjovhhkttnmnul2a00zd2lqndq4s1jrcefox1lnc1lhmvpbq3rcv2m4oxn2c0qzz1pkzdhjodvxnthlzfvlrk04vevxvw9uylhatzlkukxyeu9it1rgwupznhlhquu3cfkztwpqym1r",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Прогнозы на бокс: бесплатные прогнозы по боксу на сегодня и завтра",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81SjZiSHFGbUlrTlVTVTIzTUFYTkg3Z2NvUTBvN3lxUHlKZ0xSZXBkX2drUkFUTUpKX3Q1NDFxZGRZeGJsN0pGRV9ES0tvNkJLbG1sYlRKTU1CdVpESGZTVDhReEk?oc=5",
-      "source": "Ставка ТВ",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T10:35:07.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmizefvx3lxte81sjzishfgbulrtlvtvtiztufytkg3z2nvutbvn3lxuhlkz0xszxbkx2drukfutupkx3q1ndfxzgrzegjsn0pgrv9es0tvnkjlbg1sylrktu1cdvpesgztvdhreek",
       "type": "article",
       "summary": ""
     },
@@ -1600,6 +1764,16 @@
       "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/awZGWUnr0JrwPCP1TVd3367ePX8=/0x34:2048x1186/800x0/images/Tyson-Fury-et-Anthony-Joshua-lors-de-leur-combat-a-Cardiff-12-decembre-2026-2400360.jpg"
     },
     {
+      "title": "Man, 24, arrested after stranger ‘tried to abduct girl, 3, walking with mum’ in horrifying ordeal",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13NTVLcDhnSVZ2aXp4U0xDdHA4SlNHWW9pV08xNms5ZmJRdlZXTzR6VGZpaENJZXpLaEM4QmVqLXVfcmRBTnhaMFZQazZBTS0xVnZROU1SQ3hPUVNJalB2R1BpTHROZGhQVmU0T0hySURLbWtNcWc?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-12T09:03:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmidkfvx3lxte13ntvlcdhnsvz2axp4u0xddha4slnhww9pv08xnms5zmjrdlzxtzr6vgzpaenjzxplaem4qmvqlxvfcmrbtnhamfzqazzbts0xvnzrou1sq3hpuvnjalb2r1bpthrozghqvmu0t0hysurlbwtncwc",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "\"IT WASN'T A REAL FIGHT\" - BOB ARUM FUMES AFTER ANTHONY JOSHUA WIN OVER TYSON FURY",
       "url": "https://www.youtube.com/watch?v=CjJtRwjFws8",
       "source": "Pro Boxing Fans",
@@ -1646,6 +1820,18 @@
       "summary": "#BenDavison #AnthonyJoshua #TysonFury The Stomping Ground is a multi-sport network, launched by Charlie Parsons in February 2024.",
       "videoId": "PW07Txff_0c",
       "thumbnail": "https://i.ytimg.com/vi/PW07Txff_0c/hqdefault.jpg"
+    },
+    {
+      "title": "Boxe : Joshua bat Fury au terme d'une \"Bataille d'Angleterre\" sans étincelle",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNR2xyUFVTOHFpdkZGeFh2QmdLZTltS3ByX3M5LXlNcG9ZZlRpcmVSak1IaEVuZFFZOThNVWpsQ3N2N2dNdzY0UkFvY3JtcThqMGZ3dkVBUUIzZzVrWjVralhveTkxWDN2OGktODF3NDBQZzRWT1RkOU5rZ0NNTWJJamc4S2IxNHVrVThKYzNkT2piRUlmSTI0bWhPai1oclF3X0xaWHFkWWpUTlJXWEFQOHFoa0dHd2VubjFWdTVISHE1QzA3MDgxcE1GeFhMOVFna0t6UGNDWGpuQ1o0T1JSS2M2cjFsalB6aU1YWUhBOXB3NjZObmtWV0R0Y1NyTmNi?oc=5",
+      "source": "Bourse Direct",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T08:43:00.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmigajbvv95cuxnr2xyufvtohfpdkzgefh2qmdlztlts3byx3m5lxlncg9zzlrpcmvsak1iaevuzffzothnvwpsq3n2n2dndzy0ukfvy3jtcthqmgz3dkvbuuizzzvrwjvralhvetkxwdn2ogktodf3ndbqzzrwt1rkou5rz0nntwjjamc4s2ixnhvrvthkyznkt2pirulmsti0bwhpai1oclf3x0xawhfkwwputljxwefqohfoa0dhd2vubjfwdtvishe1qza3mdgxce1gefhmovfna0t6ugndwgpuq1o0t1jss2m2cjfsalb6au1ywuhboxb3njzobmtwv0r0y1nytmni",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "Представитель Гассиева: «Уже вступили в переговоры с Джошуа»",
@@ -1731,18 +1917,6 @@
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797048522692261567/Anthony-Joshua-and-Tyson-Fury.jpg"
     },
     {
-      "title": "井上尚弥のフェザー級転向でカシメロにチャンス到来！？母国は懐疑的「将来は明るくない」（東スポWEB）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wRDlTYjJKZ0dFSDFaTmxwbWRzZ2ZpUUdWZ3BBTmVfajNhdlA3MFJKdEV4UkRieGZTY1lmNVZ4OE91X1pEUUxBYXgxWmp4eFZhemhsMzM4R2djR1U5cXhMVXZxTUtWVVhBbmtiemV4a1JlaEZPVFFfVmdsa1dDZUU?oc=5",
-      "source": "Yahoo!ニュース",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T08:25:23.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte1wrdltyjjkz0dfsdfatmxwbwrzz2zpuudwz3bbtmvfajnhdla3mfjkdev4ukriegzty1lmnvz4oe91x1peuuxbyxgxwmp4efzhemhsmzm4r2djr1u5cxhmvxzxtutwvvhbbmtiemv4a1jlaezpvfffvmdsa1ddzuu",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "\"I PAID £2000 FOR THAT - FANS DEMAND THEIR MONEY BACK AFTER TERRIBLE TYSON FURY ANTHONY JOSHUA FIGHT",
       "url": "https://www.youtube.com/watch?v=Nx_W7hpjKVg",
       "source": "Pro Boxing Fans",
@@ -1753,6 +1927,16 @@
       "summary": "We spoke to fans after the terrible Tyson Fury-Anthony Joshua fight to get their view on it.",
       "videoId": "Nx_W7hpjKVg",
       "thumbnail": "https://i.ytimg.com/vi/Nx_W7hpjKVg/hqdefault.jpg"
+    },
+    {
+      "title": "Tyson Fury vs Anthony Joshua punch stats revealed – and they show massive gulf in class",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOME5mbGJMazNLUnRMZE1SN3FhekpZSFhOT1g0T3FVcnVyR3dDM3hNRTBEQ3IyYVptWkpyd1ZrQlB0R0puVEJnMG5UZ1g1QjZOTWxiOEdxbUZVY1lzWUdzbWpPTUMyWkdZNHZSTkgyYkFmSDVtWkFyS25TSzdnUGtfZUdhdXdfLW90?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-12T08:20:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmiiafbvv95cuxome5mbgjmaznlunrmze1sn3fhekpzsfhot1g0t3fvcnvyr3ddm3hnrtbeq3iyyvptwkpyd1zrqlb0r0puvejnmg5uz1g1qjzotwxioedxbuzvy1lzwudzbwpptumywkdznhzstkgyykfmsdvtwkfys25tszdnugtfzudhdxdflw90",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "Boxe : Martin Bakole détruit un triste Deontay Wilder en trois rounds (vidéo)",
@@ -1919,18 +2103,6 @@
       "summary": ""
     },
     {
-      "title": "Boxe. « Le Bataille d’Angleterre » déçoit, Anthony Joshua dompte Tyson Fury au terme d’un triste combat - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOWlBDNkZxNGQ5Tm5RQm5veHd6NzZGaHlyUFNnTGlBUlZ6ZW15MjhSdU5kczFoQzZ2U0hyY2tDYVZ2NlRnZHRlSlJWaHVielZ5QXBISW5XLU9IUWxLUm84TlJXbTdoRE1VR1ZjWUZrdEx2RXFBVGFmZlY2OWJSZW15WmE3VjRxS2VXRTBja0VkT1puNy1LQUhsQ2F1T0RlTTRWbGJmQmpxTUtNeWFoeHNVMDB4U1VSZTNISGlKWHdIc1pDX1V3eUtvV1BoZjNpU2dKOGZBSlNYVS1hLXliaS03OW1ta1ktU1hjR19nUHNMMnZocjVQclFuUG9NYTZqdVVweS02OTFOR0dwbF9nOWkwcmN5RjhKZ0F4ZHRpR3BydDBaekV5MEE?oc=5",
-      "source": "Google News (FR)",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T07:14:02.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmipgjbvv95cuxowlbdnkzxngq5tm5rqm5vehd6nzzgahlyufnntglbulz6zw15mjhsdu5kczfoqzz2u0hyy2tdyvz2nlrnzhrlsljwahvielz5qxbisw5xlu9iuwxlum84tljxbtdore1vr1zjwuzrdex2rxfbvgfmzly2owjszw15wme3vjrxs2vxrtbja0vkt1puny1lquhsq2f1t0rlttrwbgjmqmpxtutnewfoehnvmdb4u1vsztnisglkwhdic1pdx1v3eutvv1bozjnpu2dkogzbslnyvs1hlxlias03ow1ta1ktu1hjr19nuhnmmnzocjvqclfuug9nytzqdvvwes02otfor0dwbf9nowkwcmn5rjhkz0f4zhrpr3byddbaekv5mee",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "EMOTIONAL Anthony Joshua Reacts To Tyson Fury Victory & Reveals CLASH After Final Bell",
       "url": "https://www.youtube.com/watch?v=3791ulxgT2E",
       "source": "The Stomping Ground",
@@ -2069,18 +2241,6 @@
       "thumbnail": "https://i.ytimg.com/vi/_H2bpSPDFsI/hqdefault.jpg"
     },
     {
-      "title": "Joshua vence Fury em luta morna e conquista título da WBA numa noite de boxe decepcionante em Cardiff, com derrotas impactantes de Wilder e Macedo.",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUS1xQVY3bVhNNndMX2xQQTdJck9kV0VsYmZkOTZmX3I0SkNWZ1dkcUZaTmgwZlpLVnVOeWdhUEtYVVZVUUVvVmRGd0JDdFV1MGE0ck52Nm5CR2xBV19FX3Vtdm9KLWEweGtkQWRkYXFpZFpRSUJGNkFHdTRTMURLR0Y2MWs3YTBjNk00RTl3czBRX3FKNkF3Wmp2THVjUmdVSU12RXAyWFkxd1lIbE1zeFF6R2tTbTdweFdZZ3h2S21ySUthMVRwQ2xLVWdwdDN5aDhxVHZNckdUd2hocmFaWTcwakRLZUVMbUx0ck14bjlHWmE4UHExVlV4VHNTdzR2a0c5clNsNA?oc=5",
-      "source": "Repórter Maceió",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T06:05:00.000Z",
-      "lang": "pt",
-      "feed": "Google News (PT)",
-      "id": "ar:news.google.com/rss/articles/cbmihwjbvv95cuxnus1xqvy3bvhnnndmx2xqqtdjck9kv0vsymzkotzmx3i0sknwz1dkcuzatmgwzlplvnvoewdhuetyvvzvuuvvvmrgd0jddfv1mge0ck52nm5cr2xbv19fx3vtdm9klwewegtkqwrkyxfpzfprsujgnkfhdtrtmurlr0y2mws3ytbjnk00rtl3czbrx3fknkf3wmp2thvjumdvsu12rxaywfkxd1libe1zeff6r2ttbtdwefdzz3h2s21ysuthmvrwq2xlvwdwddn5adhxvhznckdud2hocmfawtcwakrlzuvmbux0ck14bjlhwme4uhexvlv4vhntdzr2a0c5clnsna",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "ボクシングで衝撃KO劇「完膚なきまでに…」“体重37kg差対決”で元世界ヘビー級王者撃沈「残酷だ」海外震撼（THE ANSWER）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmTzNHczZLTTZHbHpVd3d6RWlMb3VZcXZoa0gxeGV5QUYtM2x1WXk0WlEtc1VvTW52MktuYWNWWm9Eb3lPeHpCdkREaE9OX3hfdWVITFFueDZuZDFwOTl0ZHBXZFRIRjBEYkRTMFFUMHgyNFZNdUQ0SE01eVdGUUE?oc=5",
       "source": "Yahoo!ニュース",
@@ -2174,24 +2334,24 @@
       "summary": ""
     },
     {
+      "title": "Anthony Joshua vence Tyson Fury em luta de lendas do boxe em Cardiff",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXFZM2wzbnlpOTR0V015NlNfa09IT2NPcC1TcUxLRlNoMWFxcGxEMy1WR2xoQjdqR3VZTHN2a05FSU9vbFFSNnB4T01HNmF2OFVOOXJOLXpLZFZRVzh4MHg1UFVmUXJ1ZnFiX3B1WUw5UFNUVkdzcFJrMDI1UTZHNDVyRk1LSEh4RGE2VmhKa2kxTGxmNnktQ3RvVml2Y0xBNENB0gGoAUFVX3lxTE9jQk9iN3h2QldNZVREMGZ4R3lEWHdBb0lCMHp5MDBSSW00aDhDdl9uMngxNEhoOTdqSEVpRElLQVZKZ2ZzM3RQeXNQQ0kxM3ZiSjh1U2NtVDVYdFJ3LUZGczIxdkhzSlo4cDNKZmR1cjBUVlRndXlNMUlvVlJFay1QWHYtVnBIYmtiU3FWU05BRjdGTUFxZ0g2eENVQTFIUm1aNG5zOGxzRw?oc=5",
+      "source": "Esporte News Mundo",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T05:20:34.000Z",
+      "lang": "pt",
+      "feed": "Google News (PT)",
+      "id": "ar:news.google.com/rss/articles/cbmiowfbvv95cuxolxfzm2wzbnlpotr0v015nlnfa09it2npcc1tcuxlrlnomwfxcgxemy1wr2xoqjdqr3vzthn2a05fsu9vbffsnnb4t01hnmf2ofvooxjolxplzfzrvzh4mhg1ufvmuxj1znfix3b1wuw5ufnuvkdzcfjrmdi1utzhndvyrk1lseh4rge2vmhka2kxtgxmnnktq3rvvml2y0xbnenb0ggoaufvx3lxte9jqk9in3h2qldnzvremgz4r3lewhdbb0lcmhp5mdbssw00adhddl9umngxnehootdqsevprellqvzkz2zzm3rqexnqq0kxm3zisjh1u2ntvdvydfj3luzgczixdkhzslo4cdnkzmr1cjbuvlrndxlnmulvvljfay1qwhytvnbiymtiu3fwu05brjdgtufxz0g2eenvqtfium1ang5zogxzrw",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Fans WALK OUT of Anthony Joshua's win over Tyson Fury early and compare their hug-fest to Strictly",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTG4wUUZ4ZW9vQ3V5Y05lVHdqNGtLUkRQeG5KSnVVWENrLTRMZXJQVTZxcHNLMV9yRG5jSS1zbWFmdldNS0hPOVdaaTFaejl3TmxUUWJPQ0d4Ty0tYzJlLUpVTFpiYklXNW1QZWt4NlNCbUFha1lXbmZWZzFjeHJ0ZzUxbHctcGh2SzZ2cGlkWQ?oc=5",
       "source": "The Sun",
       "tag": "International",
       "publishedAt": "2026-12-12T05:13:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmijwfbvv95cuxptg4wuuz4zw9vq3v5y05lvhdqngtlukrqeg5ksnvvwenrltrmzxjqvtzxchnlmv9yrg5jss1zbwfmdldns0hpovdaatfaejl3tmxuuwjpq0d4ty0tyzjllupvtfpiyklxnw1qzwt4nlncbufha1lxbmzwzzfjehj0zzuxbhctcgh2szz2cglkwq",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Anthony Joshua vence Tyson Fury em luta de lendas do boxe em Cardiff",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ2VDS2FIMzBMWVZPMGxNLUhuc3hlQnRQcGtFTUpUclFsZGN0VjZzX1JBbTktcnh0VnVJQzRhZVNxdE1xSEo2eFU3cjBjMkNZVzlzZG1WQUEyUkEzRW9QSUFNbFotaldhMHBkMTY1YXdEVURGNnZtS0oyMlZBcnhMX2lrNjBvOVRWWHdLWXVWNk5qa2RqeFpjOTBPT3RZY21SOWYwS0dzek9PeHZVOEgwZ1lPQ3BwVDgza1Nfb2NsdTBHTTlyWWI4bFlCdw?oc=5",
-      "source": "Tribuna do Sertão",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T05:08:52.000Z",
-      "lang": "pt",
-      "feed": "Google News (PT)",
-      "id": "ar:news.google.com/rss/articles/cbmiywfbvv95cuxpz2vds2fimzbmwvzpmgxnluhuc3hlqnrqcgtftupuclfszgn0vjzzx1jbbtktcnh0vnvjqzrhzvnxde1xseo2efu3cjbjmknzvzlzzg1wqueyukezrw9qsufnbfotaldhmhbkmty1yxdevurgnnzts0oymlzbcnhmx2lrnjbvovrwwhdlwxvwnk5qa2rqefpjotbpt3rzy21sowyws0dzek9pehzvoegwz1lpq3bwvdgza1nfb2nsdtbhttlywwi4bflcdw",
       "type": "article",
       "summary": ""
     },
@@ -2456,6 +2616,18 @@
       "summary": "🥊 #tysonfury #lukepartridge #anthonyjoshua My music on Rumble https://rumble.com/c/c-7428196 Merch https://hatman-boxing-merch.creator-spring.com/ Patreon h…",
       "videoId": "GqvRe_pqhKU",
       "thumbnail": "https://i.ytimg.com/vi/GqvRe_pqhKU/hqdefault.jpg"
+    },
+    {
+      "title": "Celebra el Club Deportivo Potosino su Torneo Interclubes de Boxeo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckZwcktNRDIyNjlyenZQMXZ3ajdmMWJuRjRKdlo5NHIweXFOUjNxZkJwbGpKZDV3WFBoeFdQME0waVdTczQyMG5kdEptNEpvVlQ2M2tOSWNtU0dmbEZYWl9zMkdtb3RxTmhvZU1qeTQteWhpX2ZUSVNOVlVYMkRQeGUwbFg4cUtoczBTN1QzNjBuSjZJX3N1TDktZjBKNU9keURmSWoyMzFPRTAzdUE?oc=5",
+      "source": "El Heraldo de San Luis Potosí.",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T04:09:47.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmirgfbvv95cuxnckzwcktnrdiynjlyenzqmxz3ajdmmwjurjrkdlo5nhiwexfoujnxzkjwbgpkzdv3wfboefdqme0wavdtczqymg5kdeptnepvvlq2m2toswntu0dmbezywl9zmkdtb3rxtmhvzu1qetqtewhpx2zusvnovlvymkrqeguwbfg4cutoczbtn1qznjbusjzjx3n1tdktzjbknu9keurmswoymzfprtazdue",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "\"REALLY WAS A STINK FEST!\" Fight Night Daily REACT after Anthony Joshua beats Tyson Fury!",
@@ -2741,18 +2913,6 @@
       "summary": ""
     },
     {
-      "title": "【ボクシング】ジョシュアがフューリーとの世紀の「英国対決」制す「今夜は私がより優れたボクサーだった」 歴代２位に並ぶ３度目の世界ヘビー級王座獲得",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAweTdralpkcHQ1Yi03V3lxYUYwazQ4ZE1zYVQ4Vm9QeVIwdzc0MnU2MV90RlJUMHFjZnNJNTJXOVlQR0FoRHJr?oc=5",
-      "source": "スポーツブル",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T03:14:00.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmir0fvx3lxtfawetdralpkchq1yi03v3lxyuywazq4ze1zyvq4vm9qeviwdzc0mnu2mv90rljumhfjznnjntjxovlqr0forhjr",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Anthony Joshua beats Tyson Fury in long-awaited clash: Highlights and results",
       "url": "https://www.badlefthook.com/boxing-results/121059/anthony-joshua-beats-tyson-fury-long-awaited-clash-highlights-netflix-boxing-news-2026",
       "source": "Bad Left Hook",
@@ -2905,7 +3065,7 @@
       "summary": ""
     },
     {
-      "title": "\"Sie buhen Euch aus\": Fury weicht Joshua aus – und verliert - T-Online",
+      "title": "\"Sie buhen Euch aus, um Himmels willen\" - T-Online",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUdaUHQ1RmlYUExFZDVSZEQycjdWNXA0Yzhua2l6LU9BN1ZZU1hyR0w5eS0xRkduOVpESGJKYVJDZHVYd2R6SkVxVlRDdlhkblYxZ3hyUFZTYkFtajI3SnNFOGRXaFM1VnZYTk1PTVZUY0J2RnVGVnhrSFhoN0ZCb283eFE1anhrRG81WDhnOW9vc0ZPajB4RTNBUHRxcmlC?oc=5",
       "source": "Google News (DE)",
       "tag": "Fight News",
@@ -3049,18 +3209,6 @@
       "image": "https://s-cdn.sportbox.ru/images/styles/690_388/fp_fotos/7d/eb/db670c6bed3badcef2a23bc89d80fed16b1ce2c2effe6726147701.jpg"
     },
     {
-      "title": "\"PRETTY POOR!\" talkSPORT REACT as Martin Bakole KOs Deontay Wilder in THREE Rounds!",
-      "url": "https://www.youtube.com/watch?v=EkqkfhLOuQo",
-      "source": "talkSPORT Boxing",
-      "tag": "International",
-      "publishedAt": "2026-12-12T01:51:12.000Z",
-      "id": "yt:EkqkfhLOuQo",
-      "type": "video",
-      "summary": "Sponsored by DAZN, The Global Home of Boxing.",
-      "videoId": "EkqkfhLOuQo",
-      "thumbnail": "https://i.ytimg.com/vi/EkqkfhLOuQo/hqdefault.jpg"
-    },
-    {
       "title": "'Worst I've ever seen' - Boxing fans slam 'abomination' fight on Tyson Fury vs Anthony Joshua undercard",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZENnYUd4OURkeGpJVE1CYlpyclJSWUdkeU1BV3BnZXFyS3pCaHZqUXByMHUwYy0yRVBJMEh5aWtmQ216TjdiclN0eTM2WFRCd1JPU01LSjdDQWZDd016RnVkWEpYWnoyb0F5Si0yRWI5dlVKNTdkZWpxYnNuSDlKMUJnU3BWc1FTVGpySVFHdWhPN01Y?oc=5",
       "source": "The Sun",
@@ -3103,16 +3251,6 @@
       "type": "article",
       "summary": "Bakole may have just sent the former heavyweight champion into retirement with the brutal finish",
       "image": "https://sportshub.cbsistatic.com/i/2026/12/12/ecc098cf-fa3f-45d5-8b42-8d68ba27fa79/deontay-wilder-out-martin-bakole.jpg"
-    },
-    {
-      "title": "Bakole Bludgeons Wilder In Three",
-      "url": "https://fightnews.com/bakole-bludgeons-wilder-in-three/202485",
-      "source": "Fightnews",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T01:32:34.000Z",
-      "id": "ar:fightnews.com/bakole-bludgeons-wilder-in-three/202485",
-      "type": "article",
-      "summary": "By Boxing Bob Newman Former WBC heavyweight champion Deontay Wilder was simply too frail to withstand the monstrous The post Bakole Bludgeons Wilder In Three…"
     },
     {
       "title": "Dana White's tip to take over heavyweight boxing bashed up in first serious fight on Fury vs Joshua undercard",
@@ -3192,18 +3330,6 @@
       "summary": ""
     },
     {
-      "title": "【ボクシング】堤麗斗デビュー7連勝、WBAフェザー級8位のスーパーホープは試合間隔40日のハードスケジュールも問題にせず",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2xFWXZaRVZnWXh3V0ZIUzFSM2ZJUnIwbi1iaWFFSzJlSkVfcXJfRkI3alEwR3ZDQS1GbGh3eDZwTmEyOC1OWWUtNnltaDZsTjJWOFBTYWhac2xkVmhnR2diV1ZQVHRyOXJHZ1BOZlROOG83a1UzSkllQzFYeUJBLXhQMWFaMkhud2dEaVhB?oc=5",
-      "source": "Yahoo!ニュース",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T01:18:21.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmijgfbvv95cuxnd2xfwxzarvznwxh3v0ziuzfsm2zjuniwbi1iawffszjlskvfcxjfrki3alewr3zdqs1gbgh3edzwtmeyoc1owwutnnltadzstjjwofbtywhac2xkvmhnr2div1zqvhryoxjhz1bozlroog83a1uzskllqzfyeujblxhqmwfamkhud2deavhb",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Deontay Wilder knocked out by Martin Bakole! #FuryAJ #Wilder",
       "url": "https://www.youtube.com/shorts/D4bx-57PYmA",
       "source": "Sun Boxing",
@@ -3222,30 +3348,6 @@
       "tag": "International",
       "publishedAt": "2026-12-12T01:15:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmifkfvx3lxte96qmnzd3rpndzxthzsc1dksfpju1atmettwldsrzc3rm1ty0lktxe1rwpemxnxvc10qmw5nzfrx21wrtdtzmrkdnhstnjpuufprwo3wgpodzz1zkvya1hidnffqugwwhzqtdlqcgz1ctjsz1vxzgy3uhpitzzsdw",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "【ボクシング】堤駿斗、WBAスーパーフェザー級最終挑戦者決定戦に判定で辛勝、指名挑戦権を獲得（中日スポーツ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nWGJKMjc1OUpVU0R2ekxSUzB2bWFPby02Y1BpUXBzZ3I1OVNTQXRvY3Nwdzd2Nm1lM1luLUpONUFfdks5T0JGUXYwREJvbXprY0NOYlN2MzdHMkNNdFdwTHFWWktyYXJfOVQ2NmhIUHFQeldtLVNVdmVNcFVaS1U?oc=5",
-      "source": "Yahoo!ニュース",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T01:14:41.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte1nwgjkmjc1oupvu0r2ekxsuzb2bwfpby02y1bpuxbzz3i1ovntqxrvy3nwdzd2nm1lm1luluponuffdks5t0jguxywrejvbxpry0noyln2mzdhmknndfdwthfwwktyyxjfovq2nmhiuhfqeldtlvnvdmvncfvas1u",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "【ボクシング】堤駿斗、WBAスーパーフェザー級最終挑戦者決定戦に判定で辛勝、指名挑戦権を獲得 (中日スポーツ)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUFkUHJSRHZMRm4wN19MY2lCa2l5WHowQjVhNXdWZ0h2a2N1eWhwRU1ueFJsVmRmekxBdFViS2dCOXlnZXVIX2liZEdYNml3VmZ1NEFtNm50RU9iZDNqeE02MU5HclF5elUzWU9zZ1Mta0dxVmhPTURvakticHVLMk5xVFdiOVZnemJwZ3dR?oc=5",
-      "source": "Yahoo!ニュース",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T01:14:41.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmijgfbvv95cuxovufkuhjsrhzmrm4wn19my2lca2l5whowqjvhnxdwz0h2a2n1ewhwru1uefjsvmrmekxbdfvis2dcoxlnzxvix2lizedynml3vmz1neftnm50ru9izdnqee02mu5hclf5eluzwu9zz1mta0dxvmhpturvaktichvlmk5xvfdiovznemjwz3dr",
       "type": "article",
       "summary": ""
     },
@@ -3358,18 +3460,6 @@
       "summary": "Belgian heavyweight Michael Essomba inflicted a shock defeat on highly touted prospect Da’Mazion Vanhouter, winning 77-74 on the Fury-Joshua undercard in…"
     },
     {
-      "title": "Michael Essomba entzaubert US-Top-Talent Da’Mazion Vanhouter!",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXpfM056QXZUSDN0bTctemRJaml6TFNDRm5UUFFSNktROTJjTjJrZjVKLVJmYVN0bUNBYTFpZF9tbXBBUW5vcjVjZV9fZXcxNFNINk1zVFVWNUZVbnlyZlNpejlnbVB6ckN5dU52RFY1Yy1TdUpOVTlxZW0xQy1MdXdVX054Y3pYMHhNOUY3dHY0RHZs?oc=5",
-      "source": "Boxen1.com",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T00:10:45.000Z",
-      "lang": "de",
-      "feed": "Google News (DE)",
-      "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxqlxpfm056qxzusdn0btctemrjaml6tfndrm5uuffsnktrotjjtjjrzjvklvjmyvn0bunbytfpzf9tbxbbuw5vcjvjzv9fzxcxnfnink1zvfvwnuzvbnlyzlnpejlnbvb6ckn5du52rfy1yy1tdupovtlxzw0xqy1mdxdvx054y3pymhhnouy3dhy0rhzs",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "White's US heavyweight hopeful beaten in massive upset on Fury vs Joshua card",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRWtCQ3pSZkg5WldrNWduM3BlMjdPRTJHamNJOHlCWk1yb00wc0tjSEhzRXVNMG5rUURZVEt3ckpLUGtkSU9oS1pYZmJHRDR4WWZ5N1FGY2FKNExzZkJQZ1l6Yl9ibko3SUVYaDVPX2tNLUY3RnpuYzVGR21TZG5hd3RUb091WkJsVVpQaVlaZlR6c2RYRUNJTg?oc=5",
       "source": "talkSPORT",
@@ -3439,18 +3529,6 @@
       "tag": "International",
       "publishedAt": "2026-12-11T23:14:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmikafbvv95cuxnlv9fv0j3bzeznvrmwktosuu4qljindnodljqruqwcflhqxhlbdhrtfv6wux6ejzzz1e1swv4rw92q0tza0q0njdvyuxhdu5hqktavvljbg5futh2ughevlfzr2rhsgxzqzltaufqqjzjdmw2n29ivmf2u2den0h2vgvingvkngt1m1jnd2luohm",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "【ボクシング】堤駿斗、挑戦者決定戦でプロ初の苦戦もパシージャスとの〝元アマチュアエリート対決〟を判定2－1で制す",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zcS1JSVRZamJxQ2JjZ3gwNERlNGlRb0YtUFA3eXVkZHdTWXY4TzBfLVBvNkZuT1I5eGJFOVlxQThKczdMQnc1VEtCa01uanptVWI5aHp6OTI5dzJHeFRUaFBacGYwbXNyc3BPbTY5M2E1aXl6X1E?oc=5",
-      "source": "サンスポ",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-11T23:03:36.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmidkfvx3lxte5zcs1jsvrzamjxq2jjz3gwnerlnglrb0ytufa3exvkzhdtwxy4tzbflvbvnkzut1i5egjfovlxqthkczdmqnc1vetca01uanptvwi5ahp6oti5dzjhefruafbacgywbxnyc3bpbty5m2e1axl6x1e",
       "type": "article",
       "summary": ""
     },
@@ -3696,18 +3774,6 @@
       "type": "article",
       "summary": "Tonight, Tyson Fury competes in the most demanded clash of his career, as he finally collides with British rival Anthony Joshua for the vacant WBA (Super) he…",
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1795772753025658313/tyson-fury-heavyweight-bxer.jpg"
-    },
-    {
-      "title": "Popó perde votação para integrar Hall da Fama do Boxe pela quarta vez e Éder Jofre segue ‘solitário’",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVN2MmIzU01zNnBxcndmcmVlZnZQMDB4WTdOQWtEYVRyak04Vmw0dW0tYUNNMjlVYXVhcy1YYTl1Rnh6QzVXb0RrRW96T3l4SU9DSjBiM01JT0FkLWpzalh2X0xSajhIcEtQZmdZVXFCZ2FYQmd6WUNudGVIWlhBUTJaWF9sbUFTSE9DLXpUNDcxQmJ1QmlzTS1jNm80Zk9INzhGUVZrcEVhcWd0em1mQVFkUG9kWmNfZkJNSURpUUo5WDA?oc=5",
-      "source": "Estadão",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-11T19:25:54.000Z",
-      "lang": "pt",
-      "feed": "Google News (PT)",
-      "id": "ar:news.google.com/rss/articles/cbmiwwfbvv95cuxqlvn2mmizu01znnbxcndmcmvlznzqmdb4wtdoqwteyvryak04vmw0dw0tyunnmjlvyxvhcy1yytl1rnh6qzvxb0rrrw96t3l4su9dsjbim01jt0fklwpzalh2x0xsajhicetqzmdzvxfcz2fyqmd6wunudgviwlhbutjawf9sbuftse9dlxpundcxqmj1qmlzts1jnm80zk9inzhguvzrcevhcwd0em1mqvfkug9kwmnfzkjnsurpuuo5wda",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Tyson Fury's brother wins on undercard in front of nearly empty stadium as blockbuster British boxing night kicks off",
@@ -4071,19 +4137,6 @@
       "id": "ar:news.google.com/rss/articles/cbmiogfbvv95cuxorxlytdblc3a2yux3z0h4ykdiug1qoflisgdlv0hdtllfytveee03nwqtae1um2xhnwx2dhfkmmhunur6ne9trfloci1bytjtbjhtdgruenriy1doxzmyb1b5ymzuqtlrt3z2dvdzn2hda01tbkxycvnfwujnwkpdeejuclvxvkhumm5gt3p2tenmtu45tvjgbnhqy2u2t20ya1e",
       "type": "article",
       "summary": ""
-    },
-    {
-      "title": "В МОК надеются, что World Boxing получит полноценное признание в ближайшее время",
-      "url": "https://news.sportbox.ru/Vidy_sporta/Boks/spbnews_NI2395619_V_MOK_nadejutsa_chto_World_Boxing_poluchit_polnocennoje_priznanije_v_blizhajsheje_vrema",
-      "source": "Sportbox",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-11T15:04:27.000Z",
-      "lang": "ru",
-      "feed": "Sportbox",
-      "id": "ar:news.sportbox.ru/vidy_sporta/boks/spbnews_ni2395619_v_mok_nadejutsa_chto_world_boxing_poluchit_polnocennoje_priznanije_v_blizhajsheje_vrema",
-      "type": "article",
-      "summary": "Международный олимпийский комитет (МОК) рассчитывает, что федерация World Boxing в ближайшее время получит статус полноценного члена организации, сообщил спо…",
-      "image": "https://s-cdn.sportbox.ru/images/styles/690_388/fp_fotos/ed/58/ccabbed05aa5e73705d046c8d23377946b1c13edd1948228849634.jpg"
     },
     {
       "title": "Mauricio Pochettino reveals hour-long chat with Bruno Fernandes as Man Utd star is late for team meeting",
@@ -4742,16 +4795,6 @@
       "id": "ar:www.badlefthook.com/boxing-news/120929/bob-arum-says-dana-white-between-rock-and-hard-place-boxing-news-2026",
       "type": "article",
       "summary": "Top Rank promoter Bob Arum talks with Fight Hub TV on tomorrows Tyson Fury vs Anthony Joshua fight while also touching on the job Zuffa Boxing has done in it…"
-    },
-    {
-      "title": "Tyson Fury snubs Anthony Joshua’s handshake at heated weigh-in",
-      "url": "https://www.boxingscene.com/articles/tyson-fury-snubs-anthony-joshuas-handshake-at-heated-weigh-in",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-10T20:13:58.000Z",
-      "id": "ar:www.boxingscene.com/articles/tyson-fury-snubs-anthony-joshuas-handshake-at-heated-weigh-in",
-      "type": "article",
-      "summary": "Tyson Fury and Anthony Joshua have officially weighed in ahead of their long-awaited heavyweight showdown at Cardiff’s Principality Stadium on Friday night."
     },
     {
       "title": "井上尚弥、来春の次戦で日本男子初５階級制覇狙う WBCフェザー級王者キャリントン戦が基本合意",
@@ -6026,19 +6069,6 @@
       "summary": "Email: Boxingwave3@gmail.com Cashapp: Boxingwave Venmo.com/Boxingwave Instagram: Boxingwave10 X(Twitter): Boxingwave10 #boxingwave #mosesitauma #filiphrgovic…",
       "videoId": "2GdXMrhnM6w",
       "thumbnail": "https://i.ytimg.com/vi/2GdXMrhnM6w/hqdefault.jpg"
-    },
-    {
-      "title": "La championne olympique de boxe Estelle Mossely s'engage dans la campagne présidentielle d'Edouard Philippe",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/la-championne-olympique-de-boxe-estelle-mossely-s-engage-dans-la-campagne-presidentielle-d-edouard-philippe_AV-202611180705.html",
-      "source": "RMC Sport",
-      "tag": "Fight News",
-      "publishedAt": "2026-11-18T15:15:20.000Z",
-      "lang": "fr",
-      "feed": "RMC Sport",
-      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/la-championne-olympique-de-boxe-estelle-mossely-s-engage-dans-la-campagne-presidentielle-d-edouard-philippe_av-202611180705.html",
-      "type": "article",
-      "summary": "Première boxeuse française à avoir remporté un titre olympique, lors des Jeux de Rio en 2016, Estelle Mossely fait partie de l'équipe de campagne d'Édouard P…",
-      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hzw0F7ZfA-bDB3-5g8rwKWWYjdQ=/0x80:2048x1232/800x0/images/Estelle-Mossely-au-Forum-des-Halles-en-preparation-olympique-5-juin-2024-1879379.jpg"
     },
     {
       "title": "Luto en el mundo del boxeo: muere el púgil irlandés Lee Reeves tras estar tres meses en coma",

@@ -2,62 +2,6 @@
  "events": [
   {
    "date": "2026-12-12",
-   "venue": "Yekaterinburg, Russia",
-   "network": "DAZN",
-   "bouts": [
-    {
-     "a": "Dmitry Bivol",
-     "b": "Callum Smith",
-     "rounds": "12 rounds",
-     "detail": "for Bivol's WBA, IBF and WBO light heavyweight titles",
-     "title": true
-    },
-    {
-     "a": "Albert Ramirez",
-     "b": "Sharabutdin Ataev",
-     "rounds": "12 rounds",
-     "detail": "light heavyweights",
-     "title": false
-    },
-    {
-     "a": "Vadim Tukov",
-     "b": "Lucas Bastida",
-     "rounds": "10 rounds",
-     "detail": "middleweights",
-     "title": false
-    },
-    {
-     "a": "Bakhram Murtazaliev",
-     "b": "Johan Gonzalez",
-     "rounds": "10 rounds",
-     "detail": "junior middleweights",
-     "title": false
-    },
-    {
-     "a": "Denis Savitsky",
-     "b": "Keivan Safari",
-     "rounds": "8 rounds",
-     "detail": "light heavyweights",
-     "title": false
-    },
-    {
-     "a": "Almaz Orozbekov",
-     "b": "TBA",
-     "rounds": "6 rounds",
-     "detail": "middleweights",
-     "title": false
-    },
-    {
-     "a": "Ruslan Nikitin",
-     "b": "Dmitry Gulevsky",
-     "rounds": "4 rounds",
-     "detail": "lightweights",
-     "title": false
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
    "venue": "Gold Coast, Australia",
    "network": "DAZN",
    "bouts": [
@@ -568,5 +512,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-12T05:10:27.319Z"
+ "generatedAt": "2026-12-12T19:40:22.984Z"
 }

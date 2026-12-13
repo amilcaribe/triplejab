@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-12T03:55:50.203Z",
+  "generatedAt": "2026-12-13T00:53:33.797Z",
   "items": [
+    {
+      "title": "talkSPORT Fight Night | 12-Dec-26",
+      "url": "https://www.youtube.com/watch?v=TQpwOO7Q6Xk",
+      "source": "talkSPORT Boxing",
+      "tag": "Show",
+      "publishedAt": "2026-12-13T00:09:18.000Z",
+      "id": "yt:TQpwOO7Q6Xk",
+      "type": "video",
+      "summary": "The latest from the world of boxing, including interviews with some of the biggest names in the sport.",
+      "videoId": "TQpwOO7Q6Xk",
+      "thumbnail": "https://i.ytimg.com/vi/TQpwOO7Q6Xk/hqdefault.jpg",
+      "duration": "178:50"
+    },
     {
       "title": "Tyson Fury vs Anthony Joshua LIVE WATCHALONG 🥊Battle of Britain ft Simon Jordan, Riakporhe & More!",
       "url": "https://www.youtube.com/watch?v=0VHdjhLZrWQ",
@@ -360,6 +373,8 @@
     "BnQeBbXfn2o": 212,
     "9B1CekYPBBU": 60,
     "CoPefOKdwoE": 46,
-    "-pk4i5jsApU": 35
+    "-pk4i5jsApU": 35,
+    "TQpwOO7Q6Xk": 10730,
+    "xlgg-DUDhng": 23
   }
 }

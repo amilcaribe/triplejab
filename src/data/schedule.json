@@ -1,69 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-12",
-   "venue": "Gold Coast, Australia",
-   "network": "DAZN",
-   "bouts": [
-    {
-     "a": "Erislandy Lara",
-     "b": "Tim Tszyu",
-     "rounds": "12 rounds",
-     "detail": "for Lara's WBA middleweight title",
-     "title": true
-    },
-    {
-     "a": "Jermell Charlo",
-     "b": "Brock Jarvis",
-     "rounds": "10 rounds",
-     "detail": "middleweights",
-     "title": false
-    },
-    {
-     "a": "Elnur Samedov",
-     "b": "Liam Wilson",
-     "rounds": "12 rounds",
-     "detail": "for Samedov's WBA interim junior lightweight title",
-     "title": false
-    },
-    {
-     "a": "Callum Peters",
-     "b": "Winston Hill",
-     "rounds": "10 rounds",
-     "detail": "middleweights",
-     "title": false
-    },
-    {
-     "a": "Kirra Ruston",
-     "b": "Sanderson Diaz",
-     "rounds": "10 rounds",
-     "detail": "light heavyweights",
-     "title": false
-    },
-    {
-     "a": "Demsey McKean",
-     "b": "Lasher Kurun",
-     "rounds": "10 rounds",
-     "detail": "heavyweights",
-     "title": false
-    },
-    {
-     "a": "Hassan Hamdan",
-     "b": "Riley Allan",
-     "rounds": "8 rounds",
-     "detail": "junior middleweights",
-     "title": false
-    },
-    {
-     "a": "Koen Mazoudier",
-     "b": "Jed Morris",
-     "rounds": "8 rounds",
-     "detail": "super middleweights",
-     "title": false
-    }
-   ]
-  },
-  {
    "date": "2026-12-19",
    "venue": "San Francisco",
    "network": "DAZN",
@@ -470,5 +407,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-13T02:32:48.170Z"
+ "generatedAt": "2026-12-13T06:29:30.947Z"
 }

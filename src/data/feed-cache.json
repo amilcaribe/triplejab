@@ -1,15 +1,63 @@
 {
-  "generatedAt": "2026-12-14T04:30:21.954Z",
+  "generatedAt": "2026-12-14T06:34:26.564Z",
   "items": [
     {
-      "title": "【ボクシング】バムは「井上と戦いたい」と何度も連絡 ガルシア氏は受けなかった理由に「史上最悪のマネジャーだと批判される」",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONDB5NkZHeFVDbUQ3NXJZU2E2V19fNFlpMUJDQktqVzBDV21nMWtCQ2habGUwVTJ3YVdkbk5YOWJmZ3loamNRMm1QTGZGRG5Kc1FMR2hPSFdKU1ktSWw5emhKMWNEeFJ5NHNiNXBEb2ZjaDBPbUlJcGhTWi1BZi1GdWtlYktNRWxxYkVjUmxFY05OamFRa00wY1RqLWFQS19kbDhGR2o2WGo0dTltbzY1Umc4QWsxaW1WampxTg?oc=5",
-      "source": "Sporting News JP",
+      "title": "Dmitry Bivol impone su ley ante Callum Smith",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMllVVDNOdnBTMVpNMHk0ZTh4R1NEeDA2eHpFZE9QMzFBSGItMGJEdmhRdE1OSmFCN001V0xVV3ljX2d6NVJpMHVfOFBVS01LU3gzcERIdVVPVFJvakpWWDItQXI3NWpFMm1IcC04LUVXb042cTAteERCR05ZM2IySG16WHNQdXFXc2pfOUN4bWY3aUZYRFJQaGFJSUM?oc=5",
+      "source": "Diario de Yucatán",
       "tag": "Fight News",
-      "publishedAt": "2026-12-14T04:02:02.000Z",
+      "publishedAt": "2026-12-14T06:30:00.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbminafbvv95cuxomllvvdnodnbtmvpnmhk0zth4r1needa2ehpfze9qmzfbsgitmgjedmhrde1osmfcn001v0xvv3ljx2d6nvjpmhvfofbvs01lu3gzceridvvpvfjvakpwwditqxi3nwpfmm1icc04luvxb042ctateercr05zm2iysg16whnqdxfxc2pfoun4bwy3auzyrfjqagfjsum",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "В Балашове прошел масштабный турнир по боксу",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuV1lNaHR2aEtOY2pKekJOQURpdEREcGJfcUpHX1BHeHNDZVlXNkR1SXF1QW4wSTBQa2VaM2NRX0ZvNzJDQWdLTFhmZ29UQQ?oc=5",
+      "source": "Балашовер",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-14T05:20:00.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmitkfvx3lxtfbuv1lnahr2aetoy2pkekjoqurpderecgjfcuphx1bhehndzvlxnkr1sxf1qw4wstbqa2vam2nrx0zvnzjdqwdltfhmz29uqq",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "В Балаково прошёл IX традиционный турнир по боксу памяти Леонида Бутовского",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSWlWcnZ5d05yemRGM291OER6RGlTS2hhTm1iV0UtZ1JPOFczY1NjZ3hPeDc4cFNpelNIc0VKMnk3MkZ4cVN2TEh6YXNQSDBVbkc5c3I0a2lSa3RHTTBRVzBJc3FQbFRlODV4ZVZCYmdLcmJWZFdZNDFzeXg5VGRDT0xYTVdyNWpTT2RwTXhQdmwwYnpMS0dzNDZBOFlnWWo1bVF5ZE9ZVXM0VEE?oc=5",
+      "source": "Администрация Балаковского муниципального района",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-14T04:58:34.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmiqwfbvv95cuxoswlwcnz5d05yemrgm291oer6rglts2hhtm1iv0utz1jpofczy1njz3hpedc4cfnpelnic0vkmnk3mkz4cvn2teh6yxnqsdbvbkc5c3i0a2lsa3rhttbrvzbjc3fqbfrlodv4zvzcymdlcmjwzfdzndfzexg5vgrdt0xytvdynwptt2rwtxhqdmwwynpms0dzndzboflnwwo1bvf5ze9zvxm0vee",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Канат Оракбаев: Большой бокс начинается с сильного резерва",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON3BXbkxVRjUtZlFUQjFDSXhrZW9XV2pKMm9vUlV5Rk05UUo4eThDNlJYeXVXaHpEdVY2ZlhxS3NxQlRNZzZrTjI1Tld2U3VrZFVETkoza1dla3JXMWlVRDVHU1BqeUlyTEcta2J0ZFhweVpGQTVVdHVac3NhR3oyUjEtc0JEVmhrN0E?oc=5",
+      "source": "Казахстанская правда",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-14T03:59:25.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmiigfbvv95cuxon3bxbkxvrjutzlfuqjfdsxhrzw9xv2pkmm9vulv5rk05uuo4ethdnljyexvxahpedvy2zlhxs3nxqlrnzzzrtji1tld2u3vrzfvetkoza1dla3jxmwlvrdvhu1bqeulytecta2j0zfhwevpgqtvvdhvac3nhr3oyujetc0jevmhrn0e",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "「納得がいかない」バム本人は井上尚弥戦の実現を望んでいたが…敏腕トレーナーが告白した破談の舞台裏「彼は『試合を受ける』と言っていた」（CoCoKARAnext）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JMVBuNVFJRzJFYmdlVW5aR3cxT0N5TlZGSHQ0MzZlcEJiaW9LNE9ncDR0azZfRUlqQ1NxdVNhQ3BHbjFEblU1SzJCekhkMDNWTnMwVGJDWXF6eVZFZHprbWFKY1FxV2xLamtqU2lSLU50b3hreXpSVHQtVURqa2M?oc=5",
+      "source": "Yahoo!ニュース",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-14T03:14:42.000Z",
       "lang": "jp",
       "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmivafbvv95cuxondb5nkzhefvdbuq3nxjzu2e2v19fnflpmujdqktqvzbdv21nmwtcq2habguwvtj3yvdkbk5yowjmz3loamnrmm1qtgzgrg5kc1fmr2hpsfdku1ktsww5emhkmwneefj5nhninxbeb2zjadbpbuljcghtwi1bzi1gdwtlyktnrwxxykvjumxfy05oamfra00wy1rqlwfqs19kbdhgr2o2wgo0dtltbzy1umc4qwsxaw1wampxtg",
+      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte5jmvbunvfjrzjfymdlvw5ar3cxt0n5tlzgshq0mzzlcejiaw9lne9ncdr0azzfrulqq1nxdvnhq3bhbjfeblu1szjcekhkmdnwtnmwvgjdwxf6evzfzhprbwfky1fxv2xlamtqu2lslu50b3hrexpsvhqtvurqa2m",
       "type": "article",
       "summary": ""
     },
@@ -54,7 +102,7 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLVNfUXNSRkFKd3FaamZhWkp4ME04Tm9mMUpSWVRmMjhuUEd5Vm1fY2dSY1kxWGk4allFZGEzY3hEZF9Zdms2VlJiNkNPQ0JmaG5aRlBhcm5nVUR5RkhZWDg1SkVtQmtKRjVKQVRVQ2hqTGlVZ0RxZzQzbWhSTUtHODlIWThpZXJyZFhSRzFOLW9kR3RzakpWNWgydVV1ZVlXNUhxekgtcUJyenNkVDNEMUMwNU5qeEMxUjZvUW1PaGxUbkFHLUpTaFBmc3QtOGtwc0NrV0x3?oc=5",
       "source": "El Sol de México",
       "tag": "Fight News",
-      "publishedAt": "2026-12-14T02:39:52.000Z",
+      "publishedAt": "2026-12-14T02:40:05.000Z",
       "lang": "es",
       "feed": "Google News (ES)",
       "id": "ar:news.google.com/rss/articles/cbmi1gfbvv95cuxplvnfuxnsrkfkd3faamzhwkp4me04tm9mmupswvrmmjhuued5vm1fy2dsy1kxwgk4allfzgezy3hezf9zdms2vljinknpq0jmag5arlbhcm5nvur5rkhzwdg1skvtqmtkrjvkqvrvq2hqtglvz0rxzzqzbwhstuthodliwthpzxjyzfhsrzfolw9kr3rzakpwnwgydvv1zvlxnuhxekgtcujyennkvdnemumwnu5qeemxujzvuw1pagxubkfhluptafbmc3qtogtwc0nrv0x3",
@@ -462,6 +510,16 @@
       "summary": ""
     },
     {
+      "title": "Strictly Come Dancing shock as fan-favourite duo missing out on final is revealed - after Lacey Turner's shock exit",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3Bsc3p5T3YyS0k1ZTY0X2Zmb19XTFl2U2taTlJidlpKMUR0SjNiczJCVUJlQS14aEQ2bzhDSG1KdmRkUGhxYjAwUnNTRGtJS2FzMjdVZ2ZSVC16VXZFUGFjOHBmZHpDVGdPcVhLQjVYaFNVS1FIZW9TTUIybGFqU0ljVjJEVnBaZjhYOVJn?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-13T19:56:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmijgfbvv95cuxor3bsc3p5t3yys0k1zty0x2zmb19xtfl2u2tatljidlpkmur0sjniczjcvujlqs14aeq2bzhdsg1kdmrkughxyjawunntrgtjs2fzmjdvz2zsvc16vxzfugfjohbmzhpdvgdpcvhlqjvyafnvs1fizw9ttuiybgfqu0ljvjjevnbazjhyovjn",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Fans slam Real Madrid for £8.34 ‘cat vomit’ sandwich on sale at Bernabeu",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX1lpNnRjV05vdy10dnk0SXNkaEZIYkpOVzlta2tUSE1PWWVqb1VpNnJ4UC1aYy1URnktbTlxUGdjQkkxSlVPaFJXcGsxaXlvWm8tYmxVSHQtdGQweXlsZTZ3SEtaNXNpUVVoY1hSTFdtMWt4ZkRBdmFiWWM3OHg4ZmFPdWVGZWM?oc=5",
       "source": "The Sun",
@@ -676,6 +734,16 @@
       "summary": ""
     },
     {
+      "title": "Hollyoaks star set to ‘crack America’ with Hollywood career a week after he quit",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjFIdTBKdnplT1U0UEhOYnhOUmRuekNOSncwd1pfLW1QdnVTaWV0T2lyaGl6MldaY3M0RU44dE5xNUhxb3hoLTg5NVZ1eXRET18wZzctVHpTY0FjeDVVSG5GeHNLZXpGVXZKdlhKS0w5WkxMMlRoYXRqbnJLbzlpeUxGdVVsN1p1MzktN1dUMWZNdFYtOUlidFZNVQ?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-13T17:33:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmimwfbvv95cuxozjfidtbkdnplt1u0uehoynhoumrueknosncwd1pflw1qdnvtawv0t2lyagl6mlday3m0ru44de5xnuhxb3holtg5nvz1exret18wzzctvhpty0fjedvvsg5gehnlzxpgvxzkdlhks0w5wkxmmlroyxrqbnjlbzlpeuxgdvvsn1p1mzktn1dumwzndfytoulidfznvq",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Boxe (finales Nouvelle-Aquitaine) : les Maritimes Frango, Crepel et Khadhzikhanov champions régionaux",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbDlHamdveUZtQldLYmVKSnRSa2RWQVV5QmpucHNVRUMzREhEMkxidFkwaWcxTzJNOEdvbDZNSk9hODd2RmN5QzJ1ZmkwY1NWelpRNmh4LXFKYWtENENtX2k1dDZ6MGE5bWZtZ1BST2NLX1RaRkV6OTVKdmF5dmdFTFdyM3JidDdOTWJ2Zk9sZ0dJSHM5cDN2dDJkOGE3MW00NzhYRmpISXBibUJjbFpjcnJYLUFzM0xDS0JjV3VUWXNxRVF3bWUyZkhJTkRvckRYcEFpNllPZXNPN1pK?oc=5",
       "source": "Sud Ouest",
@@ -697,18 +765,6 @@
       "type": "article",
       "summary": "has been offered the chance to prove his Mexican “cojones” and face a significantly bigger world champion at heavyweight.",
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797182927419919123/david-benavidez-weigh-in.jpg"
-    },
-    {
-      "title": "Anthony Joshua não chegou a ir ao hospital após luta contra Tyson Fury, diz fontes",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT2c3bk03Ukc0UUlyUDhRVjVLcWlwNFdWNy1FX2YwTEM5QV9DeEV1LUVEUHZsNFdjdGZQeW0wUzNrSHUzeFVBN3NTblFHQWJpdmNUWDV6LV8td3VzODZtWHhpZ3JCSzhjcF9tWEw3c1NqT3JGWU1UMkxwQ2ZfaW5INlN3NE9FMVhRNndteVdHYm02YUtLeFBaMTFPNzZaOWNrLS03MG5Hc2tzNDNnZG9ZZlZ4cGlHTnNyQ1lwN05xdFo3NlU?oc=5",
-      "source": "bra1.com.br",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-13T17:26:42.000Z",
-      "lang": "pt",
-      "feed": "Google News (PT)",
-      "id": "ar:news.google.com/rss/articles/cbmiwwfbvv95cuxnt2c3bk03ukc0uulyudhrvjvlcwlwnfdwny1fx2ywtem5qv9deev1luveuhzsnfdjdgzqew0wuznrshuzefvbn3ntblfhqwjpdmnuwdv6lv8td3vzodztwhhpz3jcszhjcf9twew3c1nqt3jgwu1umkxwq2zfaw5inln3ne9fmvhrnndtevdhym02yutlefbamtfpnzzaownrls03mg5hc2tzndnnzg9zzlz4cglhtnnyq1lwn05xdfo3nlu",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Bayernkader holt sechs Titel in Leipheim: so lief die Deutsche Meisterschaft im Elite-Boxen",
@@ -766,6 +822,16 @@
       "lang": "es",
       "feed": "Google News (ES)",
       "id": "ar:news.google.com/rss/articles/cbmingfbvv95cuxpczrfczdfmxvlqlv4evrnt3bac0exbxrlugj5mzb3sut2egpzdw9vewvxatd0mljur19fz1a5sfduevdsyvfkvthxcs1yqxptadj4c1zzohbhdjr1a040smsxafvvu3lnn3juykc3akpmbnfqtmtkbmrgme0yx1rorhrct2g1wmljbza4cv9pbzaxqwwyuur4bmtvmtlqz9ibngfbvv95cuxoek1lbkxzwtdmahcxywrxwfhjcgtxt0vealbwde9pdfnysjlnrljtee9snzvzdfi5wglyc1pqb0pmlvvpumm3wm8yqnq1detzy1butxlns1zptkl0uzdic0z6sm42rjradc1gbnhtz1fgctrtajhjcjfrexbkvs1zz3mxrvzfdmtum2n1awpwrnf0cjatwxfiyjfnvg12zw",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Laura Woods gives birth to second baby with Love Island's Adam Collard as they say 'our family is complete'",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcjB0cHlsZUd0dUNxejBXV0Ntbk9TM2habVZjN0xnc0JDU1lzX2V5NkRodWhDRTNNbDlIWXBmeWd6Q0xsYXYwV0ZJVTdpV3ozdG9pRVA2VFBuQVUyZ2xELXBtUjRfbW5GalVjOEliLVlKNHdjOW44Sk85eE91YlUxQW9sVXVYYXJFenM0eDRON0VkM1gzcklnb3lB?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-13T16:53:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxncjb0chlszud0dunxejbxv0ntbk9tm2habvzjn0xnc0jdu1lzx2v5nkrodwhdrtnnbdliwxbmewd6q0xsyxywv0zjvtdpv3ozdg9prva2vfbuqvuyz2xelxbtujrfbw5galvjoelilvlknhdjow44sk85ee91yluxqw9svxvyyxjfenm0edron0vkm1gzcklnb3lb",
       "type": "article",
       "summary": ""
     },
@@ -905,6 +971,16 @@
       "summary": ""
     },
     {
+      "title": "Over 2million with a mental health condition say their treatments aren’t working",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYkVyTlFRZTZEVEtPRVdUTlhDU2JFRnIteGJoRUVoZEg0eEVReWJSeHA1dG5TTkNaWkFsbHNXMDJmNm9GSVlFeXVtd0pvdUxYRzhIaFh6MFVnLWFZZ0JWMzJiMnFUT3VBLVVOaDNnTjlaYXNndjQ1MElVQVVfNmRwYV80WTVmcUtsRzZz?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-13T15:48:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmiiwfbvv95cuxqykvytlfrztzevetprvdutlhdu2jfrnitegjoruvozeg0eevrewjseha1dg5ttknawkfsbhnxmdjmnm9gsvlfexvtd0pvduxyrzhiafh6mfvnlwfzz0jwmzjimnfut3vblvvoadnntjlayxnndjq1melvqvvfnmrwyv80wtvmcutsrzzz",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "【レビュー】ビボルがスミスに大差の判定勝ち、ライトヘビー級統一王座を防衛 | ボクシング",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQXo0MjVweVY2bVVuZW5UcHgzdGItNmNKZkRic2hqMFpDQzIwNTBXeEc0TV9IVXJBYmhLYmxyMXV1bDcteFBfY1B0M3VNek9GcXlUVXRmWlVaeXlYd210TkFzTzQ4WGhyNGdPMy10dFRhVjdMcjdmNnRYNS1JMnBGSFlRa3M4dGdWTEpUSkJsSTZqM2xVYkV4czBWY1BuakRNdGFKVFRiVFM2amttR2xQdE03eUVMd1VXclctZ0RJR2FqYko1S2hLYkxXdVFJOHRlTWljZ2JoMi10Smlic0JxMnJacHM4N3NOWjJZ?oc=5",
       "source": "DAZN",
@@ -938,12 +1014,34 @@
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797174977616432179/Boxing-News_20261213_151609_0000.jpg"
     },
     {
+      "title": "43歳のララがチューに10回逆転KO勝ち、WBA世界ミドル級王座を防衛 | ボクシング",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcjRNMGNMcVpnY0gwV1kxWnFUaVRvRXcwYXdOOFc1LWhKQmVyUkctTGdoQi1TaURWNU4tQ1BwcDRPbmozRUZhQkdYY0JrUHZwX0t4cTlBM25WckNhZXUzQlQ3X1hpSkNnbkdmMUdNd0xSUE1NOURhYmVERmxYLXdBRXBwOWVJYVUxb3Zody1wc3NjNmtTSW5ENUV0eVBwYk0tdFVCeG9CbGZQQkJXZG1vaWpZdVFvSXZDZlRiTG81cUotWDZnOTl2ZGJKNGMzZjUtaWZmTU9KT3p2ekhOVTI0My1yT3NVYktjSnc?oc=5",
+      "source": "DAZN",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-13T15:16:06.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmi6gfbvv95cuxocjrnmgnmcvpny0gwv1kxwnfuavrvrxcwyxdoofc1lwhkqmvyukcttgdoqi1taurwnu4tq1bwcdrpbmozruzhqkdyy0jruhzwx0t4ctlbm25wcknhzxuzqlq3x1hpsknnbkdmmudnd0xsue1nourhymvermxylxdbrxbwowvjyvuxb3zody1wc3njnmttsw5enuv0evbwyk0tdfvceg9cbgzqqkjxzg1vawpzdvfvsxzdzlritg81cuotwdznotl2zgjkngmzzjutawzmtu9kt3p2ekhovti0my1yt3nvyktjsnc",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Jermell Charlo ends three-year layoff with brutal KO to rebound from Canelo loss",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTmxBTjZ3ZWtXUzBkRl80MWlXRjExWm5aMnZ2cXg4bGRKNGNoMHM1YUdGeGFTRDhGelBRWlU4Zzg4Yjc1MFpZa1NIa0Z1VFZMZnZWOUtwZ21ycXJGRUQ5TzAyTk9kbzFaUmhkYVgyWFQ2UjNna3RMT2U2ME1lVGRENnhJSzhWUkJYSDN5RU1NZmlSM2c?oc=5",
       "source": "talkSPORT",
       "tag": "International",
       "publishedAt": "2026-12-13T15:11:46.000Z",
       "id": "ar:news.google.com/rss/articles/cbmikwfbvv95cuxptmxbtjz3zwtxuzbkrl80mwlxrjexwm5amnz2cxg4bgrkngnomhm1yudgegftrdhgelbrwlu4zzg4yjc1mfpza1nia0z1vfzmznzwoutwz21ycxjgruq5tzaytk9kbzfaumhkyvgywfq2ujnna3rmt2u2me1lvgrennhjszhwukjysdn5ru1nzmlsm2c",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Horror injury that forced Lacey Turner to quit Strictly Come Dancing revealed - and star will face further medical tests",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZGpMSk9QeGlzaFlocnlVQ0ZLZm9GVmVLQnBPZGxSYnpJNl9HSmludmVRSVBOWGs3S3dPb18tTldlTldfWXRQejU0SHhHRmFlT3BrV2RvVUJ5MVc2MkMzR0dqMEgwbzU0aU9HeHpIMElhbWZ3REd4dXVvUXBpWnlYdjVvRXBKczhMd2ZnU0s1cEFrUVU?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-13T15:01:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmikwfbvv95cuxpzgpmsk9qeglzaflocnlvq0zlzm9gvmvlqnbpzgxsynpjnl9hsmludmvrsvbowgs3s3dpb18ttldltldfwxrqeju0shhhrmflt3brv2rvvuj5mvc2mkmzr0dqmegwbzu0au9hehpimelhbwz3red4dxvvuxbpwnlydjvvrxbkczhmd2znu0s1cefruvu",
       "type": "article",
       "summary": ""
     },
@@ -1018,6 +1116,16 @@
       "tag": "International",
       "publishedAt": "2026-12-13T14:06:35.000Z",
       "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxtfbiyzhntkjiwwrrulpyylzjzeljevnqznbmofnibvrrohbgcnvssnltbvgwbupazhu3cfjzvlfxr0jhmwhnymq4ntvwn3jvvwj1thcxnwpqtxjfam5ktmpky1c5chbhqwzfdfdbr1c4u0xbv181ze5hsjlzogpythm",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Devestated Ruth seen for 1st time since Eamonn’s death as she arrives at airport",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGZQNFJVUVQ3QjBYWW1BSmpUUmNUcE9UM0JORENERk0xOFplZ3JwYkNLcGVra0VCdTZsSTU4NnQxZjFBSmV4dVZKeDUtZWhGVTAxYnJEdWVTU2VONUtLZk9CS2Q2c1lsSTFFTlptY2czSHBCZ1NlZWFoUjFYZW9YMFdKY1JORXpEbXM5UTRqVGk0dnZxbWNIeURHRms2eEk?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-13T14:06:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbminwfbvv95cuxomgzqnfjvuvq3qjbyww1bsmpuumnuce9um0jorenerk0xofplz3jwyknlcgvra0vcdtzsstu4nnqxzjfbsmv4dvzkedutzwhgvtaxynjedwvtu2vonutlzk9cs2q2c1lsstfftlpty2czshbcz1nlzwfoujfyzw9ymfdky1jorxpebxm5utrqvgk0dnzxbwnieurhrms2eek",
       "type": "article",
       "summary": ""
     },
@@ -1175,6 +1283,18 @@
       "tag": "International",
       "publishedAt": "2026-12-13T12:46:20.000Z",
       "id": "ar:news.google.com/rss/articles/cbmihwfbvv95cuxoq1rcvelosmwwzmpxwep1mnlwy29auxb2a1u3etf5tnfom1lka25zck9wr29uwtlzudm5ruzicvzjmfzooexjbzjptfpid25zwkttefjkahatrtbludlmmxjlqvg2nwz4ew1msgjbr0zim3blr3lyc2hsyvdss3i0efawvmx6bku",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Тима Цзю увезли в больницу после нокаута от Лары",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0tnU3lqaDM0c0FaVExNUmFGQ041Nmc1bDhZcXpyd3hmcTAySW5yQ19RbnVVTFl6VEtna05iMzl5dUREMGp1LXBLUlFzY0QtQ0FpRE1CS2pYcHZ5S3RveDU2ZzBDWG93VkVCWVVfOU84UmJpejNnamJvSTVWWDhvMXRyMklYNVk?oc=5",
+      "source": "vRINGe.com",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-13T12:44:00.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmihwfbvv95cuxpm0tnu3lqadm0c0favexnumfgq041nmc1bdhzcxpyd3hmctaysw5yq19rbnvvtfl6vetna05imzl5duremgp1lxblulfzy0qtq0fpre1cs2pychz5s3rvedu2zzbdwg93vkvcwvvfou84umjpejnnamjvstvwwdhvmxrymklynvk",
       "type": "article",
       "summary": ""
     },
@@ -1505,18 +1625,6 @@
       "summary": ""
     },
     {
-      "title": "『届きましたー！ですが…』",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5xOVBzYXJFZUtIb280RnZpTUttcnVXQ3RjM2JvektlRXRjRXdOck1mYWZZVklwTHR6b0lJ?oc=5",
-      "source": "Howl.Link",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-13T09:33:07.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmio0fvx3lxte5xovbzyxjfzutib280rnzptuttcnvxq3rjm2jvektlrxrjrxdock1mywzzvklwthr6b0lj",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Glazers ‘likely to SELL Man Utd if Mauricio Pochettino can’t turn things around’, say pals",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZXVod1FQQ0JuTzl6Rng5TGxBOXNSU25hTVpjbi11UDVNUF91eTNMTlRyRmNhWEY2NTkzM2Q1R3AxS01MQm1lTnF3RkNUcDZsVlFQYzVocjQ4SnJ0MkctZXhsblNEV1VrZVNGV0xxUFlNQTNMZXpsZk5oQUZ4RUthR2t4cTEyOUdB?oc=5",
       "source": "The Sun",
@@ -1750,6 +1858,18 @@
       "summary": ""
     },
     {
+      "title": "43-летний Лара нокаутировал Тима Цзю и защитил титул WBA",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWFfbDZROHU3NUEwbWV4Q0h3VDZUdUhseFhJbU85eGUtS242OXRYNGRMNG10TTRRWi1MVzdaNUcwSVVjc1ROajdmSVJMeXlmWnV1b29MT3AwdzhtWjhPNVI5UTQ4UFJSWUh1akR3ckQ5UFQ2dktpNzFSY21iU1NncTJhWVNvMnF5YnRsSlEyMk1JOGhaUHZBTXBjeVE?oc=5",
+      "source": "Советский спорт",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-13T06:15:00.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbminafbvv95cuxpqwffbdzrohu3nuewbwv4q0h3vdzuduhsefhjbu85eguts242oxryngrmng10ttrrwi1mvzdanucwsvvjc1roajdmsvjmexlmwnv1b29mt3awdzhtwjhpnvi5utq4ufjswuh1akr3ckq5ufq2dktpnzfsy21iu1nnctjhwvnvmnf5ynrssleymk1joghauhzbtxbjeve",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Тим Цзю снова провалился. Старшего сына Кости брутально нокаутировал 43-летний Лара",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNG1HOW5hcV9FaTZGSmlfREpzek5lZ3VRX0NxNnNqSnhaNmVxTHUyYWNDenpXa29YdERzaGhGb3VrTXNFeU9vRjF0VFBXLTdpVVNoeTY4RFVEdjdOX3pRSWZiT08wOF91WWxoNk5ZMnc2VThMSF9RUmhUaXdZbGh3MWV1dnRrTVlXZTZiRTI2R2wxXzUySWVCRHlsZmRVVHNoY0cyeHJ4WXMyOHZnaF9Ed2JzZ2NNSDNyaXFaSmdWOVk3eXNQVnFMWlo4aWUwS1hVNjdQaG5kV0VfbkFfTG8yWTFoUVJMTVNIcGp3?oc=5",
       "source": "https://www.championat.ru/",
@@ -1888,18 +2008,6 @@
       "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/12/gettyimages-2309440709.jpg?quality=90&strip=all&crop=0%2C10.729112951805%2C100%2C78.54177409639&w=1200"
     },
     {
-      "title": "Эрисланди Лара — Тим Цзю: прямая онлайн-трансляция боя началась",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzZDaTVTOGg5LXp1OVEyTmpwVGFkS3hpZFoyWTdKZjZmdDNNWGZRWXd3aWZ6d3FvWmhrV2YyYnNEaURHUmlXcnRaZHZzMlctdGJBTDZ2OWNSeHFXQWFOTUh5OE92TGg2RWlJLXAyVW56MXk2bmhXdExKRjU2RjdBZkV1ZzAxaGZ3UlZEVXVmOUd3TXFTLTNvb2R5dml3VWpsS2c5SnB6aFVuTWQwQ2dUTWN1Y0RfMGZfMjdIN1N1MlRYcXVMTjBsVFk4MTM?oc=5",
-      "source": "https://www.championat.ru/",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-13T05:00:06.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmizafbvv95cuxnzzzdatvtogg5lxp1oveytmpwvgfks3hpzfoywtdkzjzmddnnwgzrwxd3awz6d3fvwmhrv2yyynneaurhumlxcnrazhzzmlctdgjbtdz2ownsehfxqwfotuh5oe92tgg2rwljlxayvw56mxk2bmhxdexkrju2rjdbzkv1zzaxagz3ulzevxvmoud3txftltnvb2r5dml3vwpss2c5snb6afvutwqwq2dutwn1y0rfmgzfmjdin1n1mlrycxvmtjbsvfk4mtm",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Actualización sobre la próxima pelea de Canelo Álvarez: oponente, sede y fecha",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObmVWYW11V1NPN25EUVFoLW9KTzFReTdaRmJGc3JILUwtZXhkVFFwRjQ3b2hhNWdidUhEMnI2WW5YRUtEc1NmbHI4TkZkTGFmMXdOdThjVHZ5YnZ3cDdkWF9QZEdybWYzWjJ6N05GZENhVzAtdDBEUjRhblVLOEtjek1TUUVQaG1DZkhKLTJsVXdXV0Jvb1lLTGY0Nnc5WUs4bF9JekktdTlxVnNqZ3dRbtIBtgFBVV95cUxPMV9Pdm00OVhvQ3E4QVp6LW9RU2tCNmtvRlJ3ZnhRVmdNWF9DV1BVUERzc0ZULWRKcXZoeWM1cVA3aTE4Mks3aDFYazFSeVZsU3B4TmdNTW9TV2hjQmw0S2NGdFVRSE9lcjZUYTdUTFpLYjc0aXVaNEpXbEwxY2NhbDk5MkVlX1paOU9jT05CMEdMbnRPd1l2NGlxNjRsS2lRdTNqVzRvWGxqc1NMRHBWS0QzbDk4Zw?oc=5",
       "source": "marca usa",
@@ -1944,18 +2052,6 @@
       "summary": ""
     },
     {
-      "title": "Эрисланди Лара – Тим Цзю. Результаты вечера на Голд-Косте",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KQkNCMTFRN2o4X0FsZjhjZ0dsRGdVVnQ3aWxKMFhFTzREVzlJclMtdzZVQTM2NHdMWFFONktpQXZ4enRXR1oyNXJGTk9tREVmcmswYmVDdzMxR0lLREtaWjVnTnlodDZzOVJTWDB0WDFJUVZueWU4Wg?oc=5",
-      "source": "vRINGe.com",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-13T04:24:00.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmieefvx3lxte5kqkncmtfrn2o4x0fszjhjz0dsrgdvvnq3awxkmfhftzrevzljclmtdzzvqtm2nhdmwffonktpqxz4enrxr1oynxjgtk9trevmcmswymvddzmxr0llretawjvntnloddzzovjtwdb0wdfjuvzuewu4wg",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Liam Wilson stops Elnur Samedov, secures junior lightweight title",
       "url": "https://www.boxingscene.com/articles/liam-wilson-stops-elnur-samedov-secures-junior-lightweight-title",
       "source": "BoxingScene",
@@ -1964,18 +2060,6 @@
       "id": "ar:www.boxingscene.com/articles/liam-wilson-stops-elnur-samedov-secures-junior-lightweight-title",
       "type": "article",
       "summary": "Third time lucky for Liam Wilson."
-    },
-    {
-      "title": "Бокс. Дмитрий Бивол победил Каллума Смита и защитил три чемпионских титула - NEWSru.co.il",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jVVhfVm1ZaFJsR25uSVVvaEVZc0JHcDBDdlB2Nkd2Q2FJSDhTbUx3emhYTFhNS2JBWmROYWMxMTlMd3lQTFNvcGZWclpVUVRvR3JNUjQ3Wk5BN1pnZmlLTS1LQ3BRVE3SAW5BVV95cUxNa0xtRnJSNmRGb0E3MnRqLV8tWWdVSUZrWXAtRGRDaVFBQWZ2WDJKMjMtR0VGZWFsam5tLVg5cENkV21sTWdaTUdNV2xFX0QwM2NhVnBLaWR3ZzZGN2ZZSVAwN3ZYdkZLeWNueTFFZw?oc=5",
-      "source": "NEWSru.co.il",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-13T03:44:51.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmiz0fvx3lxte5jvvhfvm1zafjsr25usvvvaevzc0jhcdbddlb2nkd2q2fjsdhtbux3emhytfhns2jbwmroywmxmtlmd3lqtfnvcgzwclpvuvrvr3jnujq3wk5bn1pnzmllts1lq3brve3saw5bvv95cuxna0xtrnjsnmrgb0e3mnrqlv8twwdvsuzrwxatrgrdavfbqwz2wdjkmjmtr0vgzwfsam5tlvg5cenkv21stwdatudnv2xfx0qwm2nhvnblawr3zzzgn2zzsvawn3zydkzlewnuetffzw",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Hebert Conceição nocauteia e defende cinturão latino da WBO com sucesso",
@@ -2046,18 +2130,6 @@
       "summary": "#martinbakole #deontaywilder Like, share, & subscribe.",
       "videoId": "4iA6zipVDgM",
       "thumbnail": "https://i.ytimg.com/vi/4iA6zipVDgM/hqdefault.jpg"
-    },
-    {
-      "title": "Сборная Якутии победила боксеров из Монголии в матчевой встрече памяти Артура Пахомова",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSVBOSFVyblAtZUx2RXlCMWdTWlFzenFGWGFmdW5vRnlIMmNNVnBPbjk2NTRGSlRSRDZ3aXlxYnZMcmZpUjNfZzAwV1VDQThtZXBPX09Fa3VkdWt2dXgxTm92cnJRMFNPZ09sUS1CNE56Y05GMFJuWGM0RDd6YkN3R2ZPcTVHZDY3Umt5RGV4LXctcDNkM05ZRDh4RnoyNHFMWlJBZVg3NHhhbC1F?oc=5",
-      "source": "ЯСИА",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-13T00:22:34.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmirafbvv95cuxpsvbosfvyblatzux2rxlcmwdtwlfzenfgwgfmdw5vrnlimmnnvnbpbjk2ntrgslrsrdz3axlxynzmcmzpujnfzzawv1vdqthtzxbpx09fa3vkdwt2dxgxtm92cnjrmfnpz09sus1cne56y05gmfjuwgm0rdd6ykn3r2zpctvhzdy3umt5rgv4lxctcdnkm05zrdh4rnoynhfmwljbzvg3nhhhbc1f",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "¿Qué sigue en las carreras de Anthony Joshua y Tyson Fury?",
@@ -2140,18 +2212,6 @@
       "lang": "es",
       "feed": "Google News (ES)",
       "id": "ar:news.google.com/rss/articles/cbmi1wfbvv95cuxnuthocustd3czbwrqmwnjnknas0pfc0rowdltbnpgzjqtzlf4t0t5b3lvc1zlyjfrshzjcnl5b2jdlv9vrfnfwdhjwhjtyni0mfffmmlwnzzydjdeuznunupwaulsu1yxm1lwmndmb09fm0fwvldlue5htkhkb1dztk43dtlhajzmcjk3u1fgzwxsamvituxoazrdlxbuceznuflarlnvd3nmadn3sgx1cmhqcnf5mhpkck9fwfrvbexztgtvy0lloxdxsetnstv6m1j0zejhyw",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Dmitry Bivol retuvo sus títulos ante Callum Smith",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHpjdUY4VW1vemE3T1pUY09DM01ZSWdFdS1hci1lVjFIdWZOc1J1OEFHZ2ZqcUt0UVJUM2Z6bjd0NVU5NUk1ZDNGRFBzUFB2Mk5pR1NmWFJGbUdUQlpqVC10bHZfSkpDUzJLUlN4RzFwYWlCUFI2SVhBc2Z1SmxsamtyaHBWSkRzbnV0djJCcDY?oc=5",
-      "source": "Solo Boxeo",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T23:28:54.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmikafbvv95cuxoohpjduy4vw1veme3t1puy09dm01zswdfds1hci1lvjfidwzoc1j1oefhz2zqcut0uvjum2z6bjd0nvu5nuk1zdngrfbzufb2mk5pr1nmwfjgbuduqlpqvc10bhzfskpduzjluln4rzfwywlcufi2svhbc2z1smxsamtyahbwskrzbnv0djjccdy",
       "type": "article",
       "summary": ""
     },
@@ -3849,6 +3909,18 @@
       "tag": "International",
       "publishedAt": "2026-12-12T10:13:15.000Z",
       "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxpnnvxaw1qb0lrse95u0xgrmlosevynxvqejdoytd1cxq5dkjnm3zibjfcn01lmxbmze00aklvoevjv1jpstdmtnd5tuk0r0xawi1wwgfmzhnxmc1yulfzu3v1dlrxcdbtmtjlqxvim3bnoez6vtzgruzanwlunda0uvi1bwzlmezzaucytvcxazjbbw5iblh4t19n",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Joshua x Fury: britânico vence por pontos em Cardiff",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RU1N6WFZUSFJCaUNjcy1JWnBnazQwN0ZnQ1hrU3Q0SXFyc1R1dlFKdmlRb3VXNjAwSS1UVjFpOUNnckVXTHVUMjZkSVc3U0NLMldIVXBTQzUtZVJUWGI0SERJdmVWY1VkeFVsNXJjU2x4VWM?oc=5",
+      "source": "ES Brasil",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T10:01:15.000Z",
+      "lang": "pt",
+      "feed": "Google News (PT)",
+      "id": "ar:news.google.com/rss/articles/cbmic0fvx3lxte1ru1n6wfzusfjcaunjcy1jwnbnazqwn0znq1hru3q0sxfyc1r1dlfkdmlrb3vxnjawss1uvjfpounnckvxthvumjzksvc3u0nlmldivxbtqzutzvjuwgi0serjdmvwy1vkefvsnxjju2x4vwm",
       "type": "article",
       "summary": ""
     },

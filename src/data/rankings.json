@@ -1765,12 +1765,6 @@
       "IBF"
      ],
      "name": "Thanongsak Simsri"
-    },
-    {
-     "bodies": [
-      "WBO"
-     ],
-     "name": "Rene Santiago"
     }
    ],
    "lists": [
@@ -1836,22 +1830,6 @@
       "Raito Kataoka",
       "Shane Gentallan",
       "Masataka Taniguchi"
-     ]
-    },
-    {
-     "body": "WBO",
-     "updated": "10 Nov",
-     "fighters": [
-      "Regie Suganob",
-      "Yuga Ozaki",
-      "Daniel Valladares",
-      "Jesse Espinas",
-      "Erik Badillo",
-      "Masataka Taniguchi",
-      "Arvin Magramo",
-      "Terry Washington",
-      "Azael Villar",
-      "Edwin Cano Hernandez"
      ]
     }
    ]
@@ -1978,5 +1956,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-15T06:04:35.811Z"
+ "generatedAt": "2026-12-15T14:42:56.635Z"
 }

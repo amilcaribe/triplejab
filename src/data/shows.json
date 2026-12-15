@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-14T17:51:59.995Z",
+  "generatedAt": "2026-12-15T20:10:36.711Z",
   "items": [
+    {
+      "title": "\"HUGGING EACH OTHER!\" talkBOXING with Simon Jordan & Lennox Lewis | EP202",
+      "url": "https://www.youtube.com/watch?v=KGjfen7F_ck",
+      "source": "talkSPORT Boxing",
+      "tag": "Show",
+      "publishedAt": "2026-12-15T18:03:54.000Z",
+      "id": "yt:KGjfen7F_ck",
+      "type": "video",
+      "summary": "Simon Jordan, Spencer Oliver and Paul Smith are joined by boxing legend Lennox Lewis for a HUGE episode of talkBOXING...",
+      "videoId": "KGjfen7F_ck",
+      "thumbnail": "https://i.ytimg.com/vi/KGjfen7F_ck/hqdefault.jpg",
+      "duration": "81:55"
+    },
     {
       "title": "“TYSON'S TRAINER HAS FAILED HIM!\" - Tony Bellew EXPLODES on Dana White & SLAMS Fury vs AJ NONSENSE",
       "url": "https://www.youtube.com/watch?v=XgZLyGhollE",
@@ -442,6 +455,8 @@
     "hv31gv_CWTU": 22,
     "vONv0m4_OpY": 26,
     "WJ6TMegKP54": 522,
-    "bpiymokkbag": 8
+    "bpiymokkbag": 8,
+    "KGjfen7F_ck": 4915,
+    "u6eoQAbminc": 21
   }
 }

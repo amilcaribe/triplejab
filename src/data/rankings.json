@@ -1661,22 +1661,6 @@
    ],
    "lists": [
     {
-     "body": "The Ring",
-     "updated": "3 Dec",
-     "fighters": [
-      "Masamichi Yabuki",
-      "Anthony Olascuaga",
-      "Sergio Mendoza",
-      "Ricardo Sandoval",
-      "Abraham Perez",
-      "Miel Fajardo",
-      "Yoali Mosqueda",
-      "Joselito Velazquez",
-      "Arvin Paciones",
-      "Yuberjen Martinez"
-     ]
-    },
-    {
      "body": "WBC",
      "updated": "11 Nov",
      "fighters": [
@@ -1978,5 +1962,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-15T16:17:48.566Z"
+ "generatedAt": "2026-12-15T18:56:45.907Z"
 }

@@ -84,7 +84,8 @@ const REQUIRED = words(BOXING_ONLY_REQUIRED_KEYWORDS);
 const STRONG = words(BOXING_ONLY_STRONG_KEYWORDS);
 const passesBoxingOnly = (i: FeedItem): boolean => {
   if (i.type !== 'article' || i.lang) return true;
-  if (!BOXING_ONLY.some((n) => i.source.toLowerCase().startsWith(n))) return true;
+  const src = i.source.toLowerCase();
+  if (!BOXING_ONLY.some((n) => src === n || src.startsWith(n + ' ('))) return true;
   if (BOXING_ONLY_JUNK_TITLES.some((r) => r.test(i.title))) return false;
   const t = noBoxingDay(i.title);
   if (!REQUIRED.some((r) => r.test(t))) return false;

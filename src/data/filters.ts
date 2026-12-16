@@ -27,10 +27,10 @@ export const BLOCKED_SOURCES = ['Boxing Social', 'Boxing News 24'];
 // feed does not stay on boxing. For these outlets an article is shown ONLY if its headline positively
 // looks like boxing. The exclude-list above is not enough here, because most off-topic headlines
 // ("Chelsea can fix major issue...") contain no excluded word at all.
-// Matched case-insensitively against the source name, from the start (so "talkSPORT (Google News)" counts too).
+// Matched case-insensitively against the source name: exact, or followed by a bracket (so "talkSPORT (Google News)" counts too).
 // "Boxing Day" is ignored when looking for boxing words.
 // ---------------------------------------------------------------------------------------------
-export const BOXING_ONLY_SOURCES = ['talkSPORT'];
+export const BOXING_ONLY_SOURCES = ['talkSPORT', 'The Sun'];
 
 // The headline must contain at least one of these (whole words).
 export const BOXING_ONLY_REQUIRED_KEYWORDS = [
@@ -41,10 +41,12 @@ export const BOXING_ONLY_REQUIRED_KEYWORDS = [
   // promoters and promotions
   'Matchroom', 'Queensberry', 'Frank Warren', 'Eddie Hearn', 'Hearn', 'Riyadh Season', 'Jake Paul',
   // fighters (surnames that rarely mean anything else in a headline)
-  'Fury', 'Joshua', 'Usyk', 'Wilder', 'Canelo', 'Itauma', 'Dubois', 'Bakole', 'Benavidez', 'Lomachenko',
+  // "Fury" alone is also the everyday word ("Fury as fans face tax"), so it only counts in these forms
+  'Tyson Fury', 'Tommy Fury', 'John Fury', 'Paris Fury', 'Gypsy King', 'Fury vs', 'vs Fury', 'Fury v', 'Fury fight', 'AJ',
+  'Joshua', 'Usyk', 'Wilder', 'Canelo', 'Itauma', 'Dubois', 'Bakole', 'Benavidez', 'Lomachenko',
   'Cacace', 'Crawford', 'Inoue', 'Beterbiev', 'Bivol', 'Whyte', 'Chisora', 'Eubank', 'Haney', 'Tszyu', 'Charlo',
   'Khelif', 'Mayweather', 'Pacquiao', 'Tyson', 'Cordina', 'Huni', 'Atang', 'Teofimo', 'Ryan Garcia',
-  'Naseem', 'Lennox Lewis', 'Joe Joyce', 'Nick Ball', 'Callum Smith',
+  'Naseem', 'Lennox Lewis', 'Calzaghe', 'Klitschko', 'Haye', 'Benn', 'Ricky Hatton', 'Mauricio Lara', 'Joe Joyce', 'Nick Ball', 'Callum Smith',
 ];
 
 // If the headline also contains an EXCLUDE keyword (UFC, darts, NFL...), it must contain one of these

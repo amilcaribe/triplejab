@@ -10,7 +10,10 @@ import Parser from 'rss-parser';
 import { decodeHTML } from 'entities';
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { EXCLUDE_KEYWORDS, ALWAYS_KEEP_KEYWORDS, BLOCKED_KEYWORDS, BLOCKED_SOURCES } from '../src/data/filters.ts';
+import {
+  EXCLUDE_KEYWORDS, ALWAYS_KEEP_KEYWORDS, BLOCKED_KEYWORDS, BLOCKED_SOURCES,
+  BOXING_ONLY_SOURCES, BOXING_ONLY_REQUIRED_KEYWORDS, BOXING_ONLY_STRONG_KEYWORDS, BOXING_ONLY_JUNK_TITLES,
+} from '../src/data/filters.ts';
 import type { FeedItem, FeedCache, FeedType } from '../src/data/types.ts';
 import { detectLang } from '../src/data/lang.ts';
 import { leadScore } from '../src/data/featured.ts';
@@ -71,7 +74,23 @@ const EXCLUDE = words(EXCLUDE_KEYWORDS);
 const KEEP = words(ALWAYS_KEEP_KEYWORDS);
 const BLOCKED = words(BLOCKED_KEYWORDS);
 const isBlocked = (i: { title: string; summary?: string }) => BLOCKED.some((r) => r.test(i.title) || r.test(i.summary ?? ''));
-const isBoxing = (title: string) => !EXCLUDE.some((r) => r.test(title)) || KEEP.some((r) => r.test(title));
+// "Boxing Day" is a holiday, not the sport ("Premier League Boxing Day fixtures").
+const noBoxingDay = (s: string) => s.replace(/\bboxing day\b/gi, ' ');
+const isBoxing = (title: string) => !EXCLUDE.some((r) => r.test(title)) || KEEP.some((r) => r.test(noBoxingDay(title)));
+
+// Boxing-only outlets (talkSPORT): the headline must positively look like boxing, not merely avoid excluded words.
+const BOXING_ONLY = BOXING_ONLY_SOURCES.map((n) => n.toLowerCase());
+const REQUIRED = words(BOXING_ONLY_REQUIRED_KEYWORDS);
+const STRONG = words(BOXING_ONLY_STRONG_KEYWORDS);
+const passesBoxingOnly = (i: FeedItem): boolean => {
+  if (i.type !== 'article' || i.lang) return true;
+  if (!BOXING_ONLY.some((n) => i.source.toLowerCase().startsWith(n))) return true;
+  if (BOXING_ONLY_JUNK_TITLES.some((r) => r.test(i.title))) return false;
+  const t = noBoxingDay(i.title);
+  if (!REQUIRED.some((r) => r.test(t))) return false;
+  if (EXCLUDE.some((r) => r.test(t)) && !STRONG.some((r) => r.test(t))) return false;
+  return true;
+};
 
 const pickImage = (it: RawItem): string | undefined => {
   const mg = it.mediaGroup;
@@ -162,7 +181,7 @@ async function fetchSource(src: Source, type: FeedType) {
     .slice(0, PER_FEED);
   let filtered = 0;
   const unblocked = items.filter((i) => !isBlocked(i));
-  const kept = type === 'article' ? unblocked.filter((i) => (isBoxing(i.title) ? true : (filtered++, false))) : unblocked;
+  const kept = type === 'article' ? unblocked.filter((i) => (isBoxing(i.title) && passesBoxingOnly(i) ? true : (filtered++, false))) : unblocked;
   return { kept, filtered };
 }
 
@@ -379,9 +398,13 @@ async function main() {
     }
   });
 
+  // Re-apply the boxing-only rule to everything, including items kept from the old cache when a feed failed
+  // (otherwise a failing talkSPORT feed would keep re-adding off-topic stories saved earlier).
+  const onTopic = all.filter(passesBoxingOnly);
+
   // Language guard: some English feeds mix in other languages (Fightnews posts Spanish stories).
   // Spanish ones move to the /es page; anything else non-English is dropped from the English pages.
-  const guarded = all.flatMap((it): FeedItem[] => {
+  const guarded = onTopic.flatMap((it): FeedItem[] => {
     if (it.type !== 'article' || it.lang) return [it];
     const l = detectLang(it.title);
     return l === 'en' ? [it] : l === 'es' ? [{ ...it, lang: 'es' }] : [];

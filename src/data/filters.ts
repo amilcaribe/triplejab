@@ -20,3 +20,43 @@ export const BLOCKED_KEYWORDS = [
 
 // Sources that are never shown (matched against the source name in sources.json).
 export const BLOCKED_SOURCES = ['Boxing Social', 'Boxing News 24'];
+
+// ---------------------------------------------------------------------------------------------
+// Boxing-only outlets
+// General-sports outlets (talkSPORT) cover football, NFL, darts, racing and more, and their Google News
+// feed does not stay on boxing. For these outlets an article is shown ONLY if its headline positively
+// looks like boxing. The exclude-list above is not enough here, because most off-topic headlines
+// ("Chelsea can fix major issue...") contain no excluded word at all.
+// Matched case-insensitively against the source name, from the start (so "talkSPORT (Google News)" counts too).
+// "Boxing Day" is ignored when looking for boxing words.
+// ---------------------------------------------------------------------------------------------
+export const BOXING_ONLY_SOURCES = ['talkSPORT'];
+
+// The headline must contain at least one of these (whole words).
+export const BOXING_ONLY_REQUIRED_KEYWORDS = [
+  // sport vocabulary
+  'boxing', 'boxer', 'boxers', 'bout', 'KO', 'TKO', 'knockout', 'knocked out', 'heavyweight', 'cruiserweight',
+  'middleweight', 'welterweight', 'sparring', 'ring walk', 'undisputed', 'WBC', 'WBA', 'IBF', 'WBO', 'Ring Magazine',
+  'Ali Act',
+  // promoters and promotions
+  'Matchroom', 'Queensberry', 'Frank Warren', 'Eddie Hearn', 'Hearn', 'Riyadh Season', 'Jake Paul',
+  // fighters (surnames that rarely mean anything else in a headline)
+  'Fury', 'Joshua', 'Usyk', 'Wilder', 'Canelo', 'Itauma', 'Dubois', 'Bakole', 'Benavidez', 'Lomachenko',
+  'Cacace', 'Crawford', 'Inoue', 'Beterbiev', 'Bivol', 'Whyte', 'Chisora', 'Eubank', 'Haney', 'Tszyu', 'Charlo',
+  'Khelif', 'Mayweather', 'Pacquiao', 'Tyson', 'Cordina', 'Huni', 'Atang', 'Teofimo', 'Ryan Garcia',
+  'Naseem', 'Lennox Lewis', 'Joe Joyce', 'Nick Ball', 'Callum Smith',
+];
+
+// If the headline also contains an EXCLUDE keyword (UFC, darts, NFL...), it must contain one of these
+// to survive. A bare "bout" is not enough here: UFC and MMA stories use it too.
+export const BOXING_ONLY_STRONG_KEYWORDS = [
+  'boxing', 'boxer', 'boxers', 'undisputed', 'WBC', 'WBA', 'IBF', 'WBO',
+];
+
+// Index, tag and sitemap pages that Google News sometimes returns instead of articles.
+export const BOXING_ONLY_JUNK_TITLES: RegExp[] = [
+  /\bPage \d+\b/i,
+  /sitemap\.xml/i,
+  /\bAll their articles\b/i,
+  /\bNews, Record\b/i,
+];

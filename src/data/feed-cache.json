@@ -1,29 +1,6 @@
 {
-  "generatedAt": "2026-12-16T15:08:41.975Z",
+  "generatedAt": "2026-12-16T15:09:33.494Z",
   "items": [
-    {
-      "title": "‘It changed my life’: Deontay Wilder says he’s still affected by 2020 Tyson Fury fight",
-      "url": "https://www.badlefthook.com/boxing-news/121231/deontay-wilder-says-hes-still-affected-by-2020-fight-boxing-news-2026",
-      "source": "Bad Left Hook",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-16T15:04:00.000Z",
-      "id": "ar:www.badlefthook.com/boxing-news/121231/deontay-wilder-says-hes-still-affected-by-2020-fight-boxing-news-2026",
-      "type": "article",
-      "summary": "Former heavyweight champion Deontay Wilder took to social media following his latest knockout loss at the hands of Martin Bakole to address the state of his…",
-      "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/12/gettyimages-2309230887.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "title": "Boxeo: El corto producido por Salma Hayek y Canelo Álvarez avanza rumbo al Oscar",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQjFodFZkS0ZYVHpmVHVlMW1UMzIzTHRXWlg1QzFCT0hVeHJNWDZ5bVNpaFhLcFd0cWFsZ05sZ3RDdGsxSHhjeUhodTZOLVZzbFZwcUU5aEd6ak5oMzliZ0QtWDloc2tqREZTTUVSdVo2OC1HVjZmWWVKNlFWaUJia3Q2TXVoemxvVkVUbmdFVEI4eEhVaEd0a09FMVdJcGVrQm0yREl6aVNXNG15MnlBZWVoelk4bXZ0ZE9xLW8tdTlaNzBPdThoOdIBzgFBVV95cUxNaDhGVW4zSUdmbmpnU0g5UUl5UjlOVVFkWUd3RHVERmRZeFJHMzAxSHM2WnJ1ZWtzNkZ3bi1ESUNfWGJpMU01T2ZUcFA5V0daS3dHUVhjRzJPT1lMam9MU25QUnRBd0dNalJvM3M2b19JYVhwNHZWYWZUVkNjQllEazlfTm1xYjRaZ3A1d2N3by14MHFyb1VYbVJUN3huOFFmb1A5dDltNXh3RGJKTGFkSGE0b0R5dXp4SnRvaTRXaHFOQ0gxUUZxb0J3Z3h1dw?oc=5",
-      "source": "Al Bat",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-16T14:57:00.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmiyafbvv95cuxpqjfodfzks0zyvhpmvhvlmw1umzizthrxwlg1qzfct0hvehjnwdz5bvnpafhlcfd0cwfsz05sz3rddgsxshhjeuhodtzolvzzbfzwcuu5aed6ak5omzliz0qtwdloc2tqrezttuvsdvo2oc1hvjzmwwvknlfwaujia3q2txvoemxvvkvubmdfvei4eehvaed0a09fmvdjcgvrqm0yrel6avnxng15mnlbzwvoelk4bxz0ze9xlw8tdtlanzbpdthoodibzgfbvv95cuxnadhgvw4zsudmbmpnu0g5uul5ujlovvfkwud3rhvermrzefjhmzaxshm2wnj1zwtznkz3bi1esunfwgjpmu01t2zucfa5v0das3dhuvhjrzjpt1lmam9mu25qunrbd0dnaljvm3m2b19jyvhwnhzwywzuvknjqlleazlftm1xyjraz3a1d2n3by14mhfyb1vybvjun3huoffmb1a5ddltnxh3rgjktgfksge0b0r5dxp4snrvatrxahfoq0gxuuzxb0j3z3h1dw",
-      "type": "article",
-      "summary": ""
-    },
     {
       "title": "Boxen: „Leide lieber jetzt“ – Ausnahmegenehmigung für deutsches Wunderkind bei WM-Titelkampf",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT1JYaUdBZndjYVZEVDN3OFJvUmN4VnRJZ0c4TlRZbXdCWEh5MHpMZVJ5Zk1XUlZsR0x2UFZ6LWg3QU5ocDZOZ1REWkh2VHFtWmd6Ym9PQ1R4LUZpaFNBMWM5MzUxVWRMSXpucUpnNkNhQlhIb3VXOGRjLXlJbDlPQVJ3a1l0SUxWOGxXc3Q5RnZQaWZRS1Y2WV8wX1VuYm9BdE1KcGpPZzBzcElPemdYZFRVXzhwX25DNlk1X3FiM21tZm1Ca3pibnRYZjRnM3V6ZG9pV1RNb1F3aE1tN29VOWk1RzQ3QXRPRDRrV3R3?oc=5",
@@ -33,6 +10,18 @@
       "lang": "de",
       "feed": "Google News (DE)",
       "id": "ar:news.google.com/rss/articles/cbmi7gfbvv95cuxnt1jyaudbzndjyvzevdn3ofjvumn4vnrjz0c4tlrzbxdcweh5mhpmzvj5zk1xulzsr0x2ufz6lwg3qu5ocdzoz1rewkh2vhftwmd6ym9pq1r4luzpafnbmwm5mzuxvwrmsxpucupnnknhqlhib3vxogrjlxljbdlpqvj3a1l0suxwogxxc3q5rnzqawzrs1y2wv8wx1vuym9bde1kcgppzzbzcelpemdyzfrvxzhwx25dnlk1x3fim21tzm1ca3pibnryzjrnm3v6zg9pv1rnb1f3ae1tn29vowk1rzq3qxrprdrrv3r3",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "“Sangre de Campeones” cerrará el año boxístico en Puebla",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd3lMVjd0a0tNWVlJMVQtSl9Jd2NtVW9xQjhNUVJ4bjJpa0RXbGw2RzNId1lpRTB0Y1RLWWhyWjB2RWNaMWswa1BHdzZEanRDVmZ4WlBQZHBRZmx3X1g3eTBEdHd6eHZMNjhnUGU3dV95SFA4Z2VoUk5OeXJjVzRrWDdQTm1Zcld6Wkp1bjBBN08tNGUzMF80ckRodEdMMDZoT3Vfdg?oc=5",
+      "source": "Grada Puebla",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-16T14:51:00.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmipafbvv95cuxqd3lmvjd0a0tnwvljmvqtsl9jd2ntvw9xqjhnuvj4bjjpa0rxbgw2rznid1lprtb0y1rlwwhywjb2rwnamwswa1bhdzzeanrdvmz4wlbqzhbrzmx3x1g3etbedhd6ehzmnjhnugu3dv95sfa4z2vouk5oexjjvzrrwddqtm1zcld6wkp1bjbbn08tnguzmf80ckrodedmmdzot3vfdg",
       "type": "article",
       "summary": ""
     },
@@ -105,16 +94,6 @@
       "thumbnail": "https://i.ytimg.com/vi/5g_Nwdx5LPo/hqdefault.jpg"
     },
     {
-      "title": "EFL club reach takeover agreement with consortium that could end owner's controversial reign",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3FQRURXaEF6VzZySy1lNm55Z0Zpd0xUSVBTMVhLRHVMZ0FqejFnMFc3VV96Mll2SjlsS3R4RHh6c0VfdXVLRWFYdUUyMkJ6a3JEOU03RUJnaWhOaGFlV3hxM1FBYURaa0tjYWY1VlF2S3g3NFpVN1djVV9qdDNjYmRoSkJRQUo5UnpVNzhUdk45RGVmNF9xZ3l2T20?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-16T14:09:07.000Z",
-      "id": "ar:news.google.com/rss/articles/cbminafbvv95cuxnz3fqrurxaef6vzzysy1lnm55z0zpd0xusvbtmvhlrhvmz0fqejfnmfc3vv96mll2sjlss3r4rhh6c0vfdxvlrwfyduuymkj6a3jeou03rujnawhoagflv3hxm1fbyuraa0tjywy1vlf2s3g3nfpvn1djvv9qddnjymroskjrquo5unpvnzhudk45rgvmnf9xz3l2t20",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Brugada reconoce talento del boxeo capitalino",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMnFOQzBPQ1dHS0V0OEFIbFV0MnpHWDI5Yk12X1A1QzhPWGk1SnZ6MjVpY2VGUTlFOUZtcXFKRGpBaEZCR2lwSGxqcXRFSGZzZXl3UHZrMW1tWVNDT2pOa0hrN1JSbVhKakptenlfRlp3OEhBOGxaczdDb1p1UG1ISE9LNWNGTFU?oc=5",
       "source": "La Querella Digital",
@@ -138,29 +117,6 @@
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797429103361706267/Boxing-News_20261216_135119_0000.jpg"
     },
     {
-      "title": "\"Parodie grotesque\", \"démonstration sonore\"... La première victoire pro d'Imane Khelif suscite des réactions contrastées",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/parodie-grotesque-demonstration-sonore-la-premiere-victoire-pro-d-imane-khelif-suscite-des-reactions-contrastees_AV-202612160486.html",
-      "source": "RMC Sport",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-16T13:45:21.000Z",
-      "lang": "fr",
-      "feed": "RMC Sport",
-      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/parodie-grotesque-demonstration-sonore-la-premiere-victoire-pro-d-imane-khelif-suscite-des-reactions-contrastees_av-202612160486.html",
-      "type": "article",
-      "summary": "De retour sur un ring deux ans après les JO de Paris, Imane Khelif a remporté son premier combat professionnel contre la Française Elsa Hemat ce mardi à Paris.",
-      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/au5BWtFOdEGf7iXojKpGBaWuc4A=/0x0:2048x1152/800x0/images/L-Algerienne-Imane-Khelif-celebre-sa-premiere-victoire-chez-les-professionnelles-contre-la-Francaise-Elsa-Hemat-le-15-decembre-2026-2402672.jpg"
-    },
-    {
-      "title": "EFL club adjust design on new £100m stadium mid-construction ahead of exit from 119-year home",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWlod0VGa012cHRIaXBETDdjZHRQdk9uR19IaXpKdGlXLW1FSndyUUk2NFk5M2Jzekc0Z01zSndjU0FXMllIc21oWjVzTTI2cngxRG9mM0E1eGxWSjhzbktIbWg0dVBPb0tWX2dfNGdpSXJieUNOTUQwTmtjUFB5ZTI1bm0zMjFySzhFa0ZB?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-16T13:37:43.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmijgfbvv95cuxntwlod0vga012chriaxbetddjzhrqdk9ur19iaxpkdglxlw1fsndyuuk2nfk5m2jzekc0z01zsndju0fxmllic21owjvztti2cngxrg9mm0e1egxwsjhzbktibwg0dvbpb0twx2dfngdpsxjieunotuqwtmtjufb5zti1bm0zmjfyszhfa0zb",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Inside UK's festive swingers events… from 12 orgy rooms to secret Santas",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVjQ1QVRpR0hWRlU4OTN4M2xScVcyMlJhMEY3R0pTeVVLVGItZ0ZNQ3hXd2JxUURvZEx4b2Y2OVRJeWhQdlJWLWZubVJFME1KaDR4cExraENVMXp6c3B2Y2NwcGlzZkpYSnBGU3pzdEFvUlhYakpMZ0F1UUZ4Sm5DVDRB?oc=5",
       "source": "The Sun",
@@ -171,37 +127,12 @@
       "summary": ""
     },
     {
-      "title": "\"C'est l'Algérie, c'est tout\": Imane Khelif portée par ses supporters pour son premier combat pro",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/c-est-l-algerie-c-est-tout-imane-khelif-portee-par-ses-supporters-pour-son-premier-combat-pro_AV-202612160481.html",
-      "source": "RMC Sport",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-16T13:30:49.000Z",
-      "lang": "fr",
-      "feed": "RMC Sport",
-      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/c-est-l-algerie-c-est-tout-imane-khelif-portee-par-ses-supporters-pour-son-premier-combat-pro_av-202612160481.html",
-      "type": "article",
-      "summary": "Débuts réussis. Victorieuse de son premier combat en professionnel - arrêté avant la limite - la championne olympique Imane Khelif a soigné son retour, après…",
-      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/HoYgwHNbA02c0XnloFAxkPZN1ng=/0x187:2048x1339/800x0/images/L-Algerienne-Imane-Khelif-lors-de-ses-debuts-dans-la-boxe-pro-le-15-decembre-2026-2402694.jpg"
-    },
-    {
       "title": "Newcastle plan to leave St James’ Park for massive new £1.3billion stadium",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQjAtNU9HLU9QR2Rwak9IVjNLcjRfVVdiQzByM0VfdUVJUHRyY1gzbVdDOG1aTERoM3BZeDR0ZE1KQl9zaGhIT09veFNIYnFjdjRjOW5saGRxczVkOFJialBlTG1sVGYwVWh4N3VmVWRUcGt1bE00RjV0VG9RWWRfQWtGVDhNc1A2R2c?oc=5",
       "source": "The Sun",
       "tag": "International",
       "publishedAt": "2026-12-16T13:29:50.000Z",
       "id": "ar:news.google.com/rss/articles/cbmiigfbvv95cuxpqjatnu9hlu9qr2rwak9ivjnlcjrfvvdiqzbym0vfduvjuhryy1gzbvddog1aterom3bzedr0ze1kql9zaghit09vefniynfjdjrjow5sagrxczvkofjialbltg1svgywvwh4n3vmvwrucgt1be00rjv0vg9rwwrfqwtgvdhnc1a2r2c",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Imane Khelif debutó con el pie derecho en el boxeo profesional",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHFEdWNxbFR6QWNUc2Q5d2l4c0t3WkYtR29LMTdmN2tYUWtVRm9SNnpVSjRxY1Y4QnM4Zlk2ZHcwLWswTFJSYm9ZQm9RNlFlRlVpa2tpTmpuQkd0Z3AxZ3ZZOHNldWRJd01TaGJxaDJ4UlZ2bnBKYWhFbHFTN0o3cFowRGZVcDk1WUhMOENMQ0hFM20wZ0dTcndVak0yMmt4UHdwQlV0NHEzdw?oc=5",
-      "source": "UNANIMO Deportes",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-16T13:25:43.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmiqgfbvv95cuxpahfedwnxbfr6qwnuc2q5d2l4c0t3wkytr29lmtdmn2tyuwtvrm9snnpvsjrxy1y4qnm4zlk2zhcwlwswtfjsym9zqm9rnlflrlvpa2tptmpuqkd0z3axz3zzohnldwrjd01tagjxadj4ulz2bnbkywhfbhftn0o3cfowrgzvcdk1wuhmoenmq0hfm20wz0dtcndvak0ymmt4uhdwqlv0nhezdw",
       "type": "article",
       "summary": ""
     },
@@ -216,6 +147,18 @@
       "summary": "Anthony Joshua has swapped the boxing ring for some Christmas cheer after visiting sick children at Watford General Hospital, just days after his huge victor…",
       "videoId": "rdmBuHoSs_I",
       "thumbnail": "https://i.ytimg.com/vi/rdmBuHoSs_I/hqdefault.jpg"
+    },
+    {
+      "title": "UFC y Zuffa Boxing organizarán sus primeros eventos en Kazajistán",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkdvcW1UejF6djJycFlhYk5QRFF5Mi1CUzNlcE5SeUUxM0s1UFNsRG5Ic1BPMVQ0dmdiZ3dCa21xVnRoaVIybWRXLXJVbjdLcURKdDNxS2RyS3NnWlBTb0ZpUkFaVm5OVTBwSFVjV09jUTJZQjI5aHo4YjRnU0lXSlY3Nk1YZElTeFFaZlhYMVM5cFRzcjIwX2ROODhPcjVrNHExcDNn?oc=5",
+      "source": "Solo Boxeo",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-16T13:24:16.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmipgfbvv95cuxpskdvcw1uejf6djjycflhyk5qrff5mi1cuznlce5seuuxm0s1ufnsrg5ic1bpmvq0dmdiz3dca21xvnroaviybwrxlxjvbjdlcurkddnxs2rys3nnwlbtb0zpukfavm5ovtbwsfvjv09jutjzqji5aho4yjrnu0lxsly3nk1yzelteffazlhymvm5cfrzcjiwx2roodhpcjvrnhexcdnn",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "Infos und Spenden direkt im Geschäft",
@@ -252,34 +195,12 @@
       "summary": "Five losses in eight fights and calls to quit are growing, but the Bronze Bomber says he is a warrior."
     },
     {
-      "title": "Spotlight News | Latest Headlines & Updates | Page 31",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ybTFqZDhJeWo0T3kwSkVYOU15blBoUVN1NDFQZ0pNQ2w5MDkxTFFLWjFGRnc1SXFNVUhNUmpGNjdCZ0ZlYjRwUWoyMzU4Z3N5NzlKRlVGNGxpQQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-16T13:12:32.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiwkfvx3lxte0ybtfqzdhjewo0t3kwskvyou15blbouvn1ndfqz0pnq2w5mdkxtfflwjfgrnc1sxfnvuhnumpgnjdcz0zlyjrwuwoymzu4z3n5nzlkrlvgngxpqq",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Deontay Wilder’s bizarre dressing room was ‘like a cult’ before Martin Bakole KO",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdUsxU2F0Q2VYLS1rZ2RJV0NvQldHX0I5U0ExY2xMVjVOWlFqLW9xNk1zVWdIOWY4Wm9iVHdMUXdlN1MzcFBkUTNRVXVQeHlRNVlfRFBGMlFBM2JlYWlULXlSTE5kUUpwSURlZXY4enVhQ3hUdHFnT1ltVmZlUEFhSVlZbFBYX2NBdS1HQW9DR09BRGNZSEIw?oc=5",
       "source": "talkSPORT",
       "tag": "International",
       "publishedAt": "2026-12-16T13:09:03.000Z",
       "id": "ar:news.google.com/rss/articles/cbmilwfbvv95cuxodusxu2f0q2vyls1rz2rjv0nvqldhx0i5u0exy2xmvjvowlfqlw9xnk1zvwdiowy4wm9ivhdmuxdln1mzcfbkutnrvxvqehlrnvlfrfbgmlfbm2jlywlulxlste5kuupwsurlzxy4envhq3hudhfnt1ltvmzluefhsvlzbfbyx2nbds1hqw9dr09brgnzseiw",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "【ボクシング】那須川天心「それでも、俺はやる」",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0xkelRGMFpyV3VoQWxRZlZTSk9kOE8wWkxIVTlRSXVyRGpNT3MwYTBOaTFjQXJybDhZVExKTHZJVDlacjExYmE2X3R3YllJQUNEclN1REFGazhseUk1U3RKWmgtR3V4dHBXZG1kU3ltdzN1MnJtS2lTWmNDVjJSWE9FLU1EYU9XUUhsTTZLaUNoZU5F?oc=5",
-      "source": "サンスポ",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-16T13:07:33.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxpm0xkelrgmfpyv3voqwxrzlztsk9koe8wwkxivtlrsxvyrgpnt3mwytboatfjqxjybdhzvexkthzjvdlacjexyme2x3r3ylljqunecln1refgazhseuk1u3rkwmgtr3v4dhbxzg1ku3ltdzn1mnjts2ltwmndvjjswe9flu1eyu9xuuhsttzlaunozu5f",
       "type": "article",
       "summary": ""
     },
@@ -297,13 +218,13 @@
     },
     {
       "title": "【ボクシング】堤聖也「あまりに格好いい」",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sLXY0OHBRTTBRMTJUMEhHZGlLQ3hXbFVvTHhFUXRWM0Q0X2pOOWRsNDdzRlNQRmJLVmJvZ1FWRGlVYmxKajB6Q2VDcTJTTnV3ZkgzZmNEMWVjUXlPeEh2cjZBQmZ6US1QcENqdEZZamMyYmtaakE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQUlfbEREREZIMXlqN3pPd3pVdVJyWTFaY3dlckdVczBNcUdmcU1WQnZ2MzhLck1xZzAyWUh2VTJEWWtWSV9vWTEyRDBBTUFlMDV1XzdvaGd3c09VekJPUzRpdExpR0RCVENGTzd6TGh1NUM1TkstRktBcDJvaXdjdnpiVFI2YzVzVXNpbFBOYnFqNnhz?oc=5",
       "source": "サンスポ",
       "tag": "Fight News",
       "publishedAt": "2026-12-16T13:00:44.000Z",
       "lang": "jp",
       "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmidkfvx3lxte9slxy0ohbrttbrmtjumehhzgllq3hxbfvvthhfuxrwm0q0x2poowrsnddzrlnqrmjlvmjvz1fwrglvymxkajb6q2vdctjttnv3zkgzzmnemwvjuxlpeeh2cjzbqmz6us1qcenqdezzammyymtaake",
+      "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxnqulfbererezimxlqn3ppd3pvdvjywtfay3dlckdvczbncudmcu1wqnz2mzhlck1xzzaywuh2vtjewwtwsv9vwteyrdbbtuflmdv1xzdvagd3c09vekjpuzrpdexpr0rcvengtzd6tgh1num1tkstrktbcdjvaxdjdnpivfi2yzvzvxnpbfboynfqnnhz",
       "type": "article",
       "summary": ""
     },
@@ -318,16 +239,6 @@
       "summary": "Journalist Gareth A Davies reflects on Anthony Joshua's win over Tyson Fury, what's next for both and more.",
       "videoId": "gl2gsczDdcE",
       "thumbnail": "https://i.ytimg.com/vi/gl2gsczDdcE/hqdefault.jpg"
-    },
-    {
-      "title": "Chelsea can fix major issue by signing 94-cap England international",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRVdVcnB1MFdnWUhrYTk5RXBzSHRZV2FuUnY2MTM2Mm03X093ekFzbDNUYmQyMUpIdnktbllINWNpU3ZoZnc5M2JVTG9xeUdublJTQlpXZEZNVjJ2VnhTa3JwYWRwbHZ4YkRmNEo5b1JwNnNYVHpHMGNoYVVLLU1MUlg0aWhja2c?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmihwfbvv95cuxprvdvcnb1mfdnwuhrytk5rxbzshrzv2fuuny2mtm2mm03x093ekfzbdnuymqymupidnktbllinwnpu3zoznc5m2jvtg9xeudubljtqlpxzeznvjj2vnhta3jwywrwbhz4ykrmneo5b1jwnnnyvhphmgnoyvvllu1mulg0awhja2c",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Imane Khelif Wins Her Pro Debut",
@@ -402,16 +313,6 @@
       "summary": "Unbeaten legend Joe Calzaghe says Fury vs Joshua was a poor advert for boxing and explains why he turned down a career high payday to return."
     },
     {
-      "title": "Bruno Guimaraes is not Arsenal’s top dog, he could be over-compensating",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY2RXYjJoY2N5NlRzejRrWG5NdDdnTHY1b3h6aW9RbmpyWWtfYW9HMzdjVzJVeExmaXhiSUxWSXE2d0lvRWVIeFcxOWpLSmRLXzM5bXZra2lHa3FENHBmZ1ZlM1djYXQta1dCVDRONDZtMkhkaDVIWUN3Mm1EM1lPX2d3?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-16T12:22:20.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiggfbvv95cuxny2rxyjjoy2n5nlrzejrrwg5ndddnthy1b3h6aw9rbmpywwtfyw9hmzdjvzjveexmaxhisuxwsxe2d0lvrwviefcxowplsmrlxzm5bxzra2lha3fenhbmz1zlm1djyxqta1dcvdrondztmkhkadviwun3mm1em1lpx2d3",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "'It was like a cult': Inside Deontay Wilder's 'strange' dressing room as fellow boxer reveals American's bizarre behaviour before devastating knockout defeat",
       "url": "https://www.dailymail.com/sport/boxing/article-16373243/It-like-cult-Inside-Deontay-Wilders-strange-dressing-room-fellow-boxer-reveals-Americans-bizarre-behaviour-devastating-knockout-defeat.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
       "source": "Daily Mail",
@@ -479,16 +380,6 @@
       "thumbnail": "https://i.ytimg.com/vi/THzqdilWDlE/hqdefault.jpg"
     },
     {
-      "title": "Newcastle plan to build £1.3bn stadium to replace St James’ Park in major announcement",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd1JiV3Vpd2NWbUFWVnhCZS1RbjZuYUE4MTdTbm95bjVISUJURDJSNzlucFNseS1rNF9SbU1WQ2NQNDUxNFEycmNsN1phYnNLM2pjNzRsSE5KV21aNGRuRzd0bGZkNnJaQ1A2eGhfdU1yU0xDeVRtMUhRRThta21MUDJGWGs2R0czSmxxam9QcFUwUnNWR1N3Z3F3?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-16T12:06:38.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxod1jiv3vpd2nwbufwvnhczs1rbjzuyue4mtdtbm95bjvisujurdjsnzlucfnses1rnf9sbu1wq2nqnduxnfeycmnsn1phynnlm2pjnzrsse5kv21angrurzd0bgzknnjaq1a2eghfdu1yu0xdevrtmuhrrthta21mudjgwgs2r0czsmxxam9qcfuwunnwr1n3z3f3",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Anthony Joshua's bodywork vs Fury #FuryAJ #FuryJoshua #Boxing",
       "url": "https://www.youtube.com/shorts/d3kI-FnLzTU",
       "source": "Sun Boxing",
@@ -509,16 +400,6 @@
       "lang": "ru",
       "feed": "Google News (RU)",
       "id": "ar:news.google.com/rss/articles/cbmir0fvx3lxtfbndkdfwkj3dtl0n0jqqxjidwtmrvn5qw9owmdludj3dlpwy2fqb1jhv2pbnlp6zmnzwhjhnjatvkjrbjbpau1z",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "EFL club get six-figure boost for transfer window despite cup mauling",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNV9sS1ZqMDMtblV1VWVUUmJiejR4VVN4cUxZRUZqdFZmZk9oVlZ4NmpXN0lnS2FHSnl4QWdjcUJlalRxS19PNHRTQ2FQZW9rVms2SFZrai1LWjlmY3Boa1Nnb0k5T19yMkJVM1lINkV0M25yWEQxNkZOYlFyQWNsZjU1dlpwNW9TaE5yNGhPZnRGVkUt?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-16T11:39:39.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxpnv9ss1zqmdmtblv1vwvuumjiejr4vvn4cuxzruzqdfzmzk9ovlz4nmpxn0lns2fhsnl4qwdjcujlalrxs19pnhrtq2fqzw9rvms2sfzrai1lwjlmy3boa1nnb0k5t19ymkjvm1linkv0m25yweqxnkzoylfyqwnszju1dlpwnw9tae5ynghpznrgvkut",
       "type": "article",
       "summary": ""
     },
@@ -670,16 +551,6 @@
       "summary": ""
     },
     {
-      "title": "Premier League Boxing Day and New Year fixtures 2026/27 – full schedule with kick-off times, radio and television picks",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzNmdGQtRXFJVWlhdUppOFVNUUg4YVBvYWY0eE92S0xKMFE1SHM3enRTbjZoUVMwMVhFZFR3SUIxS3BRTFdXaTV6VlVuZXNUV1VGZGk0R1gwTzJzNjJFYldRUmkyYmVLdVlYcEI5ZGQ5U0lpR1Z1NHJCNzEzQWkxcjlCbV9LbzYtc0lHc0c4VjZtMjREbWUzVEJMaFlVTHFla0huVUxodVE3V1A0bGtGdUJOTQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-16T10:13:46.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiswfbvv95cuxqyznmdgqtrxfjvwlhduppofvnuug4yvbvywy0ee92s0xkmfe1shm3enrtbjzouvmwmvhfzfr3suixs3brtfdxatv6vlvuzxnuv1vgzgk0r1gwtzjznjjfyldrumkyymvldvlycei5zgq5u0lpr1z1nhjcnzezqwkxcjlcbv9lbzytc0lhc0c4vjztmjrebwuzvejmaflvthfla0huvuxodve3v1a0bgtgdujotq",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Tony Bellew names the only heavyweight who will defeat Daniel Dubois in his current form",
       "url": "https://boxingnewsonline.net/news/bellew-on-only-man-who-will-beat-dubois/",
       "source": "Boxing News",
@@ -689,16 +560,6 @@
       "type": "article",
       "summary": "believes there is only one heavyweight out there who has the capability of defeating .",
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797352909613710260/Daniel-Dubois.jpg"
-    },
-    {
-      "title": "Six sports return for 2030 Commonwealth Games as two-decade absence ended",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZEl6YlFacVhKbnY4TGViRXdXa2MyYVpJN2laeWFfWFhsX2FrSk0zV2hGT2pwcGZuLU5HcW9PNC00MFJWMUtUR2NFRnZNaDVaOENRNGo0S1hxYnBKWVdtYzNGajNKdDJDOGxjUjdaRjhQY3dqWjJMSWFLVjdkYVZWXy1JNFE0bWd4U3dSdXp4UQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-16T10:00:58.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmijwfbvv95cuxqzel6ylfacvhkbny4tgvirxdxa2myyvpjn2laewffwfhsx2frsk0zv2hgt2pwcgzulu5hcw9pnc00mfjwmutur2nfrnznadvaoenrngo0s1hxynbkwvdtyzngajnkddjdogxjujdarjhqy3dqwjjmswflvjdkyvzwxy1jnfe0bwd4u3dsdxp4uq",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Jurrien Timber becomes latest Arsenal star to agree new contract as £34million defender extends stay at Emirates",
@@ -770,13 +631,13 @@
     },
     {
       "title": "Из-за задействованных в аферах сим-боксов в Татарстане возбудили почти 20 дел - evening-kazan",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVFIMHZGTEplV002T29yZUVRYUFoNlk2TEdyOXdEcXVua05SNURCY01RaGJ2NjdOMnc0T0N0RURnRV9TOUlwMjBHY18wVnNPUEJTS1hWRjYxTUZqaGV6NkItckJIUEFNZXgwVlRBTnpiNzItTDdIcVV6OWliQTQtMXlveHVkN3JCZTNqZ2FIcUQtUFczQ2pQMG50Z1dxTGdod2owc2o1UVhyODMyblJZY2k3bFJnb2J0STl3TzhZNHrSAcYBQVVfeXFMUE5lT2dHSUhJSG8td0gxbW9peFNkcE9MUXozSGtkZFRfQ0ZXc0M3MHI3MkJGWmFkNjNfZUt6Mkh0UXdkRWxSUmZqUlFfZXJmdEt4OHVFSFNLTnVwaUN0bVFqMTJIMFpBRHFYaVdiZmxIbFRvNmx6TDZFNE4wckFwX284SFZPS0lpNGlXTVpVQXZ3c3djUGcwekNzcHJaczY5UWVaNnp4cVlnbEVEdkk0LUs5UFFid2l6T1lkOGl6N1lfU3dUWnFB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTmVPZ0dJSElIby13SDFtb2l4U2RwT0xRejNIa2RkVF9DRldzQzcwcjcyQkZaYWQ2M19lS3oySHRRd2RFbFJSZmpSUV9lcmZ0S3g4dUVIU0tOdXBpQ3RtUWoxMkgwWkFEcVhpV2JmbEhsVG82bHpMNkU0TjByQXBfbzhIVk9LSWk0aVdNWlVBdndzd2NQZzB6Q3NwclpzNjlRZVo2enhxWWdsRUR2STQtSzlQUWJ3aXpPWWQ4aXo3WV9Td1RacUHSAcYBQVVfeXFMUE5lT2dHSUhJSG8td0gxbW9peFNkcE9MUXozSGtkZFRfQ0ZXc0M3MHI3MkJGWmFkNjNfZUt6Mkh0UXdkRWxSUmZqUlFfZXJmdEt4OHVFSFNLTnVwaUN0bVFqMTJIMFpBRHFYaVdiZmxIbFRvNmx6TDZFNE4wckFwX284SFZPS0lpNGlXTVpVQXZ3c3djUGcwekNzcHJaczY5UWVaNnp4cVlnbEVEdkk0LUs5UFFid2l6T1lkOGl6N1lfU3dUWnFB?oc=5",
       "source": "Google News (RU)",
       "tag": "Fight News",
       "publishedAt": "2026-12-16T09:30:00.000Z",
       "lang": "ru",
       "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmiwafbvv95cuxpcvfimhzgteplv002t29yzuvryufonlk2tedyoxdecxvua05snurcy01ragj2njdomnc0t0n0rurnrv9toulwmjbhy18wvnnpuejts1hwrjyxtuzqagv6nkitckjiuefnzxgwvlrbtnpinzittddicvv6owliqtqtmxlvehvkn3jcztnqz2ficuqtufczq2pqmg50z1dxtgdod2owc2o1uvhyodmybljzy2k3bfjnb2j0stl3tzhznhrsacybqvvfexfmue5lt2dhsuhjsg8td0gxbw9pefnkce9muxozsgtkzfrfq0zxc0m3mhi3mkjgwmfknjnfzut6mkh0uxdkrwxsumzqulffzxjmdet4ohvfsfnltnvwaun0bvfqmtjimfpbrhfyavdizmxibfrvnmx6tdzfne4wckfwx284sfzps0lpnglxtvpvqxz3c3djugcweknzchjaczy5uwvannp4cvlnbevedkk0lus5uffid2l6t1lkogl6n1lfu3duwnfb",
+      "id": "ar:news.google.com/rss/articles/cbmixgfbvv95cuxqtmvpz0djseliby13sdftb2l4u2rwt0xrejnia2rkvf9drldzqzcwcjcyqkzaywq2m19ls3oyshrrd2rfbfjszmpsuv9lcmz0s3g4duviu0todxbpq3rtuwoxmkgwwkfecvhpv2jmbehsvg82bhpmnku0tjbyqxbfbzhivk9lswk0avdnwlvbdndzd2nqzzb6q3nwclpznjlrzvo2enhxwwdsrur2stqtszlquwj3axppwwq4axo3wv9td1racuhsacybqvvfexfmue5lt2dhsuhjsg8td0gxbw9pefnkce9muxozsgtkzfrfq0zxc0m3mhi3mkjgwmfknjnfzut6mkh0uxdkrwxsumzqulffzxjmdet4ohvfsfnltnvwaun0bvfqmtjimfpbrhfyavdizmxibfrvnmx6tdzfne4wckfwx284sfzps0lpnglxtvpvqxz3c3djugcweknzchjaczy5uwvannp4cvlnbevedkk0lus5uffid2l6t1lkogl6n1lfu3duwnfb",
       "type": "article",
       "summary": ""
     },
@@ -812,6 +673,18 @@
       "lang": "fr",
       "feed": "Google News (FR)",
       "id": "ar:news.google.com/rss/articles/cbminwfbvv95cuxnszluqvhlwg84emzuzfuydi1xnjlxbtvozdz2temxatkztmfjmtziws0zu25ydnpsrlltlv9bxzbvrhjkcejysdfpuek3ufryug5vzwpln1ndlududm5xnmftwtjgcgeyawjavgzfm0dzctrtytfkcur0v0xfu3bjwxdcyzrysdhyytzistvwqjvuu01medvntjhqs2yzvw8",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "« La polémique est derrière moi », Imane Khelif réussit son retour à Paris",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV3RZWlRIMEptRjlKSngwd2FQOTNkbU9SNmx1cFBIMF9PUERUWm9fb1Q1eXN3Vi1JUzNrVGo4dldyYXo2RE5GWUN6Ui1WOVU1ZER4V1pKS2N0X0RMYjJqb0RTZzdNcnhuQU16dmVtMDlwanRrMGE3U2hTU1BxUmU1TlA1ZktvcHRQRjQwdWlBUUZWaEpLR3dodjItYmEwbU02aFlocWFlOF9KQjlWTVl6cE85QWVwSGlSTG4tRkxqWEhsMVZ0bnUyTDZSNXk5M1JBSWpTZDFQS1M4bEk?oc=5",
+      "source": "20 Minutes",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-16T09:03:00.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmi2wfbvv95cuxqv3rzwlrimeptrjlksngwd2fqotnkbu9snmx1cfbimf9pueruwm9fb1q1exn3vi1juznrvgo4dldyyxo2re5gwun6ui1wovu1zer4v1pks2n0x0rmyjjqb0rtzzdncnhuqu16dmvtmdlwanrrmge3u2htu1bxumu1tla1zktvchrqrjqwdwlbuuzwaeplr3dodjitymewbu02aflocwflof9kqjlwtvl6ce85qwvwsglstg4trkxqwehsmvz0bnuytdzsnxk5m1jbswptzdfqs1m4bek",
       "type": "article",
       "summary": ""
     },
@@ -1017,14 +890,14 @@
       "summary": ""
     },
     {
-      "title": "22 мая в Иркутске впервые пройдет вечер профессионального бокса «Высота удара» с участием сильнейших бойцов России и мира",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSEZCMTJSQURoN1pVR3BRcmJFenJTd1JHWWcwZU9USTJzWGJsQUphS1BFeEVVSFI4N3FOSDNjWjBoYkxEQ0I0TFVpSGxIWHQxTmJSNS1SRTVCMy1SV29NYVdJaS1ERWxtNms0WE94NEZjRkFVWE01QVZ0ZV9iV0kzRHFaRkp2SlFFVnNpdEdPclZPZEJtVFV6U3NwcHp0QlQ0V0xKWFlycHBZbURwNzlPMmV5MlFoYUczQzJfMFVBUXNWU3Jk?oc=5",
-      "source": "Allboxing",
+      "title": "【ボクシング】井上尚弥がXで覚悟「自分の骨格をオーバーしたデカい奴を倒しに行く」 キャリントン戦へ「リスクを恐れない」",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ09JLTRLYUtrZ1Z2VnZiaG9laXkwdExxMS1WN25QcnZ6bjZfY0FzeVJkYzZJQTN3VTQ2MDFOcFRWUlRoOU1zbHBoaV9FWUFQZmY3bUN5MHRhbXoyNFJlWDItTzZ0Q0dSbDhjQ1pMUGRyS0czRXp5RTJueDEwdWRPb19CMlQwbmJwdU1FUHJoRi1HTXpKekpPUV9TSkM1RFk2MXl3d2ExQ2F1ZEYxY0hBQmtDTUNLVjg2TkUxdjl3?oc=5",
+      "source": "Sporting News JP",
       "tag": "Fight News",
-      "publishedAt": "2026-12-16T07:38:16.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmixafbvv95cuxnsezcmtjsquron1pvr3brcmjfenjtd1jhwwcwzu9ustjzwgjsquphs1bfeevvsfi4n3fosdnjwjboykxeq0i0tfvpsgxiwhqxtmjsns1srtvcmy1sv29nyvdjas1erwxtnms0we94nezjrkfvwe01qvz0zv9iv0kzrhfarkp2slffvnnpdedpclzpzejtvfv6u3nwchp0qlq0v0xkwflychbzburwnzlpmmv5mlfoyuczqzjfmfvbuxnwu3jk",
+      "publishedAt": "2026-12-16T07:38:55.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmivgfbvv95cuxqz09jltrlyutrz1z2vnziag9laxkwdexxms1wn25qcnz6bjzfy0fzevjkyzzjqtn3vtq2mdfocfrwulroou1zbhboav9fwufqzmy3bun5mhrhbxoynfjlwdittzz0q0dsbdhjq1pmugrys0czrxp5rtjuedewdwrpb19cmlqwbmjwdu1fuhjori1htxpkekppuv9tskm1rfk2mxl3d2exq2f1zeyxy0hbqmtdtunlvjg2tkuxdjl3",
       "type": "article",
       "summary": ""
     },
@@ -1160,6 +1033,18 @@
       "summary": ""
     },
     {
+      "title": "«Бокс вживую — это совсем другое»: организатор Александр Сазанков — о первом большом турнире в Иркутске",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOamk0ejVvdmg1cEZXeGtrSGhHOFEwY0EzSTFISTE1TWl5d0JCQnNCMHJGcUtMWmF3YlA2SEYwOURZU1JWVENxNTlld0dPeFk2REd3SEl5M0QtWHVTS2xnQXdXVWZaVzVQOUpYWXZSV3FqOUFuZGN6YTRTY2hzeGpFQXJrZmhKRThkODdSZFdrZjFrLW1iazQ2OEJvNEtsNGNudndDaG1tU2lRRlY4U3d0WXY4QmlJSW54R2lPQmFvLVpJeU1s?oc=5",
+      "source": "Allboxing",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-16T06:59:47.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmixafbvv95cuxoamk0ejvvdmg1cezxegtrsghhofewy0ezstfiste1twl5d0jcqnncmhjgcutmwmf3yla2seywourzu1jwvenxntlld0dpefk2red3sel5m0qtwhvts2xnqxdxvwzavzvqoupywxzsv3fqoufuzgn6ytrty2hzegpfqxjrzmhkrthkoddszfdrzjfrlw1iazq2oejvnetsngnudnddag1tu2lrrly4u3d0wxy4qmljsw54r2lpqmfvlvpjeu1s",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "В Москве завершился чемпионат ОМОН «Авангард» по боксу",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdG9lOWZhTnBIWG95b0QtTjAyb1NwRlVGZ0h2R2xMN0QwWVNsSlotZmozTUY3SXBUeTNoaC1YcDdHNWUxaDdZS1h6Tk9iY3BWbTJOS0pkSW9QeHpURWhrSk5US2NsNnUxVnZiV29mMUVfajRsOXhwU1ZBb0ZzeWxEMnNPZ9IBiAFBVV95cUxNYjJBT3AxckItS3BGeXZzZ2t2cm93aWhJMmtvZ1J1Znc4MnpoYk41dzdJUzRhdTBvb2lVNlppSXNfTWZRSjRiNXVOWlJ3c1FWWnZoSnlmNmJNWkp3UHJZa01CSThTMGZ6ZEczOFN6TVhZQ2N1cDI1a1RwNkw3c2kzOGNyMEd0a2Fj?oc=5",
       "source": "Вести Подмосковья",
@@ -1196,6 +1081,18 @@
       "summary": ""
     },
     {
+      "title": "【ボクシング 前日計量】日本ユース王座を懸けた中谷清彩人と出畑力太郎 互いの自信が激突",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SNXUtSGJXXzF3T0RITWRIcXFSSmdzeFdKaFNGeHc2X3VveE5WSGZDV0phdk5rT3l1d2RPb3J6MDhpZzhDckVCdXVOT05EUmpMWWdoUGI3UjctYlkwMWJPZW9KNm7SAWRBVV95cUxPUjV1LUhiV18xd09ESE1kSHFxUkpnc3hXSmhTRnh3Nl91b3hOVkhmQ1dKYXZOa095dXdkT29yejA4aWc4Q3JFQnV1Tk9ORFJqTFlnaFBiN1I3LWJZMDFiT2VvSjZu?oc=5",
+      "source": "ボクシングモバイル",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-16T06:33:22.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmizefvx3lxte9snxutsgjxxzf3t0ritwricxfssmdzefdkafngehc2x3vvee5wsgzdv0phdk5rt3l1d2rpb3j6mdhpzzhdckvcdxvot05eumpmwwdougi3ujctylkwmwjpzw9knm7sawrbvv95cuxpujv1luhiv18xd09ese1kshfxukpnc3hxsmhtrnh3nl91b3hovkhmq1dkyxzoa095dxdkt29yeja4awc4q3jfqnv1tk9orfjqtflnafbin1i3lwjzmdfit2vvsjzu",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Imane Khelif gana por KO técnico su primer combate como profesional tras la polémica de los Juegos de París",
       "url": "https://www.mundodeportivo.com/boxeo/20261216/1004263665/imane-khelif-gana-ko-tecnico-primer-combate-profesional-polemica-juegos-paris.html",
       "source": "Mundo Deportivo",
@@ -1207,18 +1104,6 @@
       "type": "article",
       "summary": "La argelina Imane Khelif, campeona olímpica en París 2024, ganó este martes por KO técnico en el sexto asalto a la francesa Elsa Hemat en su primer combate c…",
       "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/16/6b22301c61cb5.jpeg"
-    },
-    {
-      "title": "Lons-le-Saunier. C'est quoi cette « boxe éducative » qui a réuni une soixantaine de jeunes au dojo ?",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemVEQXo0dTlqY2Fsbk14bExxb3phaTZWWE02TGpqUHZfdUZXaWRZWE1QQTRkbXhfb0ZqQkVGNV94bDlueks4MUc5eE1vRS1KdnJrcUdqQjF2dXVtSDBnalZWRHFpZ2hwSHFLcTBfU1VPQTMwUVBZV3F3Y3ctV2tWanRVVzgyLVQ1Y01sam9acXZaRUZNT1pfNFlwQk1JdXNuUGc?oc=5",
-      "source": "Le Progrès",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-16T06:32:24.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmiogfbvv95cuxpemveqxo0dtlqy2fsbk14bexxb3phatzwwe02tgpquhzfduzxawrzwe1qqtrkbxhfb0zqqkvgnv94bdlueks4muc5ee1vrs1kdnjrcudqqjf2dxvtsdbnalzwrhfpz2hwshflctbfu1vpqtmwuvbzv3f3y3ctv2twanrvvzgylvq1y01sam9acxzaruznt1pfnflwqk1jdxnuugc",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Muere el entrenador de la Selección Mexicana de boxeo",
@@ -1291,18 +1176,6 @@
       "summary": ""
     },
     {
-      "title": "Nach Genderdebatte: Khelif siegt beim Profi-Debüt",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzVjSVlJVEx3TzBKWUVfbkRIdFBmZ2Z6R25xandWREhyZm9nRWdHeVpuc29KZXIyTDhWX3hkT0RYd2F4b2JObEFSNHpHNDJ0WlM4WTVPdEhhTXBORFZ4OE5USFU1clNrWmt1NWhtUE8yWUNqX2JOSmJuY0tMTFE0Szloc1k4TW4tZWdabXhrM1JmR2NzQzVvTkJ6SlFRLWxSS013?oc=5",
-      "source": "SPORT1",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-16T05:38:00.000Z",
-      "lang": "de",
-      "feed": "Google News (DE)",
-      "id": "ar:news.google.com/rss/articles/cbmiowfbvv95cuxobzvjsvljvex3tzbkwuvfbkridfbmz2z6r25xandwrehyzm9nrwdhevpuc29kzxiytdhwx3hkt0ryd2f4b2jobefsnhphndj0wlm4wtvpdehhtxborfz4oe5usfu1clnrwmt1nwhtue8ywunqx2josmjuy0tmtfe0szloc1k4tw4tzwdabxhrm1jmr2nzqzvvtkj6slfrlwxss013",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Erislandy Lara doesn't owe Tim Tszyu a rematch",
       "url": "https://www.boxingscene.com/articles/erislandy-lara-doesnt-owe-tim-tszyu-a-rematch",
       "source": "BoxingScene",
@@ -1333,18 +1206,6 @@
       "lang": "fr",
       "feed": "Google News (FR)",
       "id": "ar:news.google.com/rss/articles/cbmi6gfbvv95cuxnvdrfejvbzxrnujjvtv9kamotyvvmcmyxwtzmywzylxpyvuk5zk5jz3jeouitthjjbhljynrdqzneadq1dg55tdh3dzewc0yzdutry3y1bm9rqm1fmuhoaepobhpzzlzsbja3s3b4bv9cvvhmn3fpchjlmznfterncfntdllyvwpkten1medonkdidjctsetwael2yxp0mkljc3vlr05tz1brqzfmwtntnhpmtwtrzu5oy2pqzg9iaknhb0znvwtkmnd2tnbjmjfhvzjyc3h6aelysvrtu2lba2zqoxzuzgfynle",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Clermont-Ferrand : le repas de Noël du Clermont Boxe Saint-Jacques réunit sportifs et élus locaux",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQ1hwcjBoQXA2SkdnM0JZVDJ0ejR0dTVQeUVQNmRGRnBBLXlhYXlsTGY0UkY1eXdzS211V0R5NjFFUGtmZmhVb0JwYl9RZm1SWVljVlVkR3NtMWdpNXVWMmhCY3VzRFM2UDdONTBxV0N5LVdwVk9xcXFXUzN3bE9kYnFQNGJybGZKTTNFZk5hRGVNVDAxUzVWZlA0YjJsWmotbDdpSlUzUmUxSGxDZF9RcEZMZ2c3dF9rTjhZUlEwNGNkdjQwdmNsU2NCS3hfdGJkaFk3SHFISTJIc2s4ck00ck9Ua0tfeTBUVHJmMXM4QlB5YWQ5OWRSZQ?oc=5",
-      "source": "La Montagne",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-16T04:36:00.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmi-afbvv95cuxoq1hwcjboqxa2skdnm0jzvdj0ejr0dtvqeuvqnmrgrnbblxlhyxlstgy0uky1exdzs211v0r5njffugtmzmhvb0jwyl9rzm1swvljvlvkr3ntmwdpnxvwmmhcy3vzrfm2uddontbxv0n5lvdwvk9xcxfxuzn3be9kynfqngjybgzkttnfzk5hrgvnvdaxuzvwzla0yjjswmotbddpsluzumuxsgxdzf9rcezmz2c3df9rtjhzulewngnkdjqwdmnsu2ncs3hfdgjkafk3shfistjic2s4ck00ck9ua0tfetbuvhjmmxm4qlb5ywq5owrszq",
       "type": "article",
       "summary": ""
     },
@@ -1589,6 +1450,18 @@
       "summary": ""
     },
     {
+      "title": "De los foros de televisión al ring: Marcela Mistral enfrentará a Ferka en Ring Royale 2",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQngwWWp0WG1hTW1yQlp0d05teFdEY293UllGclk0RW1ENjNjNEIxLUZuNXpGWmIwem42NW82Z3B3cGRNOEhndHFzMmROYXM3TWpMZTVMYVd5Smd6QXJEUWM5bDZScUszamdjc2p3enA0RFNRZHJJSi11Tndwd2htc3Nza2NhX0xHRnNtdEdrR2syN0IzaFpuNzF2SUx0NHEyQUtKeGZnTFRNSnZFS2kzMVJmZ29iNy1VMDA4QUp5MU1HaXNIVDRBNtIB4wFBVV95cUxNUXVvcVBfam9Ec2FnYk5ZNkttOG1TamQ5M2M2eTdaMk5SeWZjWDhjOTFPT1FmNkpOVFlISVVzMGp1TnQ1bzJjc2lkMGRGM1lXRXh6WldheE9WX3BvenQ5X01LcUsxYml1NWk5aXpRanhHOFdmbmh5MTcyMzdNOGhkUmIwZDZPVEFnUlgtdEp0WWpXUFVjdFotT25EbzNqZkh4WTZKNHNXaGd3dGhJdDYyWWlwUE8wV3UyYkdvU2pVY01GT0loLVhRaEFreVdjNHd2cmhkRmFoVUNqSUtYbERJUzBFdw?oc=5",
+      "source": "Infobae",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-16T01:43:00.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmiyafbvv95cuxoqngwwwp0wg1htw1yqlp0d05tefdey293ullgclk0rw1enjnjneixluzunxpgwmiwem42nw82z3b3cgrnoehndhfzmmroyxm3twpmztvmyvd5smd6qxjeuwm5bdzscuszamdjc2p3ena0rfnrzhjjsi11tndwd2htc3nza2nhx0xhrnntdedrr2syn0izafpunzf2sux0nheyqutkegzntfrnsnzfs2kzmvjmz29iny1vmda4qup5mu1haxnivdrbntib4wfbvv95cuxnuxvvcvbfam9ec2fnyk5znkttog1tamq5m2m2etdamk5sewzjwdhjotfpt1fmnkpovflisvvzmgp1tnq1bzjjc2lkmgrgm1lxrxh6wldhee9wx3bvenq5x01lcusxyml1nwk5axpranhhofdmbmh5mtcymzdnoghkumiwzdzpvefnulgtdep0wwpxufvjdfott25ebznqzkh4wtzknhnxagd3dghjddyywwlwue8wv3uyykdvu2pvy01gt0lolvhraefrevdjnhd2cmhkrmfovunqsutyberjuzbfdw",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Marcela Mistral y Ferka confirman pelea de boxeo en Ring Royale 2",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWNPQkFiX3ZhNmU3eFRJWjZwWGR4NG4tY1RHbk1OU0hyTDlMeER3LXBlRWFfU3dQczlzUTFsNDZ3Rk90YV9Qdjg0UEZHV0FaWlpQcGtRQ0RFam9xb1A4WWZOaDdhazJKMW1OTV9QMU1sWW95eU1aVnFJT2QyMVpuZ2hBMk5wQ2tDUVBVMU5wNVZ1bU93eThLa3hOSl9tQzgyYUtIWjkweDJBWnVvV0lKRzdCM0hVT1hRX2NJbU9uSkxCMmZPazk4?oc=5",
       "source": "Infobae",
@@ -1625,6 +1498,18 @@
       "summary": "プロボクシング4団体統一スーパーバンタム級王者井上尚弥（33＝大橋）の日本男子初となる世界5階級制覇挑戦の交渉が合意に達したと15日（日本時間16日）、米専門メディア「ボクシング・シーン」が報じた。WBC世界フェザー級王者ブルース・キャ…"
     },
     {
+      "title": "Frank Warren asegura que el Fury vs. Joshua “fue una noche decepcionante para el boxeo”",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNGUxYzNlT2xLcGpPcU5Xdk52Q0FHMzNEdlhmamhyaHZ2dExvUXh4eU5xYk1zSFZoaHJRd2dfYlhKUDZPZ1djX0UwbmNMLUNIWERkYXVBNUhRelp6cmlpa1RuejNQZmdTVTVkaXNFcXFWVTRfWUd4Y1hMOG1vNE43ZFFqY0NXdG1jOUdXbi03T3VBcVc5MnB1WnI0ejRnMGhya3dZX2dhQWI5Tlk0ajZ6QW9zbTlBejYtbkRIZlhicw?oc=5",
+      "source": "Solo Boxeo",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-16T00:33:02.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmivwfbvv95cuxnnguxyznlt2xlcgppcu5xdk52q0fhmznedlhmamhyahz2dexvuxh4eu5xyk1zsfzoahjrd2dfylhkudzpz1djx0uwbmnmluniwerkyxvbnuhrelp6cmlpa1ruejnqzmdtvtvkaxnfcxfwvtrfwud4y1hmog1vne43zffqy0nxdg1joudxbi03t3vbcvc5mnb1wni0ejrnmghya3dzx2dhqwi5tlk0ajz6qw9zbtlbejytbkrizlhicw",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Стала известна дата прощания с красноярским тренером по боксу Шавкатом Байковым",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM01zdVZjMVNNUEs3bUpDTFhWX3NodjdxUlpyam1yTVZOR3I3M2VuclphMk1PUlFUQTlFcy1tZDhCOGhpM19xN1kzdWcyOVBPSzNOSG9mbmVEWXpCY1B0U3dmWXJiQjBpN1NDS3pic1AtSW9VcTlMeDlRUjg5Ml90SXN5T2hUWnNhTEk4VWpHZzJHX3ZmOU56MWxBU0I4RERCSjVueWw3YXBGUEVaSk54VzBqSQ?oc=5",
       "source": "Городские Новости Красноярск",
@@ -1657,6 +1542,18 @@
       "lang": "es",
       "feed": "Google News (ES)",
       "id": "ar:news.google.com/rss/articles/cbmivgfbvv95cuxnzjzpnktrrkxweeziafjrcu94btd1uvfvvktny2q0rnhashdkb01lewhpt3y3sgcyzxvmykhruehomvzza05cqmvqakg4uzvgx09fyvdkreltogfwvvdtthd2sdboedbxty1iu2fxcfz3vhfzn3nsbxzty2e2cvzvlxlxzxr1ewjfbuzqzmdkaulxzc1voupvakjinmdzwtzuz25atzlnujktwu51s2hmsfphn1dowfpvshvgmvvb",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "La ‘Traviesa’ Andrade se impone ante ‘La Campanita’ en el boxeo infantil",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNUhHdE1Ya0taV1gzaTlzd2VrY1RLRC10UFdfc1pIdUpVLWhHVjdqdUNGWTBVNllaMW9MOHZ0U1pGTVBteGdFWlBWb3hOS0JoMkdEY1Q3QUpneXRUQTlqSzF3aWFpdERJRW5FZVNLRWpreU94MmtLamRtTllNcERIT2RfVzZYMk5IekhnQmF2LXpqNFR3alRZN3dNV2ZCM09Ocnl2TGgwWFE3MFIyUDM5VmFvUk40b01VNklObUJzZmNzdw?oc=5",
+      "source": "La Prensa de Reynosa",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-16T00:16:00.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmiwgfbvv95cuxpnuhhde1ya0tav1gzatlzd2vry1rlrc10ufdfc1pidupvlwhhvjdqdungwtbvnllamw9mohz0u1pgtvbtegdfwlbwb3hos0jomkdey1q3qupnexruqtlqszf3awfpderjrw5fzvnlrwpreu94mmtlamrttllncerit2rfvzzymk5iekhnqmf2lxpqnfr3alrzn3dnv2zcm09ocnl2tggwwfe3mfiyudm5vmfvuk40b01vnklobujzzmnzdw",
       "type": "article",
       "summary": ""
     },
@@ -1728,16 +1625,6 @@
       "image": "https://i.dailymail.com/1s/2026/12/15/23/113108407-0-image-m-81_1797377581453.jpg"
     },
     {
-      "title": "Canelo Alvarez News, Record, Videos, Stats, Fight",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95aVhSNGpqWmlwWUlLR2dROUJVbzVOZmZmQUt1MDNpOFk4YTRHNFV2R2MxTVFrN0NMbWNIMWdPUG5kZ1Z4dkhaemh1VW5mLVNReHZmSmhubVNpOTNaVnc?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-15T23:30:24.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmixkfvx3lxte95avhsngpqwmlwwullr2droujvbzvozmzmqut1mdnpofk4ytrhnfv2r2mxtvfrn0nmbwnimwdpug5kz1z4dkhaemh1vw5mlvnrehzmsmhubvnpotnavnc",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Boxe: l'Algérienne Imane Khelif, phénomène des JO 2024, s'impose avant la limite pour son premier combat professionnel",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-l-algerienne-imane-khelif-phenomene-des-jo-2024-s-impose-avant-la-limite-pour-son-premier-combat-professionnel_AN-202612150965.html",
       "source": "RMC Sport",
@@ -1749,16 +1636,6 @@
       "type": "article",
       "summary": "Deux ans et demi après son titre olympique, la boxeuse algérienne Imane Khelif a réussi ses débuts professionnels, ce mardi soir à Paris.",
       "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5SnXwSMrcufasSeTNDW1rW0PRM8=/0x106:2048x1258/800x0/images/Imane-Khelif-a-Paris-le-15-decembre-2026-2402372.jpg"
-    },
-    {
-      "title": "Ex-Chelsea youngster could switch international allegiance from England",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmlld0JMdVRmcldJdEdGLVBWUFU1eXkzbXhwZ0VHS2VjYlp5YllEY3ZIemw0R3BsV3p1RlVtQzV6ZjZQTzJjREEwOVp1alV1REFNV2JiWjVkbW5Ec2pFcjROcmUtREhFZEdZYXZ6eEIydWtUSWZwenQ4ODlxa3hYVzFaQ294SVdrMVlzUmo3X2lFVlZWRTg1cQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-15T23:19:54.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimafbvv95cuxpdmlld0jmdvrmcldjdedglvbwufu1exkzbxhwz0vhs2vjylp5ylley3ziemw0r3bsv3p1rlvtqzv6zjzqtzjjreewovp1alv1refnv2jiwjvkbw5ec2pfcjrocmutrehfzedzyxz6eeiydwtuswzwenq4odlxa3hyvzfaq294svdrmvlzumo3x2lfvlzwrtg1cq",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Прямая трансляция: вечер бокса «Битва за контракт» в Якутске (+ВИДЕО)",
@@ -1791,28 +1668,6 @@
       "tag": "International",
       "publishedAt": "2026-12-15T23:04:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmioafbvv95cuxpsfrsofhcvtrmcgjebxvnahprmedgouzudlvhufrynkhhuvi1qmvrsm5lm0zhmhqxqs12q1vwwhjhqnbiumdcngtqafbvn2l6qktkt3cwn2pic0oxeefcqxhjmnpkqlbrzurotmx3rfd0wfrkc2zvehlywu5az182q1nkbxpsrudhq0x0yvytbhv3vkfncgddtdzkczbjthlu",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Wayne Rooney says liability Bruno Fernandes should be sold and demands brutal clearout of senior Man United stars",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZEtLLW11SGl0OG42aVF5TFpNZjU2ZXZKV0ZOdGk3ZWpqZlNoTFFXTG4tbkVfZWphOWlhZV9jeHBhY3JDOTM1SnZYelQ0aWR1VGJQM2UyS2N6SXlQd1doWWJZR3ZQYXFLTVg3Ul9lZUJSM1JwRGlNTzBHWE9YMmdRSTdiOElnZw?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-15T22:58:56.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmihgfbvv95cuxpzetllw11sgl0og42avf5tfpnzju2zxzkv0zodgk3zwpqzlnotffxtg4tbkvfzwphowlhzv9jehbhy3jdotm1snzyelq0awr1vgjqm2uys2n6sxlqd1dowwjzr3zqyxfltvg3ul9lzujsm1jwrglntzbhwe9ymmdrstdioelnzw",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Julio César Chávez estará presente en función de boxeo profesional en Los Mochis",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZi1LR2JESHo4endPWnJlUVVtUGZKVlluWTNBMjlTUnVNdHdaVDZDUzIwdlRGaUxTUmpvQ2dfX0tBZUFVUURLN2J3X1JjZEoyUU5rdlFDeTFWZ3Q5T3oxNGtwcGlnQjA1b3VwRHlEcWlkUlVLbHhZbTdQdWo5amJ0dEhMWWI1RmJqYnlxV01MS1NLWHRfcUJ6cVdZOFFqdXF2bVlpbTJvTElKVjFiNGNMT1p1OHJRRnBpa0pZNVcwMjVFbzRidVg2Qw?oc=5",
-      "source": "Los Noticieristas",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-15T22:58:42.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmiyafbvv95cuxpzi1lr2jesho4endpwnjluvvtugzkvlluwtnbmjltunvndhdavdzduziwdlrgauxtumpvq2dfx0tbzufvuurln2j3x1jjzeoyuu5rdlfdetfwz3q5t3oxngtwcglnqja1b3vwrhlecwlkulvlbhhzbtdqdwo5amj0dehmwwi1rmjqynlxv01ms1nlwhrfcuj6cvdzoffqdxf2bvlpbtjvtelkvjfingnmt1p1ohjrrnbpa0pznvcwmjvfbzridvg2qw",
       "type": "article",
       "summary": ""
     },
@@ -1895,36 +1750,12 @@
       "summary": ""
     },
     {
-      "title": "Influenciador perde prótese capilar após soco em luta de boxe e viraliza",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1VvRnNGSHlxbUw0b0hDbnI5UU40d0l1bWdhamFvRmI0QUlkSHhIWUtLdk9reUZ0T3ptV1RQcm9DS0p6WVIybXA1QVZWSFJmeXJvRUdKN0ZUemdCMVlxS2NucXc1Yld3YWpPTWFKVG41ZWhuZ0ZGNy04MTlMejRvWWUydmZmdEJpYzFHUHlfSmhnRWZnclJSMk1KSXI5eWY0RU9mRg?oc=5",
-      "source": "Diário do Centro do Mundo",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-15T22:34:35.000Z",
-      "lang": "pt",
-      "feed": "Google News (PT)",
-      "id": "ar:news.google.com/rss/articles/cbmipafbvv95cuxpq1vvrnngshlxbuw0b0hdbni5uu40d0l1bwdhamfvrmi0qulkshhiwutldk9reuz0t3ptv1rqcm9ds0p6wviybxa1qvzwsfjmexjvrudkn0zuemdcmvlxs2nucxc1yld3ywpptwfkvg41zwhuz0zgny04mtlmejrvwwuydmzmdejpyzfhuhlfsmhnrwzncljsmk1ksxi5ewy0ru9mrg",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Hull boss hilariously reveals only way he believes his Tigers can stop Haaland",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd2xHSVpad0I4Vk1CZ0JaSzZRZkdmN0NsU004QUVqZG5rMTM1aTBUZ2RCX1JXNUgzWWRkX05qeFkyYktoUkJWczZNdmtiOGRXVW9WRXF2VTQ1Z0xPRVh5X0JlSkhUeWd5Z3UxVmtsTnlCTk9DQjYtRUJTSFZxeXJveTJrSlhCMDJNbXRIdEM1enI?oc=5",
       "source": "The Sun",
       "tag": "International",
       "publishedAt": "2026-12-15T22:33:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmikafbvv95cuxqd2xhsvpad0i4vk1cz0jaszzrzkdmn0nsu004quvqzg5rmtm1atbuz2rcx1jxnugzwwrkx05qefkyyktoukjwczzndmtiogrxvw9wrxf2vtq1z0xprvh5x0jlskhuewd5z3uxvmtstnlctk9dqjytrujtsfzxexjvetjrslhcmdjnbxridem1eni",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Traza boxeo mexicano ruta rumbo a Los Ángeles 2028",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1NIcEhCSm1fTGxRaXN3dmFVa1N5aTV3bXJEU2YyNGVMdlUxUXNTdUo4UXZ1cHJhNHNVMHVqekhpd000enZSejhHbHpZbkt1dnkzZ0pUejFseS1tQU1mWHlETXFuREFOSE9WREtTd05xdWxYdWI5cnVZczhhMjRkZjVnSXZNU3Z1S0xmbmRJbDFVd2VjR0tQNg?oc=5",
-      "source": "La Capital",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-15T22:20:50.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmimafbvv95cuxnq1nicehcsm1ftgxraxn3dmfva1n5atv3bxjeu2yyngvmdluxuxntduo4uxz1chjhnhnvmhvqekhpd000enzsejhhbhpzbkt1dnkzz0puejfses1tqu1mwhletxfurefose9wrettd05xdwxydwi5cnvzczhhmjrkzjvnsxznu3z1s0xmbmrjbdfvd2vjr0tqng",
       "type": "article",
       "summary": ""
     },
@@ -1976,16 +1807,6 @@
       "tag": "International",
       "publishedAt": "2026-12-15T22:00:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxnwxpoc2rmwjmtyjqwahzzujbvnuhldkdledvsa2xeuun3sxpktljmdulemgi1sefudefovtvomxznbxnqvu9bcflgewqttu1jwghvsnf0wxbvdkpenxvhret6bvotdnnezkpvtuhcnhvkelnnq0putm1wdgnyukzkymzssg9kagr1mllxc0jem3vkv0ho",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Spurs offered €100m Champions League striker as Toney move considered",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVJQR3pHcjZCRzFjR3NHSUhMaWFTT1hzd2VEUFNwRnY3TlZqMml1LTdZc3Bhc2Nza2M0endBNHJvSVBBV3ZjZWx0OTMweEFpdkJUNmRHVjNJVVhOVEN6aHFJTEY5SU5faUhUdWc1YUkxY2hlT0NnX0lpRTB3bmVzandvX3g4YVJ4SUxqamZLVGdRRFZLdmM2MWhzTFFteVltNUxhUlNmdVZValE?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-15T21:53:50.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiqwfbvv95cuxndvjqr3phcjzcrzfjr3nhsuhmawftt1hzd2veufnwrny3tlzqmml1ltdzc3bhc2nza2m0endbnhjvsvbbv3zjzwx0otmweefpdkjunmrhvjnjvvhoven6ahfjtey5su5fauhudwc1yukxy2hlt0nnx0lprtb3bmvzandvx3g4yvj4suxqamzlvgdrrfzldmm2mwhztfftevltnuxhulnmdvzvale",
       "type": "article",
       "summary": ""
     },
@@ -2100,26 +1921,26 @@
       "summary": "ボクシングWBA世界バンタム級1位の那須川天心（28＝帝拳）が自ら編集長を務める「天心新聞」を日刊スポーツの読者にお届けします。27年1月11日、トヨタアリーナ東京で前同級王者アントニオ・バルガス（30＝米国）との世界ランカー対決が迫っ…"
     },
     {
-      "title": "Decepción en el ring, pero récord de audiencia en la pelea entre Joshua y Fury en el Reino Unido",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRaFp0dktKQ1ZhcEpaV253NnU4bUhmOUdEeFIyaDRJZllwcWpWanJJUTZRejVkS1VFanQzbnh6WDl1VUdCcUcwVlcwSFpQYzNhdHZETnJzeVYxM3R0OEJXM1FqeVdlY2dVT1VER3BGVjBDM05J0gF0QVVfeXFMTXNwd2ZiRXBLbnRKbzIwa0hpQ1ROeGpXTUtlN1FHajR4SXJieFJNN0M2M1kzUVhDTzlYcmM0UGJlaDcxdWZtX1lKZ3p5OGYxZnBCR0t5VGo0dWFvbDV4Ykc3MzVabHFiRW0za1hNX3ZHZm9URng?oc=5",
-      "source": "El Nuevo Herald",
+      "title": "Gilberto Keb forja nuevos talentos",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zeU9mNS15dXRpYWYyMkpSV09lZmVYTUhtSTJkVGFGM0ZOX2NkVEFJbHZ5Umw0cnpIWkFxYk5GTWo1VXM5aUVDVE5CSm5ibVIwN3Q4SV9mYUt4MHBLalhQS29CWHFjeTlS?oc=5",
+      "source": "Sol Yucatán",
       "tag": "Fight News",
-      "publishedAt": "2026-12-15T20:23:33.000Z",
+      "publishedAt": "2026-12-15T20:30:02.000Z",
       "lang": "es",
       "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmidefvx3lxtfbrafp0dktkq1zhcepav253nnu4buhmoudeefiyadrjzllwcwpwanjjutzrejvks1vfanqzbnh6wdl1vudccucwvlcwsfpqyznhdhzetnjzevyxm3r0oejxm1fqevdly2dvt1ver3bgvjbdm05j0gf0qvvfexfmtxnwd2zirxblbnrkbziwa0hpq1roegpxtutln1fhajr4sxjiefjnn0m2m1kzuvhdtzlycmm0ugjladcxdwztx1lkz3p5ogyxznbcr0t5vgo0dwfvbdv4ykc3mzvabhfirw0za1hnx3zhzm9urng",
+      "id": "ar:news.google.com/rss/articles/cbmiaefvx3lxte1zeu9mns15dxrpywyymkpsv09lzmvytuhtstjkvgfgm0zox2nkvefjbhz5umw0cnpiwkfxyk5gtwo1vxm5auvdve5csm5ibviwn3q4sv9myut4mhblalhqs29cwhfjetls",
       "type": "article",
       "summary": ""
     },
     {
-      "title": "Canelo y su pelea en Japón: ¿va a cumplir un sueño o a seguir cobrando?",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXI1N0ttbTFsaWkydlVVaThXM2pGNWFRZHhsdnpKSU1JTDE3QkxOd051WnJxY1M4OU03anZVQjVjYWFoUUhkcGZnV0FQUmNQU3dXcmV1Z3ZwR1k4ejFRaG1ZQUw5VVB4TDd2dC0yMEdBZ2d4ZU9XNDFWUzFYU1N4cUNoZXQyREEyWFExbVNJVC1xWktlQjdxMjUybzNrUWM0VUdGYS1fU3NRT0dNY3JVR3puVDh5X3Yt?oc=5",
-      "source": "ESPN México",
+      "title": "Jake Paul e Tommy Fury brigam durante encarada para promover luta de boxe; confira",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX0I4M1BTSlV5REFvZ2drYVZoVHU2MGNEaTY2REFWWjZxMHNMckFOVWlERndSTmdmUGVmUnpKckhibDR1Y1RmelpaRWF4dnZ6bkM3QkFJdjJLVGFfTkdJc2VqTXB1SUlySmMyZDMyR0JWc0V3anZiVlFkOUZQMmx1SjctR1FEbEVRU09LX1M0YW93X1JtLWNOSTZEZlhjTlJXdy1fNFVVaWJ1cEZxTDFmcEc3aHI0UEl3YlpsYmJRU1cxem_SAcMBQVVfeXFMTl9CODNQU0pVeURBb2dna2FWaFR1NjBjRGk2NkRBVlo2cTBzTHJBTlVpREZ3Uk5nZlBlZlJ6SnJIYmw0dWNUZnpaWkVheHZ2em5DN0JBSXYyS1RhX05HSXNlak1wdUlJckpjMmQzMkdCVnNFd2p2YlZRZDlGUDJsdUo3LUdRRGxFUVNPS19TNGFvd19SbS1jTkk2RGZYY05SV3ctXzRVVWlidXBGcUwxZnBHN2hyNFBJd2JabGJiUVNXMXpv?oc=5",
+      "source": "Gazeta Esportiva",
       "tag": "Fight News",
-      "publishedAt": "2026-12-15T20:22:51.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmiuafbvv95cuxnsxi1n0ttbtfsawkydlvvathxm2pgnwfrzhhsdnpksu1jtde3qkxod051wnjxy1m4ou03anzvqjvjywfouuhkcgznv0fqumnqu3dxcmv1z3zwr1k4ejfrag1zquw5vvb4tdd2dc0ymedbz2d4zu9xndfwuzfyu1n4cunozxqyreeywfexbvnjvc1xwktlqjdxmjuybznruwm0vudgys1fu3nrt0dny3jvr3puvdh5x3yt",
+      "publishedAt": "2026-12-15T20:23:08.000Z",
+      "lang": "pt",
+      "feed": "Google News (PT)",
+      "id": "ar:news.google.com/rss/articles/cbmiwwfbvv95cuxox0i4m1btslv5refvz2dryvzovhu2mgneaty2refwwjzxmhnmckfovwlerndstmdmugvmunpkckhibdr1y1rmelparwf4dnz6bkm3qkfjdjjlvgfftkdjc2vqtxb1sulysmmyzdmyr0jwc0v3anzivlfkouzqmmx1sjctr1febevru09lx1m0yw93x1jtlwnostzezlhjtljxdy1fnfvvawj1cezxtdfmcec3ahi0uel3ylpsymjru1cxem_sacmbqvvfexfmtl9codnqu0pveurbb2dna2fwafr1njbjrgk2nkrbvlo2ctbzthjbtlvprez3uk5nzlblzlj6snjiymw0dwnuznpawkvhehz2em5dn0jbsxyys1rhx05hsxnlak1wduljckpjmmqzmkdcvnnfd2p2ylzrzdlgudjsduo3ludrrgxfuvnps19tngfvd19sbs1jtkk2rgzyy05sv3ctxzrvvwlidxbgcuwxznbhn2hynfbjd2jabgjiuvnxmxpv",
       "type": "article",
       "summary": ""
     },
@@ -2132,16 +1953,6 @@
       "lang": "fr",
       "feed": "Google News (FR)",
       "id": "ar:news.google.com/rss/articles/cbmizafbvv95cuxoetzbd3fqavrauukyyvktt1nkr2xackhaeelwzlowrnjhsknoww5hrdvwtlpkmknmsffccc13sgg5mws3cgjkdxdpdml3qlfjlwzjbgrvrfq2bi1owfd0anb5adzlevjzsgfqtglnri1rrmjetnflm3n3lxnxsk5iv3ben2vydu5yc3zlaukzndrwvlrltwxmewlvqxzgzznwou9trmpkculhavfaz0vnz2tir1nxsmxtadzsqurtzkj0utrdzgm1zehfsja",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Lionel Messi makes MLS history with feat David Beckham and Zlatan Ibrahimovic never got close to",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EMXpuLXBxckstUGVfNDg4REZEQ0huQklxUlZBUlVrd2FnU2dUZnNJeDZ2TnIwc3kwbUV3U0xUMjd6NXlPbDdhUzJIVkE0RXcya3VvcGl0U0RrVlZTTGZ3Z2pRcnpGUDBPazhzR3lQWXUzdVhJU1AzOFJDNktYQ1U?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-15T20:05:38.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte9emxpulxbxckstugvfndg4rezeq0huqklxulzbulvrd2fnu2duznnjedz2tniwc3kwbuv3u0xumjd6nxlpbddhuzjivke0rxcya3vvcgl0u0rrvlzttgz3z2prcnpgudbpazhzr3lqwxuzdvhju1azofjdnktyq1u",
       "type": "article",
       "summary": ""
     },
@@ -2187,16 +1998,6 @@
       "type": "article",
       "summary": "Nonito Donaire is a bona fide legend of boxing.",
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797362876717339316/Nonito-Donaire-and-Charlie-Edwards.jpg"
-    },
-    {
-      "title": "Simon Jordan outlines full ramifications of Man United relegation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQazFYNHRCVmhfWHZRU3BEdnhNUURoR3VraGhOeGlNcVphOEFqajUzOWNyUnpGQVF0bDRvczZtQnJHYXVxYVJwYzhqS25RTEczcWxNSlB3cTBsSTlBckV5SjFVVkxmVWJobmExSTVqLXAtS0xybmNfZjBaTm11UlZQZVI5Q3U0SlNNd3c?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-15T19:19:43.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiigfbvv95cuxqazfynhrcvmhfwhzru3bednhnuuror3vraghoeglncvphoefqajuzownyunpgqvf0bdrvczztqnjhyxvxyvjwyzhqs25rteczcwxnslb3ctbsstlbckv5sjfvvkxmvwjobmexstvqlxats0xybmnfzjbatm11ulzqzvi5q3u0slnnd3c",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "SHOCKING 🤡 ALERT: 🚨 DEVIN HANEY WILL LOSE BY KO TO PARO SAYS ROLLY ROMERO, TRAINERS & BOXING MEDIA",
@@ -2374,6 +2175,18 @@
       "tag": "International",
       "publishedAt": "2026-12-15T17:42:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmihwfbvv95cuxosgvgevvzewjxahr1m042qww0oe9wajfkbln0cfrpvle2rfn0anjvemhwndvbnnriak9ieuq0z2dimflavvnoywzfwulfc3gzww9izzrcvm8tugxvwf9wrkrzse1hevbcuzjfxzvdckgxy05is3fux3bfvwjjtv9ecdfwuzjxogc",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Michel Soro perd son titre IBO",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2b3RCeFFqS0hZaWl4X2Ixb1g5a3R5QlVZZ2xjT1R1Tkp3dkFaSHF5N25CeXR2R0FQbWYyWWhHQnRlWTNRNHM2QmZNRHU5SFRNUjVQWTZJd2lna01IREZBeEdCZEU?oc=5",
+      "source": "Fédération Française de Boxe",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-15T17:37:08.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmizefvx3lxtfa2b3rceffqs0hzawl4x2ixb1g5a3r5qlvzz2xjt1r1tkp3dkfashf5n25cexr2r0fqbwyywwhhqnrlwtnrnhm2qmznrhu5sfrnujvqwtzjd2lna01irezbeedczeu",
       "type": "article",
       "summary": ""
     },
@@ -2652,16 +2465,6 @@
       "summary": ""
     },
     {
-      "title": "'That was terrible' - Hood makes plea to PDC after nervy opener",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVV9pODMzOFNUdjhWY0ktUTdMbUZxZmdCN3lBSnBSQ2VZY0ZERFgycGZBNTVwR3VKWEgwZU9UVDJvOHhKaURjYnFEb1JRS1dPUTZVMFViMk1Ja2VIU2NfSDFocDZ1OTdId053a0VQbnVnM1pWcXQ4clVBWW1PSUYzWU1zamRlUFVNdDZV?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-15T14:37:27.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiiwfbvv95cuxovv9podmzofnudjhwy0ktutdmbuzxzmdcn3lbsnbsq2vzy0zerfgycgzbntvwr3vkwegwzu9uvdjvohhkaurjynfeb1jrs1dputzvmfvimk1ja2viu2nfsdfocdz1otdid053a0vqbnvnm1pwcxq4clvbww1psuyzwu1zamrlufvnddzv",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Simon Jordan REACTS to Netflix revealing AJ vs Jake Paul got MORE VIEWERS than Joshua vs Fury!",
       "url": "https://www.youtube.com/watch?v=XDTrJfP0nv8",
       "source": "talkSPORT Boxing",
@@ -2899,6 +2702,18 @@
       "tag": "International",
       "publishedAt": "2026-12-15T12:52:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxontr1x1flohdxm2jfam9ptxzjegxnq2hra2toz3pnsklrmjj2cei2yl81wmvkbuhcuuxznhnfqumzymleag04dgiwuunxa1llr3npa3dftgrpn1pycldix3vhu2z3atluagduu01zvvvkmnhwu1atn1lzmkfft3rmbmdky3u4ck9qavplmxnxctl5dgpzmwstufdn",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Agit Kabayel: Warum ein Kampf gegen Joshua schwierig ist",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZjJIaHducTVyTDlKLWltUjY1UTlSdnZsV1hsUHA4bmxjWmJNUjBQYXFwQU1lSWRfVGJZU3U2dGYtdnRzaFFNazUyc3prZkItU3dUSFduRUJlY0ZsUUtkaDZ6Tm41YjkyODJueWdIdlptZTZZaVdTSmNmZzJieTR1aUlXN2YxUy1idGtrdnY5MTNxaXlib0pOakc4RnNpalE3aUtWZkUtNWI?oc=5",
+      "source": "Sports Illustrated | DE",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-15T12:42:49.000Z",
+      "lang": "de",
+      "feed": "Google News (DE)",
+      "id": "ar:news.google.com/rss/articles/cbmiqafbvv95cuxozjjiahductvytdlklwltujy1utlsdnzsv1hsuha4bmxjwmjnujbqyxfwqu1lswrfvgjzu3u2dgytdnrzaffnazuyc3przkitu3dusfdurujly0zsuutkadz6tm41yjkyodjuewdidlptztzzavdtsmnmzzjietr1aulxn2yxuy1idgtrdny5mtnxaxlib0poakc4rnnpale3autwzkutnwi",
       "type": "article",
       "summary": ""
     },
@@ -3437,16 +3252,6 @@
       "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7HyNLt0p-kLmYqx3I-0EIQIyfOE=/0x96:2048x1248/800x0/images/La-boxeuse-algerienne-Imane-Khelif-avant-ses-debuts-professionnels-10-decembre-2026-2401057.jpg"
     },
     {
-      "title": "Boxing Fights, News, Opinion - Page 1049",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoOXlWa2FVX0lqQUdtNFNhcEJ3NW0xcGM1TjlHZnRiUDAtSjEyR3pKWnV3YWNMNTVBQWNoSzVwZ21JdHhkdElfcTZiSVhsbWVC?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-15T05:06:38.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiuefvx3lxtfbooxlwa2fvx0lqqudtnfnhcej3nw0xcgm1tjlhznriudatsjeyr3pkwnv3ywnmntvbqwnoszvwz21jdhhkdelfctzisvhsbwvc",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "‘Billy Loughnane runner will take all the beating’ – My Tuesday NAP",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPelpfZGhCUnNteU5mTUhaNE5JZVhEWlRvLXhnNmRiSndhN045UXdMc041emctaDRnRlVpSlF4dWdBZ090azhqR01URTRFS1ladUFpVkpxSkRPTmplMEY5OEZEVTJFVGhNZGVoNk5ieWZSWVNic09aaVhodEJETTl0OG9qbTctdEgwUDdkWW8ySlJjVTQ?oc=5",
       "source": "The Sun",
@@ -3491,16 +3296,6 @@
       "summary": ""
     },
     {
-      "title": "Henry Hardwicke - Spotlight Sports Group | All their articles | Page 5",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUtUZWpnQXFwd0R1RmRvUlQyLXZvX09hMUp6TTZTd0c2SFROVEtETUd0M3d2ZTdNbWEzVkJZbHJoUklzQ19ZSDFKRi1iVFJwdUFxeVpaSUh0WWFQMUNFdGljVlNDTmZGNlNHcjZQNGNvMVRCU2l3T3p6U3JzV2N5WA?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-15T00:04:24.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmigafbvv95cuxnqutuzwpnqxfwd0r1rmrvulqylxzvx09hmup6ttztd0c2sfrovetetud0m3d2ztdnbwezvkjzbhjouklzq19zsdfkri1ivfjwdufxevpasuh0wwfqmunfdgljvlndtmzgnlnhcjzqngnvmvrcu2l3t3p6u3jzv2n5wa",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "😂VINDICATED: DEVIN HANEY 2X (VADA) RESULTS NEGATIVE ALONG WITH PARO! HANEY STILL HIDING SOMETHING ?",
       "url": "https://www.youtube.com/watch?v=LAZ0xbwlXdM",
       "source": "Blue Blood Sports TV",
@@ -3529,16 +3324,6 @@
       "tag": "International",
       "publishedAt": "2026-12-14T23:15:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmikwfbvv95cuxnajrkmfdvutqwqvdoeuw5zly1sgpfnungdejsuun4skzadljnqvrfslbmzm1cu241anhndffnwhzrmkt5y3bpbnj6tunhmghibhfbum5as1zkd2dtrfd6mzdlq2fntghhrxhmnhzoc1jqsmhaae9xog8xu0tza0hpq3fhnwrxbe9rs25iwe9udeyzylu",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "McBurnie joins talkSPORT after he and Cundy mastermind best prank ever",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGlfbVlNLVNYUTYyM0U3RlhFQVVjYWpVUHhMaHFxYUxEVTNqeW1FMGFyMkctNjR6WUZfV3hPMDB1SEZsOXFfVGpqdVZ1R25Ma1R4OEtRTlVxZU5uYVR3Ynd3OVhGLUpEVXhhc2N2UmZRdUxuZThyNTlZRUFROC1zT3Z0RGhRNlQtMWtHWA?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T23:12:31.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmijafbvv95cuxqrglfbvlnlvnyutyym0u3rlhfqvvjywpvuhhmahfxyuxevtnqew1fmgfymkctnjr6wuzfv3hpmdb1sezsoxffvgpqdvz1r25ma1r4oetrtlvxzu5uyvr3ynd3ovhglupevxhhc2n2umzrduxuzthyntlzrufroc1zt3z0rghrnlqtmwthwa",
       "type": "article",
       "summary": ""
     },
@@ -3619,16 +3404,6 @@
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1796980798306662836/George-Kambosos-and-Gervonta-Davis.jpg"
     },
     {
-      "title": "Arsenal told to consider re-signing former star as January transfer priority named",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcldveFZqaUh4UjhQTERmcllRSnowZzBvNl9GRFJGb1d6REpXV2dqOGZnMkVQaDJSVG9mc1RwT1R4RE5WS0NOd1VJUklGR3BhRmNoZEVpaEt1RC1BMlRBODBzczgxdFMxUUp3ZkpWSEFqV3NHRnlMeS1BWmRVb2RDcWdvOGxyQnBOa2JZOVVlS084U3QzdU5EX2doaw?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T22:04:07.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimwfbvv95cuxpcldvefzqauh4ujhqtermcllrsnowzzbvnl9grfjgb1d6repxv2dqogznmkvqadjsvg9mc1rwt1r4re5ws0nod1vjuklgr3bhrmnozevpaet1rc1bmlrbodbzczgxdfmxuup3zkpwsefqv3nhrnlmes1bwmrvb2rdcwdvogxyqnboa2jzovvls084u3qzdu5ex2doaw",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "I cried watching online as Eamonn was laid to rest, says girlfriend Katie",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWZiakZlbUJrWkN3azV5OGlMWnlvYTJPcHFEbC1zN3pNNzJHZDZHTHp0RXFHdmhfT0k0Zk1WUkxDaHYyYUppV00tUmpwQUtIMkEyU2pWTDZpSVFWX2h6N3U0a1VFTm12UWZpc05TRjFaTXphZ29RaDNfYTM2YjRpTjdvTWVqMm8zYXI0eFI1dkZETWw5a3ZwOUhIUnREYW1HZmtMRldn?oc=5",
       "source": "The Sun",
@@ -3680,16 +3455,6 @@
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797252502495931368/Ryan-Garcia-and-Teofimo-Lopez.jpg"
     },
     {
-      "title": "Ipswich and Ed Sheeran to build brand new venue next to Portman Road",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlN6YVhRMUR0T3kzV1Z6ZHQ2WUFzanBTb2wtaHAwSFR0eFhWV3owS3czTzZBVHpIRlFMekNxYWhZUDU3RFFyM2luaTVmeWRYOXpfQ1VEeEFoYjNybGotRkJSTkpydGhiWmxTOTgzUzd5UW1zMVY4U2drS2Z2bzMySE1IdlBiNFhxZEE?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T21:06:35.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiigfbvv95cuxqmln6yvhrmur0t3kzv1z6zhq2wufzanbtb2wtahawsfr0efhwv3ows3cztzzbvhpirlfmeknxywhzudu3rffym2luatvmewryoxpfq1veeefoyjnybgotrkjstkpydghiwmxtotgzuzd5uw1zmvy4u2drs2z2bzmyse1idlbinfhxzee",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "🤦🏾‍♂️ FRANK WARREN PUSHING PATHETIC TYSON FURY PROPAGANDA!!!",
       "url": "https://www.youtube.com/watch?v=Sf9ju-JYZxE",
       "source": "HatmanStrikesBack",
@@ -3700,26 +3465,6 @@
       "summary": "#tysonfury Like, share, & subscribe.",
       "videoId": "Sf9ju-JYZxE",
       "thumbnail": "https://i.ytimg.com/vi/Sf9ju-JYZxE/hqdefault.jpg"
-    },
-    {
-      "title": "DAZN - Latest DAZN News | Page 4",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZUy1pamJfbGtKOHpJQ0kwMUZ0X3Y3U0FJUVlBWko4bWg3MTZydWYyNkpHT3NQYkg0MkxXN2ZhcHphbmhwam1QcWFkS3Z3QU1KaEE?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T20:36:10.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiukfvx3lxte5zuy1pamjfbgtkohpjq0kwmuz0x3y3u0fjuvlbwko4bwg3mtzydwyynkpht3nqykg0mkxxn2zhchphbmhwam1qcwfks3z3qu1kaee",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Hull stars booked for brutal trolling of Jamie O'Hara with mask celebrations after goals against Tottenham",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRW5ReVBWUTBibG5tbnBCNWwzQnpWTXJ2X3oxcEJ4TWJCZmRzbVVhcWVubERWbnRka2Ntb0cyLUR3SUprdGR0MnBIeEttMkowMFlFbWh2ZmRVV0V4aURGTjFLVFJtSnoyMHV5eU13RWJaSERpMjl3UjAxcVdnQkw0eklfZ3dXVXc5LWdv?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T20:35:46.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiiwfbvv95cuxprw5revbwutbibg5tbnbcnwwzqnpwtxj2x3oxcej4twjczmrzbvvhcwvuberwbnrka2ntb0cylur3suprdgr0mnbieettmkowmflfbwh2zmrvv0v4aurgtjflvfjtsnoymhv5eu13rwjaserpmjl3ujaxcvdnqkw0eklfz3dxvxc5lwdv",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Hull stars brutally mock Spurs cult hero in iconic goal celebrations",
@@ -3795,16 +3540,6 @@
       "summary": ""
     },
     {
-      "title": "https://talksport.com/sitemap.xml?yyyy=2026&mm=11&dd=18",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vblpnQTBwTzNHZTBPQXJ1eWlLVHhjdXdQQk44S19oZHpqeTBER3dWdTJoTXBFRlVTWUVFYUN1TmpESjhFbElXR3VMUW1DRy1hMDF3RlRPbjNMVUF4SS1xallHbHl4QQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T19:06:35.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmizkfvx3lxte9vblpnqtbwtznhztbpqxj1ewllvhhjdxdqqk44s19ozhpqetber3dwdtjotxbfrlvtwuvfyun1tmpesjhfbelxr3vmuw1dry1hmdf3rlrpbjnmvuf4ss1xallhbhl4qq",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Taylor Swift gets famous girl squad back together for New York birthday dinner as pop icon set for first Oscars nod",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcWVlVEpySldGcGI0dHJjZFVaS2RRazNqcFQxTks3VGpibThaWWZuU01tMFpZR1E5TUlVRkpGdmVEbTQ2Q1NUVzB1RTZDdE9KOGZiVkt2YkVvandRUThCRjFhaWlqMDJtWDBNSlk4bDJUdUFqdUFhVmt4bENzMjNZa0dydjhobHFOTlBBQWswZXkzQQ?oc=5",
       "source": "The Sun",
@@ -3858,16 +3593,6 @@
       "thumbnail": "https://i.ytimg.com/vi/LBHDiObRDGY/hqdefault.jpg"
     },
     {
-      "title": "'Silly little boys' - Jordan slams 'imbecilic' Palmer and Rogers",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSm9WVEVYbEI4eWc1dXlycXctVTNrSTkwUzVCQm95NkRKQlpraWFRZXVPMkNxa0lSVXlmRVlEdGswU0lHYnI3TjdIS3pTQWdIYVFDNFhxX1d2V0F0QUoyOHZiN3Znel9nODRpc0lsOHZhNkR3RUlYM3JKaVU1eGhydm1Bd290cHcya0pzOHdpWWlQOUY3dEF5eUV2amdKY1F3?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T18:13:44.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmioafbvv95cuxnsm9wvevybei4ewc1dxlycxctvtnrstkwuzvcqm95nkrkqlprawfrzxvpmknxa0lsvxlmrvledgswu0lhyni3tjdis3ptqwdiyvfdnfhxx1d2v0f0quoyohzin3znel9nodrpc0lsohzhnkr3rulym3jkavu1eghydm1bd290chcya0pzohdpwwlqouy3def5euv2amdky1f3",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "\"FRUSTRATION!\" Johnny Nelson REVEALS why he WALKED OUT of Tyson Fury vs Anthony Joshua!",
       "url": "https://www.youtube.com/watch?v=i3SWW3azBRU",
       "source": "talkSPORT Boxing",
@@ -3878,16 +3603,6 @@
       "summary": "Jeff Stelling & Ally McCoist are joined by Johnny Nelson as they reflect on Anthony Joshua vs Tyson Fury.",
       "videoId": "i3SWW3azBRU",
       "thumbnail": "https://i.ytimg.com/vi/i3SWW3azBRU/hqdefault.jpg"
-    },
-    {
-      "title": "Ex-EFL striker spared deportation after lengthy jail sentence over laughing gas offences",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRWxPYXJXNXB0S2RFOGdCOE5Sdmx1dG45UHdYZng4RW1FWkFsWHU1d3lUZy11WERqemRlNzdLRXlXWDYwc0RWam0zNHRvQ3FRZG5MMGd4Wkd1WjdZZmpwejBhMjJYSU1iMnhMdWxtUlJuQWsyMFpSUW0wb1dFa3pGY0ttR3k0VWlLZFZnTW9idlNJLUNTSmFUNlZR?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T17:45:26.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxprwxpyxjxnxb0s2rfogdcoe5sdmx1dg45uhdyzng4rw1fwkfswhu1d3luzy11werqemrlnzdlrxlxwdywc0rwam0znhrvq3frzg5mmgd4wkd1wjdzzmpwejbhmjjysu1imnhmdwxtuljuqwsymfpsuw0wb1dfa3pgy0ttr3k0vwllzfzntw9idlnjluntsmfunlzr",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Boxing Schedule 2027: Ryan Garcia vs Teofimo Lopez, Daniel Dubois, and Moses Itauma",
@@ -3923,16 +3638,6 @@
       "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/12/gettyimages-2292700628.jpg?quality=90&strip=all&crop=0%2C4.2911405399856%2C100%2C91.417718920029&w=1200"
     },
     {
-      "title": "Betfair punter turns £19 into £240,829 in nail-biting finish at Newcastle",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EckVxRHJnQ1BmSk9SbGhTN2ZiUkhLcmlienRGNDJCM1NDYmVZWkphRVpzLU1qSE15c2J4QUg4dWVQMkJxXzdPTFcxR016cmFrRVkyQnZaY0kwWF9iZG56Mk9KZUlFMUVnTTd4cUZpZnc0cXI2VG42TURMRQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T17:09:20.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmie0fvx3lxte1eckvxrhjnq1bmsk9sbghtn2ziukhlcmlienrgndjcm1ndymvzwkphrvpzlu1qse15c2j4qug4dwvqmkjxxzdptfcxr016cmfrrvkyqnzay0kwwf9izg56mk9kzulfmuvnttd4cuzpznc0cxi2vg42turmrq",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Frank Warren blames referee Howard Foster for 'awful' Joshua-Fury fight",
       "url": "https://www.boxingscene.com/articles/frank-warren-blames-referee-howard-foster-for-awful-joshua-fury-fight",
       "source": "BoxingScene",
@@ -3955,16 +3660,6 @@
       "thumbnail": "https://i.ytimg.com/vi/fy2SnbJWMbM/hqdefault.jpg"
     },
     {
-      "title": "Ex-EFL star and Arsenal youth player set for first international call-up after obtaining new passport",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdm9PWExsV2lrSHVlZHlEWWp0eUt2NzlyWkdyNHE4X1dnNDdVN3J1VTJ0eGdUUXBGbU1MTW9QRm01ZHBPczBPRVVnWjZLRURzNXFVRFJERzA0cG5BTWRDbTR1dlF0R0NiS3NfeVljMUNydjM0NElDYVlfQlc3VGV1bFNReXNZZHhLcHM4N0I1Sm4wTC1oTmRPekxkVGpBVDA?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T16:54:26.000Z",
-      "id": "ar:news.google.com/rss/articles/cbminwfbvv95cuxodm9pwexsv2lrshvlzhlewwp0eut2nzlywkdynhe4x1dnnddvn3j1vtj0egduuxbgbu1mtw9qrm01zhbpczbprvvnwjzlrurznxfvrfjerza0cg5btwrdbtr1dlf0r0nis3nfevljmunydjm0neldyvlfqlc3vgv1bfnrexnzzhhlchm4n0i1sm4wtc1otmrpekxkvgpbvda",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Shields reveals shock attempt to win third Olympic gold medal in LA",
       "url": "https://www.skysports.com/boxing/news/12183/13623843/claressa-shields-is-serious-about-targeting-a-third-gold-medal-at-la-olympics-says-promoter-dmitriy-salita",
       "source": "Sky Sports Boxing",
@@ -3982,16 +3677,6 @@
       "tag": "International",
       "publishedAt": "2026-12-14T16:40:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmijwfbvv95cuxoeulqdhblrud0ulbqrs1qedbtqmdmotfxvhhztmtttmrhtdh0x2zlbulja3vrbfuyrllyvlq3snprz2wwbne1a3zizhj6ww5ovezpog82atczqxlmm0l5rnpqvmnuvfn2bm1fnunwsgzazndyzefwsuu5sglxaev6nhrss1e4dxp1egphyxlgna",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "King George VI Chase betting preview: Favourites, odds and tips",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ2dxMUVCWmxqYngteVdrVmJUbGxjQk1Ielk1ZENRQ0MxT2xhOUxPRkthNUpJSjVuTkxDdFp4VGNsZFExTy1UTE5sdGRmdFJuWFdnVXZOeGR6SGxyZ0RFeEpuZTR4LWZvNERrdU1qYUdPMHBkbWxjM3lfN196UncwSEllUUdCQWt6V2Y2N3czaVRxa3RDT1lPbmVn?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T16:21:04.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxoz2dxmuvcwmxqyngtevdrvmjubgxjqk1ielk1zenrq0mxt2xhouxprkthnupjsjvutkxddfp4vgnszfexty1ute5sdgrmdfjuwfdnvxzoegr6sgxyz0rfeepuztr4lwzvnerrdu1qyudpmhbkbwxjm3lfn196uncwselluudcqwt6v2y2n3czavrxa3rdt1lpbmvn",
       "type": "article",
       "summary": ""
     },
@@ -4027,26 +3712,6 @@
       "type": "article",
       "summary": "Just before the Tyson Fury vs Anthony Joshua fight took place over the weekend, Ring Magazine caught up with Oleksandr Usyk who was accompanied by Turki Alal…",
       "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/11/gettyimages-2302452579.jpg?quality=90&strip=all&crop=0%2C12.514961251195%2C100%2C74.97007749761&w=1200"
-    },
-    {
-      "title": "Real Madrid and Vini Jr heading for 'amicable divorce' as Arsenal told new price",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONGpDSFZ6aDFvTjZjREcxVHhxNk40SWluOVQ2TU05ZGRlUFJXczN4dGV1UjRnYkdPWEZEd1lkLW0zTU52c0d1TlgzcURsazZUMkJ1M3hVamNzUm9oNThyT2xGT05PX3p4Z256Wmg4WWVBNzZ4TWliYkRqd2ljcm0zbTNlaExYUHdHNlY4LVpjdTNnT0JLRnpQMjNsaE8?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T16:07:43.000Z",
-      "id": "ar:news.google.com/rss/articles/cbminafbvv95cuxongpdsfz6adfvtjzjrecxvhhxnk40swluovq2tu05zgrlufjxczn4dgv1ujrnykdpwezed1lklw0ztu52c0d1tlgzcursazzumkj1m3hvamnzum9onthyt2xgt05px3p4z256wmg4wwvbnzz4twliykrqd2ljcm0zbtnlaexyuhdhnly4lvpjdtnnt0jlrnpqmjnsae8",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Is there darts on Xmas Eve and Boxing Day? Festive World Championship schedule",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUHRiU2k0M2lZNVE3SG9Dcjkwb3hrdGk0c2NZZzJkR3M4SThQTVBKUTNXb3AxVDhvUWNnRC1EYXFzclFwOHkxNk9nN1ctSjhORWdRamhGVXRULW4zemNkZ2o3QWRyM0hjV1lNMDZ4d0FJc1drLWxDTFJGejBLT1A5b0JwZEFsZzlwY3gzaA?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T15:57:47.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmijafbvv95cuxnuhriu2k0m2lznve3sg9dcjkwb3hrdgk0c2nzzzjkr3m4sthqtvbkutnxb3axvdhvuwnnrc1eyxfzclfwohkxnk9nn1ctsjhorwdramhgvxrulw4zemnkz2o3qwrym0hjv1lnmdz4d0fjc1drlwxdtfjgejblt1a5b0jwzefszzlwy3gzaa",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "\"I've spent the last 12 months dog walking you around like a poodle!\" Eddie Hearn responds to Dana",
@@ -4187,26 +3852,6 @@
       "summary": ""
     },
     {
-      "title": "Hull vs Tottenham 25/1 bet builder tips with Midnite",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRFo2YlV0dHREai1wcEc4eGk2Z3N3aVVGamtLVVROdWxrektpVml0X3dDZXlXRHZwRmZrNTgtdENSa0lUUmIxUldoQ2lZOFZVWE5FVzFVUVdHMDdlMkJvWFV3dnBZdGNrQVIyV2plMTVwdlJ0UUlxOUVDemM1WlBERG1HdUU?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T15:17:09.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmihafbvv95cuxqrfo2ylv0dhreai1wcec4egk2z3n3avvgamtlvvrodwxrektpvml0x3ddzxlxrhzwrmzrntgtdensa0luumixuldoq2lzofzvwe5fvzfvuvdhmddlmkjvwfv3dnbzdgnrqviyv2plmtvwdlj0uulxouvdemm1wlberg1hduu",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Bears eye imediate signing for injured star to give Caleb Williams boost",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeU5SMk9wNlJWQU5YOU9lcV8zVVVORE5kZDliWWFkREFSNjBaU1dpbnlNTnQ3Zm5LX3BvbXZ6cTVMNGNLUDlCSXlnUlZtRUlTWXlIeXFUV3cxeUhWaGxKQ3h5aXQ2RUE0ZkprbmI2V1c0MmNOWTZjRWI1ZFJSY09WVGtET2RITmVqMDNjZXdXNXNaZ05FUVlkOWw3TnpZYTR1aFJkMg?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T15:13:16.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmipafbvv95cuxneu5smk9wnljwqu5you9lcv8zvvvore5kzdliwwfkrefsnjbau1dpbnlntnq3zm5lx3bvbxz6ctvmngnludlcsxlnulztrultwxliexfuv3cxeuhwagxkq3h5axq2rue0zkprbmi2v1c0mmnowtzjrwi1zfjsy09wvgtet2ritmvqmdnjzxdxnxnaz05fuvlkoww3tnpzytr1afjkmg",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "‘So close, yet so far’: Tim Tszyu says he’s still determined to carry on after knockout loss to Erislandy Lara",
       "url": "https://www.badlefthook.com/boxing-news/121203/tim-tszyu-says-hes-still-determined-to-carry-on-after-knockout-loss-to-erislandy-lara-boxing-news-2026",
       "source": "Bad Left Hook",
@@ -4218,36 +3863,6 @@
       "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/12/gettyimages-2309613094.jpg?quality=90&strip=all&crop=0%2C10.742080196763%2C100%2C78.515839606475&w=1200"
     },
     {
-      "title": "Best horse racing betting sites December 2026 – Bonuses, tips & odds",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uZTUtaDJPVTIxYnlKMjhBa0xJc0JmQmZYWFZmVDNNdm5ROHotMWpveGY1ZGlxdERwUXB0MnhiUHJzQ1lsQkhrUW9rSkVudnB3WWx1anZ3VE9EWnhvbkEyTkxZTVdIRDlrbkZPMWkwNEhfRjhCbHRPblpR?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T15:05:57.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiekfvx3lxte1uztutadjpvtixynlkmjhba0xjc0jmqmzywfzmvdnndm5rohotmwpvegy1zglxderwuxb0mnhiuhjzq1lsqkhruw9rskvudnb3wwx1anz3ve9ewnhvbkeytkxztvdirdlrbkzpmwkwnehfrjhcbhrpblpr",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Best betting apps – Tested & Ranked for December 2026",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxdTZ1bUZqcHo0ZlF2bm5RSEhYRm1YMGJwbkJQYU8zaGx0WUlwYjJJTzljZXFHU3pNZ2tkRG0yMkI3X0Z6ZVVSZW52N2luSzlqeW1UTTBHaDRMWGVqUW1rdg?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T14:55:28.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiyefvx3lxtfaxdtz1buzqcho0zlf2bm5rsehyrm1ymgjwbkjqyu8zagx0wulwyjjjtzljzxfhu3pnz2tkrg0ymki3x0z6zvvszw52n2luszlqew1uttbhadrmwgvquw1rdg",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Best free bet no deposit offers December 2026",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81d3pVOXNpRXlxUzVtV3R0UUc5dnVHZnhwRmp5WkYydTduNnJBbnR3ZzJ6TUN0amhzY2t2M2dtajMtZTBVYV9icmRJRm50dWdvaEV1cUtFS2dfNjcwQW42UjNlNWRZcDI0WE1YNTIzSFVCUQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T14:54:32.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmickfvx3lxte81d3pvoxnprxlxuzvtv3r0uuc5dnvhznhwrmp5wkyydtdunnjbbnr3zzj6tun0amhzy2t2m2dtajmtztbvyv9icmrjrm50dwdvaev1cutfs2dfnjcwqw42ujnlnwrzcdi0we1yntizsfvcuq",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Tim Tszyu’s heartbreak on a sobering day for Australian boxing",
       "url": "https://www.boxingscene.com/articles/tim-tszyus-heartbreak-on-a-sobering-day-for-australian-boxing",
       "source": "BoxingScene",
@@ -4256,16 +3871,6 @@
       "id": "ar:www.boxingscene.com/articles/tim-tszyus-heartbreak-on-a-sobering-day-for-australian-boxing",
       "type": "article",
       "summary": "Liam Wilson kept a promise to his late father as Tim Tszyu's title dream ended cruelly."
-    },
-    {
-      "title": "Willie Mullins’ brother makes amazing call to racehorse owner live on air to land gamble",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYjVKR2pnWnBCUXh3Q3VMM1J3dEJVemxuQ252SWR3eXZuZkUwQzZHOGtUS3FsbTJEMi1odjFsZnU0aGdTTXk3TE1zWkhzQm44R09YcV9XbzlRVkI0dUpDMU9LekVLeFY5RGJHNGJoQTBIUlltcXpxaEtaaEY4Ym1xNW1IbF8zRFh6Rzdyc2xZTjVaN2l1NTNJWGtyNkEwcVR2TlFCZVdCbklfY2VpLXNEbzBRZ19vU1dDZEEyZkwzM1MwQQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T14:51:09.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiwgfbvv95cuxpyjvkr2pnwnbcuxh3q3vmm1j3dejvemxuq252swr3exzuzkuwqzzhogtus3fsbtjemi1odjfsznu0agdttxk3te1zwkhzqm44r09ycv9xbzlrvki0dupdmu9lekvlefy5rgjhngjoqtbiulltcxpxaetaaey4ym1xnw1ibf8zrfh6rzdyc2xztjvan2l1ntnjwgtynkewcvr2tlfczvdcbklfy2vplxnebzbrz19vu1ddzeeyzkwzm1mwqq",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Rooney returns to MOTD and immediately notices 'unfortunate' truth about Man Utd",
@@ -4345,16 +3950,6 @@
       "summary": ""
     },
     {
-      "title": "Man City-bound teenager makes USMNT history after being 'blown away' by Rayan Cherki endorsement",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY0VNcU51Ql8yWjhyQ3JBaVdNX1hjdjhlX1YzLTRpNGxlVEdpT25zZXNzUGhaVld6Mm1rSDMzRjZ0dW1XTTBCVWtPcHFYY2NSLVhGNnJzOXZ5bE15Qi1kUHRmejJQMzJCdGc1MUFHa1l3ZmVUaVZ0bUpadm92SjB2NWptSnVRMno4Q1VRLWNEaUJiN2ZzNmZ6VVhWRERnTy1KOFpj?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T13:57:47.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiowfbvv95cuxqy0vncu51ql8ywjhyq3jbavdnx1hjdjhlx1yzltrpngxlvedpt25zzxnzughavld6mm1rsdmzrjz0dw1xttbcvwtpchfyy2nslvhgnnjzoxz5be15qi1kuhrmejjqmzjcdgc1mufha1l3zmvuavz0bupadm92sjb2nwptsnvrmno4q1vrlwneaujin2zznmz6vvhwrernty1kofpj",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Euro giants reveal £180m plan for new ground that's smaller than current one",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43bGpSVDFubll6ZUh4NnZWNlh5NEpyZVBlTnF4X3g4Nzd0T0lQems0UTR4QkN2UXRYLTRZQlZDRVNiejNKakd1X1BVczNfelZoT2UxX1FtaF9yZ3lXSUhydzliSmR6VGNwTmplOS1mU2h4bnlJVmdVdVpod2E4Zw?oc=5",
       "source": "The Sun",
@@ -4386,32 +3981,12 @@
       "image": "https://i.dailymail.com/1s/2026/12/14/13/113076803-0-image-m-70_1797254051104.jpg"
     },
     {
-      "title": "Man City appeal latest: Enzo Maresca not wasting energy as club lawyer confident of result",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMUJyTlJ1NUpDNjFCRzFwYmt3ZTR2T2F1MkphTER3VVhfc2ZQRFRPb1hIYXpoOWpxTllHajM3Q1U3ZFZaUktwUWZ1NWJGdVB3LS1uNEdQc3JDUG9JNEFqNS12bkpPMjl6aGgyMmlwa3ozVnp4VGxoeFlVUllDd200a2xjQTFIT3dMYXlZZ0FNQWtLQm5VVVBj?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T13:36:01.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmilwfbvv95cuxomujytlj1nupdnjfcrzfwymt3ztr2t2f1mkphter3vvhfc2zqrfrpb1hiyxpoowpxtllhajm3q1u3zfzauktwuwz1nwjgdvb3ls1unedqc3jdug9jnefqns12bkppmjl6aggymmlwa3ozvnp4vgxoeflvulldd200a2xjqtfit3dmyxlzz0fnqwtlqm5vvvbj",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Inside Anderson’s feud with 'numpty' Wayne Mardle as Scot tears into pundits",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONFRUcTAwSDhsOE9PdGE4R1gyLTVZR09mdXJKN2VhUmpGdjVoeEZ4eXZjTmtlcWVYcjhpdWV5UjNTX05NVml5Z0xLOVdmbnJxQURqaWhyRmItdm81WFAtRDJlU3dRZHltT0hzb0ZmOGhEenMtTlRFM2tUd3dIZ0JNTEU0NV9rMHFPME5oUHlwV2ZTYkQ1d0wtVkloY01VNmtLRW1qZ2RR?oc=5",
       "source": "The Sun",
       "tag": "International",
       "publishedAt": "2026-12-14T13:16:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmipgfbvv95cuxonfructawsdhsoe9pdge4r1gyltvzr09mdxjkn2vhumpgdjvoeez4exzjtmtlcwvycjhpdwv5ujntx05nvml5z0xlovdmbnjxqurqawhyrmitdm81wfatrdjlu3drzhltt0hzb0zmogheenmttlrfm2tud3diz0jnteu0nv9rmhfpme5ouhlwv2ztykq1d0wtvkloy01vnmtlrw1qz2rr",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Carabao Cup semi-final draw date, time, ball numbers and how to follow",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWUl1a0E5MTZsTDJfMjJlRUhxWDVwT0hrdUo5YmZ3MFNQQ1RZaVdmV0czODROQXVVNjFkcmV2TXN6QlkwM1NGcFJWakt1cGZpS0lwelc5aF8wbUpFSWY4alpiX0R3TUFfOERLdlNXS09EMnl1T0MyU2pEbnRRVURoVjFMejFmNzhRb3NTOGtwOVkzdDBD?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T13:14:41.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxowul1a0e5mtzstdjfmjjlruhxwdvwt0hrduo5ymz3mfnqq1rzavdmv0czodroqxvvnjfkcmv2txn6qlkwm1ngcfjwakt1cgzps0lwelc5af8wbupfswy4alpix0r3tuffoerldlnxs09emnl1t0myu2pebnrrvurovjfmejfmnzhrb3ntogtwovkzddbd",
       "type": "article",
       "summary": ""
     },
@@ -4447,16 +4022,6 @@
       "type": "article",
       "summary": "In the first of a new series where Oliver Holt recalls seismic sporting events he witnessed first-hand, he relives a boxing blow-up with 'I'll f*** you' thre…",
       "image": "https://i.dailymail.com/1s/2026/12/11/13/113033607-0-image-a-41_1796996742420.jpg"
-    },
-    {
-      "title": "Emmanuel Petit: I would fight Man United players in dressing room if I was their teammate",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQllWOVBHWW1Qb3k4dEtxSUJjaVRTcHFqMHg1dnBGemthTkpEOEV2bjdNa1U0Z1dtVHdWVTRfU0tPVWhGV3RIcjZxNGRhZkhDVDFLbFFNMFB0Z2RicFdhRHY0cnltWm0zMW5WaWdtWWdVcTBwQnFUaGFSa3YzNnRGUlVsUUlNSkdBLUQ1Y2tBanVhWHh4aXBmNUF6LTZVdw?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T13:03:01.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmingfbvv95cuxoqllwovbhww1qb3k4detxsujjavrtchfqmhg1dnbgemthtkpeoev2bjdna1u0z1dtvhdwvtrfu0tpvwhgv3ricjzxngrhzkhdvdflbffnmfb0z2ricfdhrhy0cnltwm0zmw5wawdtwwdvctbwqnfuagfsa3yznnrgulvsuulnskdbluq1y2tbanvhwhh4axbmnuf6ltzvdw",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "\"NOT A FAN!\" Dave Allen SLAMS Fury's training team after Anthony Joshua defeat! | 🎙️ The Verdict",
@@ -4543,32 +4108,12 @@
       "summary": ""
     },
     {
-      "title": "J.J. Watt issues C.J. Stroud verdict that Houston Texans fans won’t want to hear",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTd4Y09yMXBlWktWSkRWYzg2WU9UN1hrbnh6cDZtX2NRQ2toMDAwRkZTRTRyRGFCVGtUVG90Y2g1RHBBOXJqRVFJS2dyc25jZXNXaVdmcXVDa2lHRjBBc09lZlZsOW5TUHcwQV8zdFJYRndRSVUxWVV6bnB6TkIwSFJVVml5RkZiZW0yNTFLNEJKbzBQVTYzb3RFM0NEZw?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T12:23:07.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmingfbvv95cuxnvtd4y09ymxblwktwskrwyzg2wu9un1hrbnh6cdztx2nrq2tomdawrkztrtryrgfcvgtuvg90y2g1rhbboxjqrvfjs2dyc25jzxnxavdmcxvda2lhrjbbc09lzlzsow5tuhcwqv8zdfjyrndrsvuxwvv6bnb6tkiwsfjvvml5rkzizw0yntflnejkbzbqvtyzb3rfm0nezw",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Viktor Gyokeres told to 'make it difficult' for Mikel Arteta by former Arsenal star who says striker is 'overthinking'",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFllRzh1dXcyU3NmTHI5czJFSHozYk1JaEg2ZTlnV0lNb2NaUmYxUzlYc1c2dHRRV3NmNFNLNTlXbk5TV3ROaXlHbXZqc2VTV0dXWmw1dGFuMFN0R2VIUTUwVVFSZGQzX1NodzFOb3ZyNmwxc2lYcGpDR0tsdzFLU2thNjd2N0NibE1BczBsTGVRbWlDRkV6ZVZlTFR1aFNLZW1v?oc=5",
       "source": "The Sun",
       "tag": "International",
       "publishedAt": "2026-12-14T12:18:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmiowfbvv95cuxqwfllrzh1dxcyu3nmthi5czjfshozyk1jaeg2ztlnv0lnb2naumyxuzlyc1c2dhrrv3nmnfnlntlxbk5tv3roaxlhbxzqc2vtv0dxwmw1dgfumfn0r2viutuwvvfszgqzx1nodzfob3zynmwxc2lycgpdr0tsdzflu2thnjd2n0nibe1bczbstgvrbwldrkv6zvzltfr1afnlzw1v",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Travis Kelce was right to call out Andy Reid to save stumbling Chiefs' dynasty",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUlZ1Y1RuYVoxS2otMnZYZXczTFZoWklUTEFCMTdCT2JPMzZTVjdrNW5JMkNkbHdfUXhoV1Njc3ZyR0g0ZWhuM0RMRktHMXkzLWVyeHBULVBHMVlrei1ic0cxSGNYZXgxOXpZd2RLMzkyVGRTck9pWW04OE1lbzBrenE4UXJpbzgtRGZoaGVvV015dDZmM1FmWnExSUx5Qm5V?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T12:15:25.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmioafbvv95cuxqulz1y1ruyvoxs2otmnzyzxcztfzowklutefcmtdct2jpmzztvjdrnw5jmknkbhdfuxhov1njc3zyr0g0zwhum0rmrkthmxkzlwvyehbulvbhmvlrei1ic0cxsgnyzxgxoxpzd2rlmzkyvgrtck9pww04oe1lbzbrene4uxjpbzgtrgzoagvvv015ddzmm1fmwnexsux5qm5v",
       "type": "article",
       "summary": ""
     },
@@ -4590,26 +4135,6 @@
       "tag": "International",
       "publishedAt": "2026-12-14T11:58:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmijgfbvv95cuxpew1rvevnzhploflhywzjrv9wtzy1b2owcdjwqtjkul82deloymdqc3q0y1lqrg41ndlmnuvmdw52z2llyzjzlvvwvkfxnnfuzw5zrddzqwtju3q3belplvrpbnkyzzrpmfdfb2u5nuzqnkp6xzzlsne0ec1eshyxyk5dd0ztqwjbylkzqnpn",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "$200m stadium project underway after loss-making franchise’s ‘forever home’ hit by delay",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSG5hZHZ2SnB5TTQ3X05DOHRsR2ZnbkJnczhwSXYyRlNadkxfYzZqSXF5U1lNSzhlX1hHODZ4U1FPX3BESXR2b1ZYMVVNTnVLbXhmeUtselZ6T0FjZTlDTUJQTFdDSVhaREZMSU9ielRTZFBDbDJnZk1ZR0UxUVFPcmkwRGtET2FCNlBEY2puUVFRQQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T11:55:45.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmikgfbvv95cuxnsg5hzhz2snb5ttq3x05dohrsr2znbkjnczhwsxyyrlnadkxfyzzqsxf5u1lnszhlx1hhodz4u1fpx3besxr2b1zymvvntnvlbxhmeutselz6t0fjztldtujqtfddsvharezmsu9ielrtzfbdbdjnzk1zr0uxuvfpcmkwrgtet2fcnlbey2puuvfrqq",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "37-cap England man warned he’s ‘miles off’ being recalled to Thomas Tuchel’s squad",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRS1ZbGdTb0J3TzdkMndWb3hIa1lVdUcyNURnNTA5dks1bzFXWi1SY3YwR3RzeE0yNnh0WmJxUWV4U2JfbGJZM2ZhQ0FDbDZ0Z2JLSFZpdzRpZHhxT1BXaDBvUGY0eGkzbzk3dHdJN1d3U1o2YmR5STc5a3RYYW9md0plZkJ3RkIyY3I1NHE0NU81VXVhQXlydWVn?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T11:55:38.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxqrs1zbgdtb0j3tzdkmndwb3hia1lvducynurnnta5dks1bzfxwi1sy3ywr3rzee0ynnh0wmjxuwv4u2jfbgjzm2zhq0fdbdz0z2jlsfzpdzrpzhhxt1bxadbvugy0egkzbzk3dhdjn1d3u1o2ymr5stc5a3ryyw9md0plzkj3rkiyy3i1nhe0nu81vxvhqxlydwvn",
       "type": "article",
       "summary": ""
     },
@@ -4691,56 +4216,6 @@
       "summary": ""
     },
     {
-      "title": "Cris Collinsworth stunned by Bills star's 'bonehead play' as history-making Josh Allen trolls Packers fans",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ0haSlByaXdlbTZnS0E3eVdkei1Rc01rSng4RzNLOGtRQUFzQTVaNGlUSDhiWFpPYS04OVo3QWRpcFpxUTlOT2Fpd3FaVFN0eXBmMnlDem0tbHdTaXB4WDM3RU9rZUh1SzFBeVVnYnhueGpGV1M5Wkw0SURkN3BFRU9rTnJSaHI1NUF4QXJtN3NSS05RdHF3Y3V3?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T11:27:29.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxnq0haslbyaxdlbtzns0e3evdkei1rc01rsng4rznlogtrqufzqtvanglusdhiwfppys04ovo3qwrpcfpxutlot2fpd3favfn0exbmmnldem0tbhdtaxb4wdm3ru9rzuh1szfbevvnynhuegpgv1m5wkw0surkn3bfru9rtnjsahi1nuf4qxjtn3nss05rdhf3y3v3",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Tom Brady trolls Rob Gronkowski about his Christmas gift amid Brock Purdy admission",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzFXMERPNWRvV0xma2ROUTVtN2l6aWQ5Tk9MWHhXNzkyaXh4SGtCbFktUHI5T2Z3SGFZT0lDRWcxa3MwNFN6TUVfR09VQ3YxOC1KelVETlJOalRHdk5QYXBHX2pqcVo0RUdZNU9qQ0RCSzZDNm5PVHVlU0RjRWN6X2NmWDcza3FyYmFfaFBXbS1LeXlnQmQ4ZEdGZm0?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T11:03:51.000Z",
-      "id": "ar:news.google.com/rss/articles/cbminafbvv95cuxpzzfxmerpnwrvv0xma2routvtn2l6awq5tk9mwhhxnzkyaxh4sgtcbfktuhi5t2z3sgfzt0ldrwcxa3mwnfn6tuvfr09vq3yxoc1kelvetljoalrhdk5qyxbhx2pqcvo0rudznu9qq0rcszzdnm5pvhvlu0rjrwn6x2nmwdcza3fyymffafbxbs1lexlnqmq4zedgzm0",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Mauricio Pochettino told to follow Alex Ferguson advice for January transfer window to save Man United's season",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlRvMFk0SUlrM2JaQUpNRnhVVGNsWmNPZHl6RVROQ1FrdEk3M2kxWU1JLThoUnM2eWpkLWZGWmdvYUVYV0pIX2ZYT01icmt6RXpTMmxNSXB6dy1nSFVvTjFRazhoMEVfNVlpUEgxdWF5TFVjMUJBWVVMTjNQcDRGbllXckZ5TjByVXhhd2xndlhuemc?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T10:58:21.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmikwfbvv95cuxqulrvmfk0sulrm2jaqupnrnhvvgnswmnpzhl6rvroq1frdek3m2kxwu1jlthounm2ewpklwzgwmdvyuvyv0pix2zyt01icmt6rxptmmxnsxb6dy1nsfvvtjfrazhomevfnvlpuegxdwf5tfvjmujbwvvmtjnqcdrgbllxckz5tjbyvxhhd2xndlhuemc",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Monday horse racing tips: Best bets at Plumpton from Tom Lunn",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcnhNb2RRNF9kNEQxeHBGeHR5UzhYc0EtRzZlR2lPWmJYbHhoMWFJeEJGbHpLN2dNMUdQRVRjZ0lPYWJINTZGX2xFMHZtQkdIczdVVXVXREs5cFpBaEU3SkN1dEx6TFhzLVRvU2VRUU8wbGNtLWp4WEl3VFkxWXdiNEFhTTA2cDg?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T10:44:16.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmihwfbvv95cuxqcnhnb2rrnf9kneqxehbgehr5uzhyc0etrzzlr2lpwmjybhhomwfjeejgbhpln2dnmudqrvrjz0lpywjintzgx2xfmhztqkdiczdvvxvxres5cfpbaeu3skn1dex6tfhzlvrvu2vruu8wbgntlwp4wel3vfkxwxdinefhtta2cdg",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Shedeur and Stefanski share exchange before Browns star's message to dad Deion",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUGJNZ0w5WVpua1p0LXdIblBMazEweVpPbzhtQXltdmR6SDVjX0xPU3V4TF90b01jdG5MWHVNd2RSdFQ3OW9aYzVPNlhMLTNPLWF2aVBGQWVtU1R4TW5fT0xYOXRMaWFUTmJ0dm04Ui1oQzBQSURkVU84b3J3endfdkhXN2lXQlU0a1hqUEMyOUd4aHdROS1EZWl0LTEyN2Y1ak1yZHZPNno?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T10:39:10.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiqafbvv95cuxpugjnz0w5wvpua1p0lxdiblbmazewevppbzhtqxltdmr6sdvjx0xpu3v4tf90b01jdg5mwhvnd2rsdfq3ow9ayzvpnlhmltnplwf2avbgqwvtu1r4tw5ft0xyoxrmawfutmj0dm04ui1oqzbqsurkvu84b3j3endfdkhxn2lxqlu0a1hquemyoud4ahdros1ezwl0lteyn2y1ak1yzhzpnno",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Super League's partnership with NRL 'done' with games set to be on new streamer",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tbkxKT3VQWnZaNi1tZENpMXJIUzcyVzZLT1JUeFJnMjhPSk1EdFRTVzJ3Y1UzdWk0V0dXUV9VbzJNVFBsSGdvLW9OaUZmVTFUSFdDeHNnTXBET2duVFVPY3U0ZUFqZUFPd1BEaDJ6NkZOTndDRUZWaEtSc2ttUVE?oc=5",
       "source": "The Sun",
@@ -4751,32 +4226,12 @@
       "summary": ""
     },
     {
-      "title": "Cain Velasquez gets first bout since prison release against UFC champion",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWnNhcG9MTm9lZ1Z0bDhRRl9GM3dBblZzNkI4M1RUdjBqVFo0RkJOdXpjcnBHR0FDWGlRMldrQ2xGSkZINVc5SDNzZk5tcnFKT3pIYUhrU3NFUVJfLVlXRnQwdjhKdDVieE1ZM042ME4tVzM2TU5nekRnWTVnbjVGdmpua3dKVkpDaUJ6Y2R3T0ZhdUdwMi1V?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T10:26:29.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmilwfbvv95cuxqwnnhcg9mtm9lz1z0bdhrrl9gm3dbblzznki4m1rudjbqvfo0rkjodxpjcnbhr0fdwglrmldrq2xgskzinvc5sdnzzk5tcnfkt3piyuhru3nfuvjflvlxrnqwdjhkddviee1zm042me4tvzm2tu5nekrnwtvnbjvgdmpua3dkvkpdauj6y2r3t0zhdudwmi1v",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "M25 closed over lorry fire with drivers stranded in FOUR-mile queues as firefighters tackle blaze",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JWGhEdHpabEk1c0VSWEEzbXJFc2RQOUVOckFNNUQzMzRoZ09IaV9NUjJVMFluM0ZUSHFNYi1mVklUOFl4Vy1sV1B1bS1zR2tyZlM0WU95ZlBZdEtxU2ZqQ3FrSnlBSGpLNGdKeW5pMW41dlBvWFdv?oc=5",
       "source": "The Sun",
       "tag": "International",
       "publishedAt": "2026-12-14T10:15:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmid0fvx3lxte9jwghedhpabek1c0vsweezbxjfc2rqouvockfnnuqzmzroz09iav9nujjvmflum0zushfnyi1mvkluofl4vy1sv1b1bs1zr2tyzlm0wu95zlbzdetxu2zqq3frsnlbsgplngdkew5pmw41dlbvwfdv",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Guimaraes rips Carragher after four-word message into camera amid criticism",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzhrNE9LYktUSlBieFB2bzk2UmxGVlRnanRXNDJnSy1lU3ViRWdmbHN1SndxZkRNeXBoVklXVVJPbG02RW55b3ZUdUdMd3I2YndpX0ZoQ0FVTnZMa1lDZjFzczlEWG5uTFV5VHZJdzlyeEU1SmlDV0RGdmJQUGp1dEk5ekNLMXVhU281S2tTbDJ6eGNOa3U3djZDN214RWJjYzRDREpZWlIxQ09TTEpN?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T10:13:55.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmirwfbvv95cuxouzhrne9lyktuslbiefb2bzk2umxgvlrnanrxndjnsy1lu3virwdmbhn1sndxzkrnexbovklxvvjpbg02rw55b3zududmd3i2yndpx0zoq0fvtnzma1ldzjfzczlewg5utfv5vhzjdzlyeeu1smldv0rgdmjqugp1dek5eknlmxvhu281s2ttbdj6egnoa3u3djzdn214rwjjyzrdrepzwlixq09ttepn",
       "type": "article",
       "summary": ""
     },
@@ -4812,42 +4267,12 @@
       "image": "https://e0.365dm.com/26/03/1920x1080/skysports-moses-itauma-boxing_7205980.jpg?20260329081851"
     },
     {
-      "title": "Frustrated Patrick Mahomes assigns blame for Chiefs’ loss amid new injury scare",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmJvaHJEa2E4YXR1Z2xpT0lSWFJIWl92THRDM0l3SUg3cVpkMEdLX2ZKYy01cVp6WlNVZlkydU01ZU5pNnpqN3ViTWxpUktHN0NWd2FSS1VqQ3pOSTFOZmtndGhnSzRzdmh0dUpVMHE5Z1R1T2dCckctVDNCbWVhOXlkZ3RtdkZNMlFJTXNKTGE4cnJnTXlR?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T09:58:21.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmilwfbvv95cuxpzmjvahjea2e4yxr1z2xpt0lswfjiwl92thrdm0l3sug3cvpkmedlx2zkyy01cvp6wlnvzlkydu01zu5pnnpqn3vitwxpukthn0nwd2fss1vqq3postfozmtndghnszrzdmh0dupvmhe5z1r1t2dcckctvdncbwvhoxlkz3rtdkznmlfjtxnktge4cnjntxlr",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Anderson takes swipe at pundits immediately after dominant Ally Pally win",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQanBXT1RGcUxkbVgwZWRkU2lzZ1pYQnJRN0kzUktVZFhnS01GNGxJaW9tM0l1eGZDalpJZVNQSmk5c0V4WVhJZmlhUk9UN3c4akZBVGQ1NEQxcWxLSHllTXBobjVyR0RRWHBGbnBWVXBvWWhzRTNhMVJyTDQxUUE5ZHVjNW9OVzVYc29r?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T09:58:20.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiiwfbvv95cuxqanbxt1rgcuxkbvgwzwrku2lzz1pyqnjrn0kzuktvzfhns01gngxjaw9tm0l1egzdalpjzvnqsmk5c0v4wvhjzmlhuk9un3c4akzbvgq1neqxcwxlshlltxbobjvyr0rrwhbgbnbwvxbvwwhzrtnhmvjytdqxuue5zhvjnw9ovzvyc29r",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Fireworks erupt out of BUM in cheeky display at footie match as fans praise 'masterful choreography'",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjRwcGR6WGFjcnQ2MG5vbWc2RW1SVXBmal9PbnJMY2xMdElYOExSY0JNVjBsdXpsWEdtaDNaalAwUFdXNkZER0RfZTJPakg4UVdGeXNmODVmdEVMRE1VOXkxY1huaHQ1SXBSNmg4cVF1TUtSQzhWNUV5QWdDWWotWVdSZTU3RXNOTUM5dWhDVmV5LVc2VlZNaXNONEdxd25Dc0hn?oc=5",
       "source": "The Sun",
       "tag": "International",
       "publishedAt": "2026-12-14T09:48:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmiowfbvv95cuxpvjrwcgr6wgfjcnq2mg5vbwc2rw1svxbmal9pbnjmy2xmdelyoexsy0jnvjbsdxpswedtadnaalawufdxnkzer0rfztjpakg4uvdgexnmodvmdevmre1voxkxy1huahq1sxbsnmg4cvf1tutsqzhwnuv5qwddwwotwvdsztu3rxnotum5dwhdvmv5lvc2vlznaxnonedxd25dc0hn",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Ferrari team principal Vasseur resigns with Horner feelings already clear",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOWp0UEtkeXVjMThYRzR2bkEtaDc5Z2p0dF8tWHFaaVBzVXlTS01pMzhiOTVqMFUtS0NzdFlDVEV5bE50RUxLVld6Y3lhYl9pbjNKd2QyTXE0M3dKS0dTZGZPTjh1ampVc2FBV0NETm1Dd3hCSmYzWEtLWkVPRUczMHc1enBqTVE5TlNsRDFrbkEzeFlGdG5aWG5xcHA5eXFUZ3VJMg?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T09:36:24.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmipafbvv95cuxnowp0uetkexvjmthyrzr2bketadc5z2p0df8twhfaavbzvxlts01pmzhiotvqmfuts0nzdfldvev5be50ruxlvld6y3lhyl9pbjnkd2qytxe0m3dks0dtzgzptjh1ampvc2fbv0netm1dd3hcsmyzwetlwkvpruczmhc1enbqtve5tlnsrdfrbkezeflgdg5awg5xcha5exfuz3vjmg",
       "type": "article",
       "summary": ""
     },
@@ -4872,16 +4297,6 @@
       "lang": "de",
       "feed": "Google News (DE)",
       "id": "ar:news.google.com/rss/articles/cbmiugfbvv95cuxqvmxwtkzhqlb4wgr6rtf0r3vlculsefn3zljms3zfdk5obwhbqzuxtdj3vlzutgtkz0vxx21jwumzb1lzzwdmow1mmejewnlwszjlruratlhwdgzwmxaxsy13q0etu01kt01eyjk4rgd5d1vfovq0uerovgfsq1b1med4rtvlx3etqm14n1fjwjr6umn5u01kcwgxanhmlwjndxq1cdyyus1fs1o2suc1vzdoamz3v2ewuue",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Man United told to raid relegation rivals in January for key transfer to avoid the drop",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWVpwSmVJajVSeDRndGZ4dHdnVjRpUjZVN1BqM1NaSDN4VGJZYUoyTktEVzN4eFFTOGJKd2xlLVc4NmlRV2hyWjVSMTlGa0UzXzlCZVVOWFBGWVpqUExBMWdseHFoSW1tU1pfcXBybWpfS3dqb1ZFNzlOYk1JME1PVERFZHlrLUpuN1JLdjVEVG1Fd2llU2hYR1VGRU1QRDB6LWlURHZQYVZtZEwwM0Ew?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-14T09:00:14.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmirwfbvv95cuxowvpwsmvjajvsedrndgz4dhdnvjrpujzvn1bqm1nasdn4vgjzyuoytktevzn4efftogjkd2xllvc4nmlrv2hywjvsmtlga0uzxzlczvvowfbgwvpquexbmwdsehfosw1tu1pfcxbybwpfs3dqb1zfnzloyk1jme1pverfzhlrlupun1jldjvevg1fd2llu2hyr1vgru1qrdb6lwlurhzqyvztzewwm0ew",
       "type": "article",
       "summary": ""
     },
@@ -5036,32 +4451,12 @@
       "summary": ""
     },
     {
-      "title": "Pochettino gives frosty response to Man United relegation question",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVlctS2ZTNGZKcE03anZnd0VyLWRDT3dqRXEwaERIdW16X2RZSTltLVpDRFBPQWxIZDEyNDY2YXZMWmdtYTNDWERhN01nZjN5Vy1FRnV6ZkRLN28xLWdxWUNWQ2pSeUNJaDFlNVd5bGpSVDQ4c0lMT1dodVN2aTNjOUV0MUIwOW52eDJDOU5ZZDNaUQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T22:48:11.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmikgfbvv95cuxnvlcts2ztngzkce03anznd0vylwrdt3dqrxewaeridw16x2rzstltlvpdrfbpqwxizdeyndy2yxzmwmdtytndwerhn01nzjn5vy1frnv6zkrln28xlwdxwunwq2pseunjadflnvd5bgpsvdq4c0lmt1dodvn2atnjouv0muiwow52edjdou5zzdnauq",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Putin poised to unleash new wave of ramped up attacks across Europe in 2027, secret UK intelligence report warns",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0t2Mm4ySlF0NE9LZmxJV3pzYkVXQ0wxLTJYMVpLLVFRMHZ0S2kwcXJMcEl2Q3pLUEY2MGtBYktlNnZUcng4Zm5SbTYzN0ptNDJxZmxRY251cTVzUXFCZDE4VXo2a3U1Q1lKd3ExcGhOdW9zTVNidF90V2ZraVF0OHk4WHV5d1ViS0VCWnM1SF9pUjF6bDdz?oc=5",
       "source": "The Sun",
       "tag": "International",
       "publishedAt": "2026-12-13T22:25:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmilwfbvv95cuxpm0t2mm4yslf0ne9lzmxjv3pzykvxq0wxltjymvpllvfrmhz0s2kwcxjmcel2q3pluey2mgtbyktlnnzucng4zm5sbtyzn0ptndjxzmxry251ctvzuxfczde4vxo2a3u1q1lkd3excghodw9ztvnidf90v2zravf0ohk4whv5d1vis0vcwnm1sf9pujf6bddz",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Mauricio Pochettino explains Ayden Heaven decision amid concussion fears",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUjd2bEM5TkpieGxYRGVMX25MQm9GM3VIbzM3MHpWdGFhUzd1T080VUdaX183OU1nYnVVNFpMZHVadmxiRkswMUdsd0ctREZLd2s5U2x4TjhPSG5kNmMxRlpBeTJjVDV2V0lLYUQtZk1pQ1owQnFkZmJELUlGMXFFVV9xZTZCdG9vNEZXaXFtczlKNDY3cVdGRzBn?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T22:20:43.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxnujd2bem5tkpiegxyrgvmx25mqm9gm3vibzm3mhpwdgfhuzd1t080vudax183ou1nynvvnfpmzhvadmxirkswmudsd0ctrezld2s5u2x4tjhpsg5knmmxrlpbetjjvdv2v0llyuqtzk1pq1owqnfkzmjelulgmxffvv9xztzcdg9vnezxaxftczlkndy3cvdgrzbn",
       "type": "article",
       "summary": ""
     },
@@ -5161,16 +4556,6 @@
       "summary": "",
       "videoId": "pWNYaTe7ZG8",
       "thumbnail": "https://i.ytimg.com/vi/pWNYaTe7ZG8/hqdefault.jpg"
-    },
-    {
-      "title": "Man United labelled psychologically damaged as they suffer 63-year low",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONlZRQ24tcUZRd1p6blpveFg2alhTS2Q5MnlGZG9pOU9aVmRYNlRCeEd2dktzSEhfUzlOeHp1UG9kSFJUSERQblFFUWFEQlFIUm9QQ3c5SGFNaFNreUlqMnA0SmV1NmNJTXExUktpWDZaUlUtWHQ0SkZhQ0dIZURlcDk5WjM2RE0?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T20:53:18.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmihwfbvv95cuxonlzrq24tcuzrd1p6blpvefg2alhts2q5mnlgzg9pou9avmrynlrceed2dktzsehfuzloehp1ug9ksfjuserqblffuwfeqlfium9qq3c5sgfnafnreulqmna0smv1nmnjtxexuktpwdzaulutwhq0skzhq0dizurlcdk5wjm2re0",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "'Cross fell off!' - Warren reveals bad omens during Fury's ring walk for AJ loss",
@@ -5276,16 +4661,6 @@
       "summary": "Sifu McInnes says Fury must box smart or retire, breaks down AJ's clinching tactics and explains why referee Howard Foster should have taken points."
     },
     {
-      "title": "Laura Woods gives birth to second child and shares name of baby daughter",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVFdMNDJySlZlVk1MSUN2cnFzcVM0Tk15MmJ2bU5SSDZCQWNMT1ZsNnQwS1VMRzFOMy1vMUtCOVotVjJXMldlYkZZaENCR2hRM09rdTl3Ry1MUE9iSkg4akFubVkyYll6QmUzWDliMXAwYTNVWS1SZVB6UkhxRVJFUHV6dklwbGhmeFRpR05ScFR3WGxD?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T18:52:42.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxqvfdmndjyslzlvk1msun2cnfzcvm0tk15mmj2bu5ssdzcqwnmt1zsnnqws1vmrzfomy1vmutcovotvjjxmldlykzzaencr2hrm09rdtl3ry1mue9iskg4akfubvkyyll6qmuzwdlimxawytnvws1szvb6ukhxrvjfuhv6dklwbghmefrpr05scfr3wgxd",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "\"Tyson Fury's fighting days are OVER!\" ❌ Carl Froch believes The Gypsy King will retire from boxing",
       "url": "https://www.youtube.com/shorts/ZB0AhsYK12Y",
       "source": "Froch on Fighting",
@@ -5314,26 +4689,6 @@
       "tag": "International",
       "publishedAt": "2026-12-13T18:06:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmipgfbvv95cuxnvfu2utjjlxo1zjzaodjcalu0wex2bnvxqufoufvuaehvrlr3ejhqbf8xovjirvbjx1y5oxhvehpmd2xkdtywahlkyk5mbjhfr2pyb21nwg9degktedrtzmrotxhtx3nmb0trazq4mwfnlw9vrxo3q1jjcu9ic1o2zjjlwmxnz2hsx2rjtdvwrnnhrtzstklovzrfznhblvlxdtllwtlb",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Wolves suspend senior staff member after unauthorised visit with Alalshikh",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0hydTVYTmZ6MmtKTUVjWXZIamJEakRIZFlkNUd4WFBlV3Jpd0I5S0o0SXdkMDFwNm9CSWRQdGtlWE42aHUzOWFvYlRqaHhjOVNTNk44R1JuN01Ba0R5cmRreGFpeG4zNkczbkN5aHhyZE54d2N6WjRROGRRVEhwb2Z5ZjVaNUtNLW1CcQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T17:53:44.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmijafbvv95cuxqs0hydtvytmz6mmtktuvjwxziamjeakrizflknud4wfblv3jpd0i5s0o0sxdkmdfwnm9cswrqdgtlwe42ahuzowfvylrqahhjovntnk44r1jun01ba0r5cmrregfpeg4znkczbkn5ahhyze54d2n6wjrrogrrvehwb2z5zjvanutnlw1ccq",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Wade sends classy Greaves message after World Championship whitewash",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUlFxYlBwN05ySy1vLXVsX1E4NGVpeEZFSzNiZ0lVZEdKU2RGWmdDLUxPeTlBanFyWFNvaTJ4T0UyemNCV1QxWFNiNm5NOGdaYWU3ZlZ2ZWdFR2JFTkhtN05Dd3psTnI4X2FLaHVocnlXMFM3NWIzZFZUSkV4RnJmOXpIZHpNckp1WWJQOGVTVi0?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T17:40:32.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmikafbvv95cuxnulfxylbwn05ysy1vlxvsx1e4ngvpeezfszniz0lvzedku2rgwmddluxpetlbanfywfnvatj4t0uyemncv1qxwfninm5nogdaywu3zlz2zwdfr2jftkhtn05dd3pstni4x2flahvocnlxmfm3nwizzfzuskv4rnjmoxpizhpnckp1wwjqogvtvi0",
       "type": "article",
       "summary": ""
     },
@@ -5371,16 +4726,6 @@
       "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TzOkDoGDqpHgmJYiRFBLb2kJzIQ=/0x104:2048x1256/800x0/images/Imane-Khelif-1977217.jpg"
     },
     {
-      "title": "Harvey Elliott update amid Liverpool January return claims",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRzdqQzNJcDlkNEZIazFDQklJdTRKZEJtY3FOdXQxN3RGS1VOcXFzdk1BYTFWYWxTd2cwOHNLam9HREVxemw2Wnd2b2padTdTZ1d4MlpuM0pZUEhRTVNoNWc5czd0RWlmdHpURk5wR3I5aHQ0S01ydHdmcER1R29HQjQwOHZfdnZyazA1cFpfRE1lVkZZbEFxcGdn?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T17:11:00.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxqrzdqqznjcdlkneziazfdqkljdtrkzejty3fodxqxn3rgs1vocxfzdk1bytfwywxtd2cwohnlam9hrevxemw2wnd2b2padtdtz1d4mlpum0pzuehrtvnonwc5czd0rwlmdhpurk5wr3i5ahq0s01ydhdmcer1r29hqjqwohzfdnzyaza1cfpfre1lvkzzbefxcgdn",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Laura Woods gives birth to second baby with Love Island's Adam Collard as they say 'our family is complete'",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcjB0cHlsZUd0dUNxejBXV0Ntbk9TM2habVZjN0xnc0JDU1lzX2V5NkRodWhDRTNNbDlIWXBmeWd6Q0xsYXYwV0ZJVTdpV3ozdG9pRVA2VFBuQVUyZ2xELXBtUjRfbW5GalVjOEliLVlKNHdjOW44Sk85eE91YlUxQW9sVXVYYXJFenM0eDRON0VkM1gzcklnb3lB?oc=5",
       "source": "The Sun",
@@ -5409,16 +4754,6 @@
       "tag": "International",
       "publishedAt": "2026-12-13T16:27:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmihgfbvv95cuxpowxydvbpwxfnvnfoag50em1ouwz2rmtzttboaezjr2zhbxlfy2hwsumttjg4wefxdhzjx29trnzbt040tuc2nguxyuxvse5jrkd1qjbgqmnxexh5sk1wvmpmttrldzrwx3rxdfbgd0ptcgjhduvtcnq4whhgaxnpv3zfmeowqq",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Unusual Jose Mourinho U-turn has created ‘unsustainable’ Trent Alexander-Arnold situation",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmJvTGNROGo3NUJPaXFkTmx4LU92Z3JWOHNPOVJ2WmozTzRjZjZFdEd2U18wMXQ5ODROZmxtN2kzTlp0a1hJR0FuTnFkTlEwM0dXWjRSYzA3SjZfVlRaVGxKWmsxNWNSaDJYNnVJQU15NDQ0TV9UNmNVa3FsUGs3Z2E2TXJoNExNRXVzTmJB?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T16:16:04.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmijgfbvv95cuxpdmjvtgnrogo3nujpaxfktmx4lu92z3jwohnpovj2wmoztzrjzjzfded2u18wmxq5odrozmxtn2kztlp0a1hjr0futnfktlewm0dxwjrsyza3sjzfvlravgxkwmsxnwnsadjynnvjqu15ndq0tv9unmnva3fsugs3z2e2txjonexnrxvztmjb",
       "type": "article",
       "summary": ""
     },
@@ -5464,32 +4799,12 @@
       "summary": ""
     },
     {
-      "title": "Man United owners told to make major U-turn over Old Trafford Stadium plans",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGtRZjZUR0sxZThydy1COEdZV2RJWHR0MzNPWXNDeXR4STlqa05XX25uN1pHNU9ReWl3Mk1QTnFiNm5EMEFCQmNPT1JVcThJZGRyamlCNzBseDdtLXpsaWRTTjBtUGVxQnRQcTlzNG1rRk5pdzFzbmVpTjhsTzVaZC1SNkthUQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T15:48:49.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmihgfbvv95cuxpsgtrzjzur0sxzthydy1coedzv2rjwhr0mznpwxndexr4stlqa05xx25un1phnu9rewl3mk1qtnfinm5emefcqmnpt1jvcthjzgryamlcnzbseddtlxpsawrttjbtugvxqnrqctlzng1rrk5pdzfzbmvptjhstzvazc1snkthuq",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Over 2million with a mental health condition say their treatments aren’t working",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYkVyTlFRZTZEVEtPRVdUTlhDU2JFRnIteGJoRUVoZEg0eEVReWJSeHA1dG5TTkNaWkFsbHNXMDJmNm9GSVlFeXVtd0pvdUxYRzhIaFh6MFVnLWFZZ0JWMzJiMnFUT3VBLVVOaDNnTjlaYXNndjQ1MElVQVVfNmRwYV80WTVmcUtsRzZz?oc=5",
       "source": "The Sun",
       "tag": "International",
       "publishedAt": "2026-12-13T15:48:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmiiwfbvv95cuxqykvytlfrztzevetprvdutlhdu2jfrnitegjoruvozeg0eevrewjseha1dg5ttknawkfsbhnxmdjmnm9gsvlfexvtd0pvduxyrzhiafh6mfvnlwfzz0jwmzjimnfut3vblvvoadnntjlayxnndjq1melvqvvfnmrwyv80wtvmcutsrzzz",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "City appeal hearing date confirmed as club try to overturn guilty verdict",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUzZkeUZGU2puaVhJR0dlTkZYc0w2aUZlRTdxOHR5bmI1dElQMnpPRlJKekstVXcwaEZxcUl3ZGpiTlVnYkg1c0tYbTYtMnpVdmR6MFZ4QWFTRUtxSVhMdG12eVpJdTA3V19FOFptYVpwRjBDTTFLbk9mQWtjcUw2TQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T15:29:35.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmigafbvv95cuxquzzkeuzgu2puavhjr0dltkzyc0w2auzlrtdxohr5bmi1delqmnpprljkekstvxcwaezxcul3zgpitlvnykg1c0tybtytmnpvdmr6mfz4qwftrutxsvhmdg12evpjdta3v19fofptyvpwrjbdttflbk9mqwtjcuw2tq",
       "type": "article",
       "summary": ""
     },
@@ -5510,16 +4825,6 @@
       "tag": "International",
       "publishedAt": "2026-12-13T15:01:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmikwfbvv95cuxpzgpmsk9qeglzaflocnlvq0zlzm9gvmvlqnbpzgxsynpjnl9hsmludmvrsvbowgs3s3dpb18ttldltldfwxrqeju0shhhrmflt3brv2rvvuj5mvc2mkmzr0dqmegwbzu0au9hehpimelhbwz3red4dxvvuxbpwnlydjvvrxbkczhmd2znu0s1cefruvu",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Gabriel's telling message to Saliba after 'rank bad' defending from Arsenal star",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTEVxd1draGdjWVpFVjk0ZEQ1TUVuX0lZYlVsQVR3V2twMXlVSnN1cVotUUx1QWRrWGJwNFIxQnktcXNQYXJBd1g2RDd6V0l4blJhaUswaFB3dUVzbFVCdkMxZzB5Yk9nUTRNWW50LWZWQUE2MUlHdC10YWtZTmh4b0JpY2Zvbk5uQkE?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T14:50:57.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiigfbvv95cuxqtevxd1dragdjwvpfvjk0zeq1tuvux0lzylvsqvr3v2twmxlvsnn1cvotuux1qwrrwgjwnfixqnktcxnqyxjbd1g2rdd6v0l4bljhauswafb3duvzbfvcdkmxzzb5yk9nutrnww50lwzwque2mulhdc10ywtztmh4b0jpy2zvbk5uqke",
       "type": "article",
       "summary": ""
     },
@@ -5637,16 +4942,6 @@
       "summary": ""
     },
     {
-      "title": "Edwin van der Sar ‘trains with third tier club’ ahead of return to football",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ1RCVElOSmwwZmpxWEp1MnlwY29aUXB2a1U3eTF5TnFoM1lka25Zck9wR29uWTlzUDM5RUZicVZjMFZOOExjbzJPTFpid25zWktTeFJkaHAtRTBlUDlMMXJlQVg2NWZ4eW1mSGJBR0ZIM3BLR3lyc2hsYVdSS3I0eFAwVmx6bkU?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T12:46:20.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmihwfbvv95cuxoq1rcvelosmwwzmpxwep1mnlwy29auxb2a1u3etf5tnfom1lka25zck9wr29uwtlzudm5ruzicvzjmfzooexjbzjptfpid25zwkttefjkahatrtbludlmmxjlqvg2nwz4ew1msgjbr0zim3blr3lyc2hsyvdss3i0efawvmx6bku",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "\"WHAT A LOAD OF B*LLOCKS! AJ deserved to win but Fury was WOEFUL!\" Carl Froch on AJ vs Fury",
       "url": "https://www.youtube.com/shorts/yeTSCDoTraU",
       "source": "Froch on Fighting",
@@ -5657,16 +4952,6 @@
       "summary": "Get 15% off Zapply: https://www.tryzapply.com/COBRA #boxing #anthonyjoshua #tysonfury #carlfroch #sports",
       "videoId": "yeTSCDoTraU",
       "thumbnail": "https://i.ytimg.com/vi/yeTSCDoTraU/hqdefault.jpg"
-    },
-    {
-      "title": "Mikey Moore explains tribute to idol as Tottenham star thrills in Bundesliga",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnhsQkZWU2ZrYlBwN1NQcFdPTDA0NGU4UHJvMmVkTV8tOUZkMEdkd2JiRUkwRlRZMzdCZGZ6cjNvX1VDLWx5TGxFUkR6LVREeE5ZYkV6b0doRHNyZVV1eXBSaDAzRFdqOXdabTBQNV9PcGVBb3BvRjlTMjE3Y1FqUUxsVm1uTXlTOXB6Zk1rbzI?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T12:25:02.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmikafbvv95cuxqwnhsqkzwu2zrylbwn1nqcfdptda0ngu4uhjvmmvktv8touzkmedkd2jirukwrlrzmzdczgz6cjnvx1vdlwx5tgxfukr6lvreee5zykv6b0dorhnyzvv1exbsadazrfdqoxdabtbqnv9pcgvbb3bvrjltmje3y1fquuxsvm1utxltoxb6zk1rbzi",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "La boxeadora Imane Khelif, contra la prueba genética del COI para probar la feminidad",
@@ -5736,16 +5021,6 @@
       "summary": ""
     },
     {
-      "title": "Mauricio Pochettino told three players who must be on Christmas wishlist including ex-Chelsea star",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTB5ajI5cklEa3g2UjFOWUJta21uMEZJak04VzlzbEpnTlNRanZBTjJTYTZUdHJMYXJhMzQ0Vmg0YVVCbE1PVlNZMWpNS2xwcVR2OGI0UTNoeG55SFl1cGJPWl9QbDhDdC1Hcnp4VHM3UmdHT2J5Q2lpWXNVRW1TbVhNak51dVBUUkdaeFJVWTlOTGxjUFZZRVhEcFRmWjB2b3prRw?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T10:34:08.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmipafbvv95cuxovtb5aji5cklea3g2ujfowujta21umezjak04vzlzbepntlnranzbtjjtytzudhjmyxjhmzq0vmg0yvvcbe1pvlnzmwpns2xwcvr2ogi0utnoeg55sfl1cgjpwl9qbdhddc1hcnp4vhm3umdht2j5q2lpwxnvrw1tbvhnak51dvbuukdaefjvwtlotgxjufzzrvhecfrmwjb2b3prrw",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "辰吉寿以輝が3年4カ月ぶりのKO勝ち、父譲りの左ボディーでタイ選手を2回KO",
       "url": "https://www.nikkansports.com/battle/boxing/news/202612130000658.html",
       "source": "Nikkan Sports",
@@ -5794,16 +5069,6 @@
       "tag": "International",
       "publishedAt": "2026-12-13T09:13:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmiiafbvv95cuxnzxvod1fqq0jutzl6rng5tgxboxnsu25htvpjbi11udvnuf91etnmtlryrmnhwey2ntkzm2q1r3axs01mqm1ltnf3rknucdzsvlfqyzvocjq4snj0mkctzxhsblnev1vrzvngv0xxuflnqtnmzxpszk5oquz4ruthr2t4cteyoudb",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Scottish League Cup final: Bet £10 get £40 on Hibs vs Rangers with SBK",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHNxWWdzZU5aelpBMmNvNWtJa3owdUtxeElvaXlkRUlUQjZBVmdEY1VXTjI3Qm1HMFV3U3RPc0lNRThScGdJelFLYzBFQnEzZGgxTmViTklSMzRYaGVZb1FmWWxReTdvdE9NMUJaNF9VNm1HV25mWG9kRlRqcjBuTUtpV2xqMjdZTm5uWg?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T09:00:00.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmijafbvv95cuxpvhnxwwdzzu5aelpbmmnvnwtja3owdutxeelvaxlkruluqjzbvmdey1vxtji3qm1hmfv3u3rpc0lnrthscgdjelflyzbfqnezzggxtmvitklsmzryagvzb1fmwwxretdvde9nmujanf9vnm1hv25mwg9krlrqcjbututpv2xqmjdztm5uwg",
       "type": "article",
       "summary": ""
     },
@@ -5911,16 +5176,6 @@
       "id": "ar:www.badlefthook.com/boxing-news/121186/erislandy-lara-still-packs-punch-but-are-his-days-numbered-boxing-news-2026",
       "type": "article",
       "summary": "Erislandly Lara retained his WBA middleweight world title tonight in dramatic fashion, absolutely crushing Tim Tszyu when things were seemingly going against…"
-    },
-    {
-      "title": "Eric Cantona calls for Man United stars to scrap disrespectful gesture before every kick-off",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5X0JQX29oVDVnUXBEbVhiRUlGWV9xM3gxdllubWoxcXNvTHItTmFaRHV2dHRjTlJWT0tBS2JTb0ROdUpocF9CeFVpVkNYOHM4OHY5M1V3VnRKOTVfTWh5UVBCaDVDU24xa1EtQkg2YkFkSUItbUZF?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-13T06:00:00.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmid0fvx3lxtfa5x0jqx29ovdvnuxbebvhirulgwv9xm3gxdllubwoxcxnvthittmfarhv2dhrjtljwt0tbs2jtb0rodupocf9cefvpvknyohm4ohy5m1v3vnrkotvftwh5uvbcadvdu24xa1etqkg2ykfksuitbuzf",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "LIVE FIGHT: ERISLANDY LARA VS TIM TSZYU AND JERMELL CHARLO VS BROCK JARVIS FULL FIGHT COMMENTARY",
@@ -6047,16 +5302,6 @@
       "summary": ""
     },
     {
-      "title": "Greaves wipes away tears after defeating Wade in World Championship stunner",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLUwxZnNsbWkyc0Z3QXJXU1Uwd3JnbWkzUDkzckFWTDJZcFBMWDFLUTVrZG5YVjM0WHNWekdZWWxDTGJXRjNzbWFkUzZCRFFrVC11NW1ZVUxHcWRMSkNFclUyY0VTdjJjcDdPdHp1TktXYThrd0ZKM0tPd2NueVFjLW9WZVhLdlVPdnZaeFU2bi1oUTJReUE?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-12T22:21:58.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmilgfbvv95cuxnluwxznnsbwkyc0z3qxjxu1uwd3jnbwkzudkzckfwtdjzcfbmwdflutvrzg5yvjm0whnwekdzwwxdtgjxrjnzbwfkuzzcrffrvc11nw1zvuxhcwrmsknfcluyy0vtdjjjcddpdhp1tktxythrd0zkm0tpd2nuevfjlw9wzvhldlvpdnzaefu2bi1outjreue",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Fury as festival fans face being clobbered by Labour’s hated ‘tourist tax’ just for sleeping in a tent",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc3oyZlhHSDBjdS1JX1lIMXNxOUhJRDV6UHJwS1N1eU1OSXJGdjBOTGR4UjRZaHZtUTA4MkRkZ0NIRk5KTVBkSV9oZDJic3ZHdDB2a0tpcnV1VFZ6eWVkMktVblRtZ09JMkcwTkFzVWl1X1FaYVFGNmlzX05UOVhrUzBkZGVvcUhlSlVn?oc=5",
       "source": "The Sun",
@@ -6149,16 +5394,6 @@
       "summary": ""
     },
     {
-      "title": "Andoni Iraola told Liverpool star is a hindrance and must change position amid worrying form",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNajh4VWw3Nk5qbmUtM3Z2OUJ1ZkJnMHJZVGVmVGxxUUFwTzI4OEcwQ3RJY1V6QkVWemNPcXRma3ZwZ2hndDRBMnRoYVFiaFNlUDRBUXpsdFpHWlNxek0zLWNWc0ZmUlhDaWJSYnpxLWxsU19EZWMzdmkzM1RxdUpOUFdvZS1fMHJWSWZDd2VsM1J3Umpla21DVVVB?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-12T21:43:39.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxnajh4vww3nk5qbmutm3z2ouj1zkjnmhjzvgvmvgxxuufwtzi4oecwq3rjy1v6qkvwemnpcxrma3zwz2hnddrbmnroyvfiafnludrbuxpsdfphwlnxek0zlwnwc0zmulhdawjsynpxlwxsu19ezwmzdmkzm1rxdupoufdvzs1fmhjwswzdd2vsm1j3umpla21dvvvb",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Oasis eye surprise move into kitchenware as Gallagher brothers plot bumper merchandise range ahead of 2027 tour",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeTdqWWtTWjhWRnFmcUhqM3RtTloya1RIdVZsTXQ4QTZvamNLUHN4UDVMZ1VwM3FPdUJZeS0yRlJia3N0bVhBVGt5NEpNeGxzMzNHajVtNWZISTJtem9DckJlaHFkRkdicFVPQktlTVdfOGFJWlVDQmpRbjVSYkRPcmdDczlNcDBKN0Rreg?oc=5",
       "source": "The Sun",
@@ -6219,16 +5454,6 @@
       "summary": ""
     },
     {
-      "title": "Xabi Alonso refuses to blame VAR controversy for Chelsea collapse in Man City thriller",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMk5NekVYbWNDb212NHFYckotM2lRZk12MGVmTzhMNERNVmpRVGNiZ0pSdVB4U0lESXZmOThqSGtFOE9rUW1oNXBiTlMtR0U2UG92TmR6ZjZmQ3owUGh2cThGN0NJLTlKRHFYVXBGNDZwczdiWGZIZ0NzZHFCYkdQVTRtWUgwbmQxVFNyTVZBaWFRM2J1REE?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-12T21:01:05.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmilgfbvv95cuxpmk5nekvybwndb212nhfyckotm2lrzk12mgvmtzhmnernvmprvgniz0psdvb4u0lesxzmothqsgtfoe9ruw1onxbitlmtr0u2ug92tmr6zjzmq3owugh2cthgn0njltlkrhfyvxbgndzwczdiwgziz0nzzhfcykdqvtrtwugwbmqxvfnytvzbawfrm2j1ree",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Ant & Dec sign HUGE 7-figure deal with Netflix to make new dating series",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORW9sSzhjVDNyUDItdmlSZmZsSTY0dTRUd1Q2QVl5QkZldDU4eFctdF9tNnRNc1ZJSW5OXzZvSUJFYTlodXB6b19aV1gtalBCTUl1MFdqemNsQXk4aFRGYy0wY2tPTEJ0UWJxRHVVVzhKLVEwbUh3QmVhU1RrZnFNclhVZmM1anVwemZMVS1n?oc=5",
       "source": "The Sun",
@@ -6237,6 +5462,16 @@
       "id": "ar:news.google.com/rss/articles/cbmijgfbvv95cuxorw9sszhjvdnyuditdmlszmzssty0dtrud1q2qvl5qkzlddu4efctdf9tnnrnc1zjsw5oxzzvsujfytlodxb6b19av1gtalbctul1mfdqemnsqxk4afrgyy0wy2tptej0uwjxrhvvvzhklvewbuh3qmvhu1rrznfnclhvzmm1anvwemzmvs1n",
       "type": "article",
       "summary": ""
+    },
+    {
+      "title": "Dmitry Bivol vs Callum Smith: Live blog, round-by-round and results",
+      "url": "https://www.badlefthook.com/live-boxing-updates/121080/dmitry-bivol-vs-callum-smith-live-blog-round-by-round-results-dazn-boxing-news-2026",
+      "source": "Bad Left Hook",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-12T20:55:53.000Z",
+      "id": "ar:www.badlefthook.com/live-boxing-updates/121080/dmitry-bivol-vs-callum-smith-live-blog-round-by-round-results-dazn-boxing-news-2026",
+      "type": "article",
+      "summary": "Dmitry Bivol will face Callum Smith for a trio of light heavyweight titles today in Yekaterinburg, Russia."
     },
     {
       "title": "Emma Willis’ dramatic new look surprises Strictly fans as Lacey Turner quits",
@@ -6265,16 +5500,6 @@
       "tag": "International",
       "publishedAt": "2026-12-12T20:00:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmimafbvv95cuxqemfgas1cdwzwcwldywdzykphnut3m1pdwno5cw1nbfpkdg1hvml6tuxvrxbvd0fftfnxwdnzyjdbaxvlq0y4rgjdbuq1exbwzkvny3zvww4ynehnd0hjmgrbatdirhhituj0a1bkvnbwexlbenbfahg5rtf5lwc4qui0s1nkvjzmquitrwjybe45czbsb2rzeq",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Morgan Rogers and Cole Palmer mock hotel incident in Chelsea celebration as VAR drama strikes",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUFZaNkpZNDNzTGIwU2FYWm9GNTVDRjhsNlJRNjgxeVRiU0VmOWZiVTBKZXVIcHRtYTVRR1ktWGxsbkJ1d2taTTdPS1k2ZzBGTEZzeG8xVTdMeFdVd09tdEI5QUkzRl9wQ1lzVWdEMTJ6T2k0eU80SlBUdGN0RlFVSDNhVmhvUEdkai1LNHgwOEZLRjhOTmlVbWk0dC1pMHh3REtrZlFRRDU?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-12T19:34:51.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiqafbvv95cuxqufzankpzndnztgiwu2fywm9gntvdrjhsnljrnjgxevriu0vmowzivtbkzxvichrtytvrr1ktwgxsbkj1d2tattdps1k2zzbgtezzeg8xvtdmefdvd09tdei5qukzrl9wq1lzvwdemtj6t2k0eu80slbudgn0rlfvsdnhvmhvuedkai1lnhgwoezlrjhotmlvbwk0dc1pmhh3retrzlfrrdu",
       "type": "article",
       "summary": ""
     },
@@ -6400,16 +5625,6 @@
       "type": "article",
       "summary": "'Listen to this. They are booing you, for Christ's sake.",
       "image": "https://i.dailymail.com/1s/2026/12/12/07/113047133-0-image-m-10_1797061064301.jpg"
-    },
-    {
-      "title": "Ex-LIV Golf player makes late $25m payout claim amid deadline",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SeXNMWU9LeVo2emUxbUJtZjdHWXhwVHk3ckt4S0VnRkVlMGNjNXFzY1kxTFBKRFQxbmJXR0lNaVJHX3htNnJoaG9mSDlVYnpJZ01ydmswazZSbGJ4NFhkVm1MaUVKMHpTbE45TmJzMUI4ZVJxNVdNS2sxLWlUUQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-12T18:27:18.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmifkfvx3lxte9sexnmwu9levo2emuxbujtzjdhwxhwvhk3ckt4s0vnrkvlmgnjnxfzy1kxtfbkrfqxbmjxr0lnavjhx3htnnjoag9msdlvynpjz01ydmswazzsbgj4nfhkvm1mauvkmhptbe45tmjzmui4zvjxnvdns2sxlwluuq",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Chelsea fans say Cole Palmer 'deserves the assist' for what he did before Levi Colwill goal at Man City",
@@ -6616,16 +5831,6 @@
       "summary": ""
     },
     {
-      "title": "Ipswich fans boo as they equal unwanted record with horror start",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHJleWc2LUVGQ2dNMXJic09PR0JXWHBXUzJwODNkUlRUbFNPNTI1RUZraUV0Y3dSdDFoeGZKbDh2djRlNHdSZXYwOFYyZUd2NlVSSE8tT0VnWEhxNnc1X0FtTmhLVUtkZDlndWtQclNNM2cyWTNXQmtzOER1bnJyTkQ4ZmJKS2JibnpR?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-12T15:42:05.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiiwfbvv95cuxqmhjlewc2luvgq2dnmxjic09pr0jxwhbxuzjwodnkulrubfnpnti1ruzrauv0y3dsddfoegzkbdh2djrlnhdszxywofyyzud2nlvsse8tt0vnwehxnnc1x0fttmhlvutkzdlndwtqclnnm2cywtnxqmtzoer1bnjytkq4zmjks2jibnpr",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "UK nuclear agency hit by major cyber incident as it’s forced to shut down systems in latest blow to Britain’s security",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcUNZMFZnUmJuMEJXQ3pEbkhKdEpDNGZZTVJyMm5Bd3dfZ3ZMOS0taDdRVnVCMW9MSUdidW9EdkM2bVVpNWRLQ1dCaVNkMC0ycWdGZTZyMi1Vbkx2M0xRVjRrTmtzUTlMUXRzX3dRR3M5VEotT2pfcEh1X01wSzRpSzRzdw?oc=5",
       "source": "The Sun",
@@ -6664,16 +5869,6 @@
       "tag": "International",
       "publishedAt": "2026-12-12T15:27:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmilwfbvv95cuxplthvdukzaw9yx0hemedjve5kqxjqumo2uensawrlstnoyzf6axhpd0tcnkjxazridnnsz1fnrey0dwdjdxjadmxqaxvox0fat1dqu2dmzenkvxn4mklczxboue5qcjd6tzrwbjh3dko0efe5r05dci1ftmtkodbmre4yytrvsdhknmpldtrzcvv2qw9pdw93",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Cameron Menzies apologises to crowd midway through defeat to Ally Pally debutant",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlZuOW5UOTkzamsyWlB4RHg3NWJ0bWk3ajFNUlNoVlNWa1BNSUk1dWZScWRtbkh2d3c2UURNelJBN3V6MmVTRkNTR2N0c25yWGY5VUdoeXp3dnE3bllzNlVsNDM4R3JUUXBoWVZ5T29JaFMyVGVxeG0wTkYzM1VfV2ZNME9SRlVDSzdPOUFzWDU2dkEw?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-12T15:23:50.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxnwlzuow5uotkzamsywlb4rhg3nwj0bwk3ajfnulnovlnwa1bnsuk1dwzscwrtbkh2d3c2uurneljbn3v6mmvtrkntr2n0c25ywgy5vudoexp3dne3bllznlvsndm4r3juuxbowvz5t29jafmyvgvxeg0wtkyzm1vfv2znme9srlvdszdpoufzwdu2dkew",
       "type": "article",
       "summary": ""
     },
@@ -6747,16 +5942,6 @@
       "summary": "",
       "videoId": "MwMAKL0y5bI",
       "thumbnail": "https://i.ytimg.com/vi/MwMAKL0y5bI/hqdefault.jpg"
-    },
-    {
-      "title": "Furious Inter exclude player from squad after late-night car crash",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV3VGbHVjOUN0enlkeTM1dTlEZ2w5WGczVEZzVDgtR1Z5bXEwSE5DVDR5bnpHRkRNbmhGMHBWcTEyNEtvWDA4OEd5Qi15eGkwazRacWg2LU1EX0Fva1BITUwyMW0yTlR0V3prUHN0TjMzNnNNaGRiQk9YRk5GQTB6cGJUMzIzVWFqT2k0?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-12T13:41:14.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiiwfbvv95cuxpv3vgbhvjoun0enlketm1dtlez2w5wgczvezzvdgtr1z5bxewse5dvdr5bnphrkrnbmhgmhbwcteynetvwda4oed5qi15egkwazracwg2lu1ex0fva1bituwymw0ytlr0v3pruhn0tjmznnnnagriqk9yrk5gqtb6cgjumzizvwfqt2k0",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Anthony Joshua fights back tears as he dedicates victory to late friends #boxing",
@@ -7093,16 +6278,6 @@
       "tag": "International",
       "publishedAt": "2026-12-12T10:13:15.000Z",
       "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxpnnvxaw1qb0lrse95u0xgrmlosevynxvqejdoytd1cxq5dkjnm3zibjfcn01lmxbmze00aklvoevjv1jpstdmtnd5tuk0r0xawi1wwgfmzhnxmc1yulfzu3v1dlrxcdbtmtjlqxvim3bnoez6vtzgruzanwlunda0uvi1bwzlmezzaucytvcxazjbbw5iblh4t19n",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "$1.7bn MLB team risks homelessness as lockout threatens 30-year ballpark deal",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGxZc1pRV2JqR0o0RGJFZFpUQ19CUEF6SWxnN3dJSW5scG4yaG10VVZIakJjUjJRZ205cHpkQ3BBZVQ1aHFpb2EwT1NUUUVzMzlMUmUya3E4TmRzNVJvcF8xX2loUnM3UlBzT1NmQldhd0xJU1ktNUJFQTE0UHFpei1uUGhPUElXWmZiSWVjZzM5R0ViU2ZDcDRMNA?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-12T10:01:00.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimwfbvv95cuxqbgxzc1prv2jqr0o0rgjfzfpuq19cuef6swxnn3djsw5scg4yag10vvziakjjujjrz205chpkq3bbzvq1ahfpb2ewt1nuuuvzmzlmumuya3e4tmrznvjvcf8xx2lounm3ulbzt1nmqldhd0xju1ktnujfqte0uhfpei1uughpuelxwmziswvjzzm5r0viu2zdcdrmna",
       "type": "article",
       "summary": ""
     },
@@ -8029,16 +7204,6 @@
       "summary": ""
     },
     {
-      "title": "Liverpool quietly make first appointment since Bezos investment complete",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW9Ga3BpNlJoMVFnMlZXd3FiZC1jbDRNcW5XUTZNQWtSb202RnpjT2Q5MHZMUTJTVERJb0Zla0M0SlNDZG94MDNqakV1c2pENF81VXNEMklsSDVpTnMxR21CbldyVlFjSklpdTNZVDJaTDNkT3VHQmRfTGVtN0F5VlpYOWtKbk5rNm1BMlhienZMNlVuT25Z?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T21:11:02.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmilwfbvv95cuxqyw9ga3bpnljomvfnmlzxd3fizc1jbdrncw5xutznqwtsb202rnpjt2q5mhzmutjtverjb0zla0m0slndzg94mdnqakv1c2penf81vxnemklssdvptnmxr21cbldyvlfjsklpdtnzvdjatdnkt3vhqmrftgvtn0f5vlpyowtkbk5rnm1bmlhienzmnlvut25z",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Tyson Fury has Mission Impossible ring walk plan denied by ruling before Anthony Joshua fight",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd3I2R0pkMHlrRnlrcTFWV0hhdHFTUFlUMHMwZDRDOTc3cFUwc3FBU0ZVLWR2b0NRR3p1Q0tqZHBnSHAtNEExRURBUHJnd0QwZmlIcktNMFkyNHZpZFRhRWp6RWVDdjdnWENhZnhxYXZhWVlyc3dpOGt6dTBiRWs0VE1xWGVRMVFBNklnZXVNV0VDYnB2ZmNZ?oc=5",
       "source": "talkSPORT",
@@ -8069,16 +7234,6 @@
       "summary": ""
     },
     {
-      "title": "McCarthy details frostbite saga and 'immaturity' claims as QB relishes NY switch",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbkVkZjNjUS1fdHdlcFJuQTU0bmpqSERBSlg2N2VPU1NLNE9VdlhQQ0NTRG5MSVFQLW40QlV3MmFxRHR1cFZrM0lIQmV0VkRmaC1wTTllTld5Y3JfM0ZkdnpUM0FDUnlEXzUwUHVMTjdVdlVlQllIRF9XS2RfRTFCVi1XdEtGLThpak0yZk5ZcXF3ZFJHTUdzMk9iaFRySnl3UFA4czkxNA?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T20:43:13.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmipwfbvv95cuxpbkvkzjnjus1fdhdlcfjuqtu0bmpqserbslg2n2vpu1nlne9vdlhqq0ntrg5msvfqlw40qlv3mmfxrhr1cfzrm0liqmv0vkrmac1wttlltld5y3jfm0zkdnpum0fdunlexzuwuhvmtjdvdlvlqllirf9xs2rfrtfcvi1xdetglthpak0yzk5zcxf3zfjhtudzmk9iafrysnl3ufa4czkxna",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Stadium completely empty as Tyson Fury vs Anthony Joshua card gets underway",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR25BRWY5WURXbmpNUFhpMVd4Ymc5czNicGw1aHNtVXlaaDRFbWpuZ3Q3M05qYkRXVlYza212RTh2cnpGT0Zrc3M2V3EyVkZCYzNWOHJwQ2NTWnF0Z3RGeXJGZm1TTE1zX1FySTNvV0thcjJHak8zZzVGOHBmb1hocmw3NGtqa1lkeDFoT09xeUxzSnBjcDRfXw?oc=5",
       "source": "The Sun",
@@ -8095,16 +7250,6 @@
       "tag": "International",
       "publishedAt": "2026-12-11T20:21:30.000Z",
       "id": "ar:news.google.com/rss/articles/cbmimafbvv95cuxoskxwwlruvndaenltmdh2vmg0mdjoq2rxmg1hs0dmv1iyqwu1yxrxegdnwmvpbuo4mv9oownjs2pimuz6adztqthvqwtxc2tlrut2n2tzvjj1vulmsujcsxpwblpebfzimkhncdnfq3lkvxzhbhbmq3pct00wu2mzazhnlwpcrvbmyu1hsghmzhdfewdecg5zsw",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Andy Burnham met Man City chiefs 54 times as long-awaited dossier published",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVDZzVUFlQTUycFM2UFl0XzVFR18wREQxMFFuQ0V0WGNBaldHbTVVZXg3Q2pHN1RNeUlLaDVKcmNyai1kUU41OTFOY3ZfV1NuN2ZTWWtUaHNBMDhNVGRpV0hsMU9NZEJqNnFrMFNBXy1JakZtZjJKUlpwTGt5dVEwM1BmcEFxX05vWGsxSzdWaw?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T20:02:15.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmijwfbvv95cuxqvdzzvuflqtuycfm2ufl0xzvfr18wreqxmffuq0v0wgnbaldhbtvvzxg3q2phn1rneulladvkcmnyai1kuu41otfoy3zfv1nun2ztwwtuahnbmdhnvgrpv0hsmu9nzejqnnfrmfnbxy1jakztzjjkulpwtgt5dvewm1bmcefxx05vwgsxszdwaw",
       "type": "article",
       "summary": ""
     },
@@ -8241,42 +7386,12 @@
       "summary": ""
     },
     {
-      "title": "Chelsea will be happy to sell Cole Palmer, he must make this change",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWmxUV3RwUmFXbUxKeEczVXh2d3hnZVEzc1hNYURMUEFoNERwWWpFZUZkSFFZbERBWWVQbW5pUmlhbWU4V19DUFFLa0owSG9DM0tJZlVjOXFiT0dFbHpaUUVIU1ljOUVnUkxPck9HSWRUd1BTRklJeEhxSWxxd1MyVm5BcUU?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T17:30:09.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmihafbvv95cuxqwmxuv3rwumfxbuxkeeczvxh2d3hnzvezc1hnyurmuefonerwwwpfzuzksffzberbwwvqbw5pumlhbwu4v19duffla0owsg9dm0tjzlvjoxfit0dfbhpauuviu1ljouvnukxpck9hswrud1btrkljeehxswxxd1myvm5bcuu",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Prince Naseem breaks down Tyson Fury vs Anthony Joshua in fight fans will hate",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd204dnRnTEJHSXl1c09RZTRTMmxFbldtSUJGMzhTcmpTRVBFUXRUcUIzN1NLYjVDRmNpMXlXZHdLa29wQlJMbVdMWXp0SURYWTRGQzZxMHhBUkRYc1JNZGZRWkNVQ0Z2R3l2S0JIbmJpUHczdGtKbHpOWTBEMmZVajJhWjhBMDR4VFN2YUNHU3JEUQ?oc=5",
       "source": "talkSPORT",
       "tag": "International",
       "publishedAt": "2026-12-11T17:14:39.000Z",
       "id": "ar:news.google.com/rss/articles/cbmikgfbvv95cuxpd204dnrntejhsxl1c09rztrtmmxfbldtsujgmzhtcmptrvbfuxrucuizn1nlyjvdrmnpmxlxzhdla29wqljmbvdmwxp0surywtrgqzzxmhhbukryc1jnzgzrwknvq0z2r3l2s0jibmjpuhczdgtkbhpowtbemmzvajjhwjhbmdr4vfn2yunhu3jeuq",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Coventry to launch formal proceedings over delayed Man United match",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNFZtTnlVWnVGNmdnSTFRSXdiUjNNdTNsRGFGdXZyZThRVlJxV0Uta25PMmcyRFRNY3ZvTGdLY2JWdE5lU2VBbmc2UlJNV1lNVHZGZFBybjNjREt4SGltaXJXUUZxSi1MWnRkM1hRSDNGSmQ0RmpIWnN3YkcyVkp5blZYYVNtQVdiYzJROU1XaUJRVXN3cDYw?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T17:11:29.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmilwfbvv95cuxqnfzttnlvwnvgnmdnstfrsxdiujnndtnsrgfgdxzyzthrvljxv0uta25pmmcyrfrny3zvtgdly2jwde5lu2vbbmc2uljnv1lnvhzgzfbybjnjret4sgltaxjxuuzxsi1mwnrkm1hrsdngsmq0rmpiwnn3ykcyvkp5blzyyvntqvdiyzjrou1xaujrvxn3cdyw",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Mauricio Pochettino outlines expensive punishment for Man United star if he is late again",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjcwSGZwcElCMThNQl9FZ1dqeXNRYVFPT3NBSnktZ2VRSV9SdC1RNDI5Vm04M2NWRXhLNllIRG45TWVuWGRnZXVobmxjNjhSNWxqOXQ3YWl2SHJMSDQwQjBOR3RUb1d4ZDZWX3JCb1JaRjk0UGtfYkdYX0NwZG5hSnd2VWVDQlViNjFoNXR2VlBkZw?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T16:46:35.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmikgfbvv95cuxoujcwsgzwcelcmthnql9fz1dqexnryvfpt3nbsnktz2vrsv9sdc1rndi5vm04m2nwrxhlnllirg45twvuwgrnzxvobmxjnjhsnwxqoxq3ywl2shjmsdqwqjbor3rub1d4zdzwx3jcb1jarjk0ugtfykdyx0nwzg5hsnd2vwvdqlvinjfonxr2vlbkzw",
       "type": "article",
       "summary": ""
     },
@@ -8352,16 +7467,6 @@
       "summary": ""
     },
     {
-      "title": "LeBron James coldly booed by put off 76ers fans as historic streak is snapped",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbnRwMngtWDN5TW5yRWNtX0hJVzJoQ0ZfVTZaMFROLThyUHdBOTdjVC0xTVJMSzI5RGQ1TjBteW5BVm5aV1VhazlTZE5HOEtJRmplM2JBUWdPQ29jTERWOHd3cEFOd1ZzaVhnQkF4Q3Z5aURiWlNpQ2JZaUtjSUxGb3I3RkF6NmlCMjdGd3JNNVNtb2x1NUo0RjVTUQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T15:35:32.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmimwfbvv95cuxnbnrwmngtwdn5tw5yrwntx0hjvzjoq0zfvtzamfrolthyuhdbotdjvc0xtvjmszi5rgq1tjbtew5bvm5av1vhazltze5hoetjrmplm2jbuwdpq29jterwohd3cefod1zzavhnqkf4q3z5auriwlnpq2jzautjsuxgb3i3rkf6nmlcmjdgd3jnnvntb2x1nuo0rjvtuq",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Coventry putting together dossier on Man Utd kick-off delay reveals Lampard",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMVpob0NOUl9vZlV5dDQ2aTBTQ3VKMTd0Qnc3ZlgyakJHNjNQdUN0UVRCT3dlWTdpMm9qR09JVHZZN2d1bGRZWXg2b2FFc2EwQmM4MWNJcDFxdEtLbWEzeDdjNFFCbXlvUUpRYXJNdUpEUjVrNmR5VXJZYWtscmlEQVU0NXotd0dmbzJ3X1VYX3ZZeElCN291OS1n?oc=5",
       "source": "The Sun",
@@ -8378,16 +7483,6 @@
       "tag": "International",
       "publishedAt": "2026-12-11T15:23:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmiogfbvv95cuxqtwfqtulkdevvvgg2rwdoulpjz0jhsdbqmwloowvaunnwwdnucvzwlwrody1pqkfiqxvuq0pmrev2q0rgeunzrdhjb1j0s2fhvhawcfl1shzfa041rktiblvimxhoykrhlwx4a1pxwghpv2hndvnltjfhdhbudtvxwermm2myvvjxelhpvlhnymfnuxddbk0tlxrjac0wq0pfm3c",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Man City subject to fresh investigation over financial conduct by UK watchdog",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORXlyTDBLc3A2YUx3Z0h4YkdiUG1qOFliSGdlV0hDTllFYTVEeE03NWQtaE1UM2xHNWx2dHFKMmhuNUR6NE9tRFlOci1BYTJtbjhTdGRUenRIY1dOXzMyb1B5YmZUQTlrT3Z2dVdzN2hDa01tbkxYcVNFWUJnWkpDeEJUclVXVkhuMm5GT3p2TENmTU45TVJGbnhqY2U2T20ya1E?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T15:05:53.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiogfbvv95cuxorxlytdblc3a2yux3z0h4ykdiug1qoflisgdlv0hdtllfytveee03nwqtae1um2xhnwx2dhfkmmhunur6ne9trfloci1bytjtbjhtdgruenriy1doxzmyb1b5ymzuqtlrt3z2dvdzn2hda01tbkxycvnfwujnwkpdeejuclvxvkhumm5gt3p2tenmtu45tvjgbnhqy2u2t20ya1e",
       "type": "article",
       "summary": ""
     },
@@ -8418,16 +7513,6 @@
       "tag": "International",
       "publishedAt": "2026-12-11T14:23:50.000Z",
       "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxpc2jts0zyzwf4tnltqwrzs0tortzyykhvzfnhulh4qjvzcg9yutvzr3f3ogt3vnawcedzvc13wvvndfbrmjhsmlhomvpjrwzhzlzoq2fzd3riy2nwzkdpzwfstlj5smhwqxkxagzwbupaskeyrkdvz2zorurzueqwztnswlr0x1rjcjdkcmheodeyv01i",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Donald Trump signs controversial Muhammad Ali Revival Act in major boost to Dana White",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa0lJb0V5OXJlSE1EcElROENPdHg5elhNRDlrMDg1RXd6UEVVanVKYnRRRFNya0Z0dU00TEVJOWhiT295WWVJSnlYalJmS0FXWFQyZkhacUxWZGwxbHhyZk9fWDdKQld4M2tFeVFLcHVhdHFiUUw4U1J0d3NMWTY3XzdBT0E1UQ?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T14:15:09.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmihgfbvv95cuxna0ljb0v5oxjlse1ecelroenpdhg5elhnrdlrmdg1rxd6uevvanvkynrrrfnya0z0du00tevjowhit295wwvjsnlyaljms0fxwfqyzkhacuxwzgwxbhhyzk9fwddkqld4m2tfevflchvhdhfiuuw4u1j0d3nmwty3xzdbt0e1uq",
       "type": "article",
       "summary": ""
     },
@@ -8520,16 +7605,6 @@
       "summary": ""
     },
     {
-      "title": "Tiger Woods not eligible for 2027 major at dream venue despite winning it three times",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLQ3RLV2xvRW9idUN5SE5kTURrS2tvMmRKeWhaVEZFNzk4VExLR09GbDgtek5qWVJGRU40d092VXBhYUkwQlRIRFgtT2xxQVZIZzBUc2hCU3l4NW5rSWNJNXV1Qkp5QWNYVFREVXZ3SGJaZk1hYUhuNjFwbzZEQ2s?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T13:14:31.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxtfblq3rlv2xvrw9idun5se5kturrs2tvmmrkewhavezfnzk4vexlr09gbdgtek5qwvjgru40d092vxbhyukwqlrirfgtt2xxqvzizzbuc2hcu3l4nw5rswnjnxv1qkp5qwnyvfrevxz3sgjazk1hyuhunjfwbzzeq2s",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Joshua issues retirement stance hours before Fury world title fight",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0VhU1V6eFdjOGh6djB0UGxfdFB2clJEYzVmMlhDNGtpaDBBby1WRU1qYU5yQjNyT3kxYlhWQXFndWttaWpOa2wtQW9zTHVBUW01a3p2dDlPRTBTZ1lFbWtGb3N2dVAwT3lYS2lSTkpuY25vZ2tNR2hqRVU4amMwN0JfWmY2YzZZbkZ6bE56VHk?oc=5",
       "source": "talkSPORT",
@@ -8546,16 +7621,6 @@
       "tag": "International",
       "publishedAt": "2026-12-11T12:23:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmiekfvx3lxte5nahuwbmd3svq0txg4ekvwtm9mq0p3qmqwwujhlxdvunlremfhb0d0nuxsnwrmogvjyznvvvbxtvu0ofnbes16sy1ormj5cuk5yldsoxpjnhg5v0jtcxq2zuxhaw91mwywmlztvwpjqxvpt3lfsmjntdv3",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Arsenal urged to sack Mikel Arteta’s trusted coach as biggest strength becomes weakness",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ2U3V1NteVFYRUk2M0JiZ1VQaWxmdkJiLXB1MzhJelpNdkdMM3pEamVtYVE5ZUszMzFHTEJBTk5nVVpjMXlPQTQ1MmdRUlgwaGlQNnYxTVU4NXFvNmpqOWJjbk5jUHFrckJlYUtfaDZ1STV3VnJIU3otR3F5WHZwWnpn?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T12:02:33.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmiggfbvv95cuxnz2u3v1ntevfyruk2m0jiz1vqawxmdkjilxb1mzhjelpndkdmm3peamvtyve5zuszmzfhtejbtk5nvvpjmxlpqtq1mmdrulgwaglqnnyxtvu4nxfvnmpqowjjbk5juhfrckjlyutfadz1stv3vnjiu3otr3f5whzwwnpn",
       "type": "article",
       "summary": ""
     },
@@ -8580,16 +7645,6 @@
       "summary": "",
       "videoId": "--iy0VgyzuI",
       "thumbnail": "https://i.ytimg.com/vi/--iy0VgyzuI/hqdefault.jpg"
-    },
-    {
-      "title": "Infantino sacked top FIFA official after Trump request to spark $415k payoff",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUY1OTMtcHFPWFptbzBfQjNmT3Z1UVM2dGRPclVzRzVMZ0FjUEdaT1hJbTJfRUszX2hxS2VRaGhkSjRZUm5RQUFIZkI1YWtiN0NrVzRlclhNUzlocXhJakdSS1Z3ak41aHdCTmtKcEtOenZKbDNpRzJ4VGVYQXdzdmFMRWlZTjhVc3ZTektvaUFYYkRsN3RwdU5YRGJHZw?oc=5",
-      "source": "talkSPORT",
-      "tag": "International",
-      "publishedAt": "2026-12-11T11:35:25.000Z",
-      "id": "ar:news.google.com/rss/articles/cbmingfbvv95cuxpnuy1otmtchfpwfptbzbfqjnmt3z1uvm2dgrpclvzrzvmz0fjuedat1hjbtjfruszx2hxs2vraghksjrzum5rqufizki1ywtin0nrvzrlclhnuzlocxhjakdss1z3ak41ahdctmtkcetoenzkbdnprzj4vgvyqxdzdmfmrwlztjhvc3ztektvaufyykrsn3rwdu5yrgjhzw",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Tyson Fury's morning routine ahead of Joshua fight revealed by brother Tommy",
@@ -9010,6 +8065,19 @@
       "thumbnail": "https://i.ytimg.com/vi/bNWOp0zWmaQ/hqdefault.jpg"
     },
     {
+      "title": "L'édito de Baba: Fury-Joshua, le combat qu'on voulait absolument voir... il y a sept ans",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/l-edito-de-baba-fury-joshua-le-combat-qu-on-voulait-absolument-voir-il-y-a-sept-ans_AN-202612090050.html",
+      "source": "RMC Sport",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "lang": "fr",
+      "feed": "RMC Sport",
+      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/l-edito-de-baba-fury-joshua-le-combat-qu-on-voulait-absolument-voir-il-y-a-sept-ans_an-202612090050.html",
+      "type": "article",
+      "summary": "Ce vendredi 11 décembre à Cardiff, Tyson Fury et Anthony Joshua monteront enfin sur le ring.",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oCDCqQ0T4bVUztRXLkjU8j3ElbA=/0x34:2048x1186/800x0/images/Tyson-Fury-et-Anthony-Joshua-le-30-septembre-2026-2398237.jpg"
+    },
+    {
       "title": "ERISLANDY LARA VS TIM TSZYU BREAKDOWN!!!",
       "url": "https://www.youtube.com/watch?v=PSpgAz9imCI",
       "source": "BoxingWave",
@@ -9080,6 +8148,19 @@
       "summary": "Get 15% off Zapply: https://www.tryzapply.com/COBRA The Cobra is in Turkey with the legends Roy Jones Jr to discuss the big heavyweight fight between Tyson F…",
       "videoId": "TGwooWy2SFE",
       "thumbnail": "https://i.ytimg.com/vi/TGwooWy2SFE/hqdefault.jpg"
+    },
+    {
+      "title": "Boxe: Fury impatient de massacrer la \"saucisse\" Joshua",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-fury-impatient-de-massacrer-la-saucisse-joshua_AV-202612080593.html",
+      "source": "RMC Sport",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-08T15:38:24.000Z",
+      "lang": "fr",
+      "feed": "RMC Sport",
+      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-fury-impatient-de-massacrer-la-saucisse-joshua_av-202612080593.html",
+      "type": "article",
+      "summary": "Tyson Fury a fait preuve d'une belle confiance ce mardi lors d'une conférence de presse organisée en Arabie saoudite avant son combat face à Anthony Joshua.",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/ONA8kBDiWmJOqWryqyJf9R_9VZs=/0x0:2032x1143/800x0/images/Tyson-Fury-lors-d-une-conference-de-presse-avant-son-combat-face-a-Anthony-Joshua-2397917.jpg"
     },
     {
       "title": "Tyson Fury vs. Anthony Joshua fight: Five biggest storylines to follow in British heavyweight showdown",

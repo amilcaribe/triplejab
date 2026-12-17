@@ -710,12 +710,6 @@
     },
     {
      "bodies": [
-      "IBF"
-     ],
-     "name": "Liam Paro"
-    },
-    {
-     "bodies": [
       "WBO"
      ],
      "name": "Devin Haney"
@@ -768,22 +762,6 @@
       "Shakhram Giyasov",
       "Alexis Rocha",
       "Abel Ramos"
-     ]
-    },
-    {
-     "body": "IBF",
-     "updated": "3 Dec",
-     "fighters": [
-      "Paddy Donovan",
-      null,
-      "Richardson Hitchins",
-      "Lewis Crocker",
-      "Brian Norman",
-      "Conah Walker",
-      "Rohan Polanco",
-      "Vadim Musaev",
-      "Tiger Johnson",
-      "David Papot"
      ]
     },
     {
@@ -1978,5 +1956,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-17T13:48:36.527Z"
+ "generatedAt": "2026-12-17T15:32:41.616Z"
 }

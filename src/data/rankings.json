@@ -1169,6 +1169,18 @@
    "holders": [
     {
      "bodies": [
+      "WBC"
+     ],
+     "name": "Bruce Carrington"
+    },
+    {
+     "bodies": [
+      "WBC interim"
+     ],
+     "name": "Rey Vargas"
+    },
+    {
+     "bodies": [
       "IBF"
      ],
      "name": "Angelo Leo"
@@ -1195,6 +1207,22 @@
       "Lorenzo Parra",
       "Liam Davies",
       "Mikito Nakano"
+     ]
+    },
+    {
+     "body": "WBC",
+     "updated": "11 Nov",
+     "fighters": [
+      "Cristobal Lorente",
+      "Sebastian Hernandez",
+      "Albert Gonzalez",
+      "Liam Davies",
+      "Omar Trinidad",
+      "Alan Picasso",
+      "Mikito Nakano",
+      "Toshiki Shimomachi",
+      "Joet Gonzalez",
+      "Brandon Mejia Mosqueda"
      ]
     },
     {
@@ -1950,5 +1978,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-17T12:56:25.452Z"
+ "generatedAt": "2026-12-17T13:48:36.527Z"
 }

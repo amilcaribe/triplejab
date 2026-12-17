@@ -337,6 +337,20 @@
    ]
   },
   {
+   "date": "2027-01-29",
+   "venue": "Las Vegas",
+   "network": "Paramount+",
+   "bouts": [
+    {
+     "a": "Andy Hiraoka",
+     "b": "Ricardo Salas",
+     "rounds": "10 rounds",
+     "detail": "welterweights",
+     "title": false
+    }
+   ]
+  },
+  {
    "date": "2027-01-30",
    "venue": "Manchester, England",
    "network": "DAZN",
@@ -365,6 +379,62 @@
    ]
   },
   {
+   "date": "2027-02-06",
+   "venue": "London",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Moses Itauma",
+     "b": "Arslanbek Makhmudov",
+     "rounds": "10 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Hamzah Sheeraz",
+     "b": "Shakiel Thompson",
+     "rounds": "12 rounds",
+     "detail": "super middleweights",
+     "title": false
+    },
+    {
+     "a": "Jono Carroll",
+     "b": "Royston Barney-Smith",
+     "rounds": "12 rounds",
+     "detail": "junior lightweights",
+     "title": false
+    },
+    {
+     "a": "Constantin Ursu",
+     "b": "Ben Crocker",
+     "rounds": "12 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Tony Curtis Jr.",
+     "b": "Matt McHale",
+     "rounds": "12 rounds",
+     "detail": "junior bantamweights",
+     "title": false
+    },
+    {
+     "a": "Harvey Smith",
+     "b": "Quaise Khademi",
+     "rounds": "12 rounds",
+     "detail": "bantamweights",
+     "title": false
+    },
+    {
+     "a": "Arbnor Jashari",
+     "b": "Sonny Hardy",
+     "rounds": "8 rounds",
+     "detail": "junior lightweights",
+     "title": false
+    }
+   ]
+  },
+  {
    "date": "2027-02-14",
    "venue": "Tokyo",
    "network": "",
@@ -375,6 +445,27 @@
      "rounds": "12 rounds",
      "detail": "for the vacant WBC interim junior featherweight title",
      "title": false
+    },
+    {
+     "a": "Andrew Moloney",
+     "b": "Kyosuke Takami",
+     "rounds": "12 rounds",
+     "detail": "for Moloney's IBF junior bantamweight title",
+     "title": true
+    },
+    {
+     "a": "Anthony Olascuaga",
+     "b": "Kosuke Tomioka",
+     "rounds": "12 rounds",
+     "detail": "for Olascuaga's WBO flyweight title",
+     "title": true
+    },
+    {
+     "a": "Ryusei Matsumoto",
+     "b": "Junior Leandro Zarate",
+     "rounds": "12 rounds",
+     "detail": "for Matsumoto's WBO strawweight title",
+     "title": true
     }
    ]
   },
@@ -407,5 +498,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-13T06:29:30.947Z"
+ "generatedAt": "2026-12-17T13:48:36.707Z"
 }

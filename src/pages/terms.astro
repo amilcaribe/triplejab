@@ -1,0 +1,37 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { SITE } from '../data/site';
+---
+<Layout title="Terms of Use" description="The terms for using TripleJab, including content ownership, links, affiliate relationships and limits of liability." crumbs={[{ name: 'Terms of Use', path: '/terms/' }]}>
+  <article class="mx-auto max-w-3xl px-5 pt-12 md:pt-16">
+    <h1 class="text-4xl font-bold tracking-tight md:text-5xl">Terms of Use</h1>
+    <p class="label mt-4">Last updated December 17, 2026</p>
+    <div class="prose-guide mt-8">
+      <p>These terms apply to your use of TripleJab (www.triplejab.com), operated by Granma Global LLC. By using the site you agree to them. If you don't agree, please don't use the site.</p>
+
+      <h2>Our content</h2>
+      <p>The gear guides and other original writing on TripleJab are ours. You may link to them and quote short excerpts with credit, but please don't republish them in full without asking.</p>
+
+      <h2>Third-party content and links</h2>
+      <p>Headlines, excerpts, videos and podcast episodes shown here belong to their publishers and link to the original source. We don't control those sites and aren't responsible for their content or practices. Our shop at <a href={SITE.shop}>shop.triplejab.com</a> has its own terms at checkout.</p>
+
+      <h2>Affiliate links</h2>
+      <p>Some links are affiliate links. If you buy through one we may earn a commission at no extra cost to you. This doesn't change the price you pay.</p>
+
+      <h2>Not professional advice</h2>
+      <p>Gear guides and training information are general information. They are not medical, coaching or safety advice. Boxing carries a risk of injury. Train with a qualified coach and talk to a doctor before starting a new physical activity.</p>
+
+      <h2>Accuracy</h2>
+      <p>We try to keep the site accurate and current, but schedules, rankings, prices and availability change, and we can't guarantee that everything is complete or up to date. We provide the site as is.</p>
+
+      <h2>Limits of liability</h2>
+      <p>To the fullest extent the law allows, TripleJab and Granma Global LLC aren't liable for losses that come from using the site or relying on its content.</p>
+
+      <h2>Changes</h2>
+      <p>We may update these terms. The date above shows the latest version, and continued use means you accept the changes.</p>
+
+      <h2>Contact</h2>
+      <p>Questions? Use our <a href="/contact/">contact form</a>, or write to Granma Global LLC, Box 524364, The Bronx, NY 10452.</p>
+    </div>
+  </article>
+</Layout>

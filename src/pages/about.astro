@@ -1,0 +1,31 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { SITE } from '../data/site';
+---
+<Layout title="About TripleJab" description="Who runs TripleJab, what the site covers and how we handle sources, gear guides and affiliate links." crumbs={[{ name: 'About', path: '/about/' }]}>
+  <article class="mx-auto max-w-3xl px-5 pt-12 md:pt-16">
+    <h1 class="text-4xl font-bold tracking-tight md:text-5xl">About TripleJab</h1>
+    <div class="prose-guide mt-8">
+      <p>TripleJab is a boxing site for fans and fighters. It brings together news, fight breakdowns, video, podcasts, rankings and the fight schedule in one place, and it publishes original gear guides for people who train.</p>
+
+      <h2>What you'll find here</h2>
+      <ul>
+        <li><strong>The Wire, Articles, Video, Highlights, Shows and Audio.</strong> Headlines, videos and episodes from across boxing. Each item links to the publisher it came from, so you read or watch the original.</li>
+        <li><strong>Schedule and Rankings.</strong> Upcoming fights and current rankings, collected for quick reference.</li>
+        <li><strong>Gear guides.</strong> Original articles written for TripleJab on choosing and using boxing equipment. These are our own writing, not summaries of other sites.</li>
+      </ul>
+
+      <h2>How we treat sources</h2>
+      <p>News and media items on TripleJab belong to their publishers. We show a headline, a short excerpt or an embed, and a link to the original. We don't claim their reporting as ours. If you are a publisher and want something changed or removed, write to us through the <a href="/contact/">contact page</a>.</p>
+
+      <h2>How the gear guides work</h2>
+      <p>The guides are meant to help you decide what to buy, or whether to buy anything. Some of the gear we write about is sold at <a href={SITE.shop}>shop.triplejab.com</a>, and some links are affiliate links, which may earn us a commission at no extra cost to you. When a guide mentions a product we sell or earn from, we say so. We aim to be straightforward about what gear can and can't do, and a guide is not a substitute for coaching.</p>
+
+      <h2>Who runs it</h2>
+      <p>TripleJab is an independent site operated by Granma Global LLC, based in New York. You can reach us through the <a href="/contact/">contact page</a>. Our mailing address is Granma Global LLC, Box 524364, The Bronx, NY 10452.</p>
+
+      <h2>Corrections</h2>
+      <p>If you spot an error, tell us. We'll fix mistakes in our own writing and update the page.</p>
+    </div>
+  </article>
+</Layout>

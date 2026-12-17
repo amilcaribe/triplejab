@@ -90,9 +90,44 @@
      "title": false
     },
     {
+     "a": "Reese Lynch",
+     "b": "Paddy Walsh",
+     "rounds": "8 rounds",
+     "detail": "junior welterweights",
+     "title": false
+    },
+    {
      "a": "Eoghan Lavin",
      "b": "Graham McCormack",
      "rounds": "8 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Adam Olaniyan",
+     "b": "Olexandr Streltsov",
+     "rounds": "6 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Machlan Arthur",
+     "b": "Liam Macmillan",
+     "rounds": "6 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Teo Alin",
+     "b": "Rashid Omar",
+     "rounds": "6 rounds",
+     "detail": "junior lightweights",
+     "title": false
+    },
+    {
+     "a": "Kyle Smith",
+     "b": "Connor Goulding",
+     "rounds": "4 rounds",
      "detail": "middleweights",
      "title": false
     }
@@ -111,10 +146,66 @@
      "title": false
     },
     {
+     "a": "Theophilous Kpakpo Allotey",
+     "b": "Charlie Edwards",
+     "rounds": "12 rounds",
+     "detail": "junior bantamweights",
+     "title": false
+    },
+    {
+     "a": "Samuel Takyi",
+     "b": "Reece Bellotti",
+     "rounds": "10 rounds",
+     "detail": "lightweights",
+     "title": false
+    },
+    {
+     "a": "Jonathan Tetteh",
+     "b": "Elvis Ahorgah",
+     "rounds": "10 rounds",
+     "detail": "super middleweights",
+     "title": false
+    },
+    {
+     "a": "Jerry Lartey",
+     "b": "Rimpassakde Kinda",
+     "rounds": "10 rounds",
+     "detail": "junior welterweights",
+     "title": false
+    },
+    {
+     "a": "Abu Kamoko",
+     "b": "Abdul Aziz Quartey",
+     "rounds": "10 rounds",
+     "detail": "light heavyweights",
+     "title": false
+    },
+    {
+     "a": "Christ Esabe",
+     "b": "Daniel Otoo",
+     "rounds": "8 rounds",
+     "detail": "featherweights",
+     "title": false
+    },
+    {
      "a": "Odel Kamara",
-     "b": "TBA",
-     "rounds": "4 rounds",
+     "b": "Ally Mbukwa",
+     "rounds": "6 rounds",
      "detail": "junior middleweights",
+     "title": false
+    },
+    {
+     "a": "Umar Musah",
+     "b": "Alfred Yartey",
+     "rounds": "4 rounds",
+     "detail": "junior welterweights",
+     "title": false
+    },
+    {
+     "a": "Divine Omojor",
+     "b": "Ignatius Onyango",
+     "rounds": "4 rounds",
+     "detail": "cruiserweights",
      "title": false
     }
    ]
@@ -140,7 +231,7 @@
     },
     {
      "a": "Alistair Overeem",
-     "b": "Jimi Manuwa",
+     "b": "Errol Zimmerman",
      "rounds": "6 rounds",
      "detail": "heavyweights",
      "title": false
@@ -498,5 +589,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-17T13:48:36.707Z"
+ "generatedAt": "2026-12-17T14:32:56.245Z"
 }

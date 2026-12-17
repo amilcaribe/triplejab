@@ -41,17 +41,17 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "19 Oct",
+     "updated": "17 Dec",
      "fighters": [
       "Daniel Dubois",
       "Agit Kabayel",
-      "Tyson Fury",
       "Filip Hrgovic",
+      "Anthony Joshua",
       "Frank Sanchez",
       "Efe Ajagba",
       "Moses Itauma",
+      "Tyson Fury",
       "Murat Gassiev",
-      "Fabio Wardley",
       "Justis Huni"
      ]
     },
@@ -268,18 +268,18 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "27 Nov",
+     "updated": "17 Dec",
      "fighters": [
-      "Callum Smith",
       "Imam Khataev",
       "Willy Hutchinson",
+      "Callum Smith",
       "Najee Lopez",
       "Joshua Buatsi",
       "Radivoje Kalajdzic",
-      "Lerrone Richards",
-      "Albert Ramirez",
       "Umar Dzambekov",
-      "Atif Oberlton"
+      "Sharabutdin Ataev",
+      "Atif Oberlton",
+      "Ali Izmailov"
      ]
     },
     {
@@ -496,17 +496,17 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "27 Nov",
+     "updated": "17 Dec",
      "fighters": [
       "Carlos Adames",
       "Yoenli Hernandez",
-      "Aaron McKenna",
       "Erislandy Lara",
+      "Aaron McKenna",
       "Amari Jones",
       "Troy Isley",
       "Jesus Ramos",
-      "Jahi Tucker",
       "George Liddard",
+      "Jahi Tucker",
       "Denzel Bentley"
      ]
     },
@@ -964,7 +964,7 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "3 Dec",
+     "updated": "17 Dec",
      "fighters": [
       "William Zepeda",
       "Abdullah Mason",
@@ -975,7 +975,7 @@
       "Andres Cortes",
       "Lucas Bahdi",
       "Jose Valenzuela",
-      "Dzmitry Asanau"
+      "Joe Cordina"
      ]
     },
     {
@@ -1081,7 +1081,7 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "20 Nov",
+     "updated": "17 Dec",
      "fighters": [
       "Emanuel Navarrete",
       "Anthony Cacace",
@@ -1090,9 +1090,9 @@
       "Ryan Garner",
       "Eduardo Nunez",
       "Tsendbaatar Erdenebat",
-      "Jazza Dickens",
+      "Moussa Gholam",
       "Hayato Tsutsumi",
-      "Moussa Gholam"
+      "Jazza Dickens"
      ]
     },
     {
@@ -1978,5 +1978,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-17T15:57:46.437Z"
+ "generatedAt": "2026-12-17T19:44:43.418Z"
 }

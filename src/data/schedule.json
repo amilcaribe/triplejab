@@ -456,6 +456,27 @@
    ]
   },
   {
+   "date": "2027-01-30",
+   "venue": "Las Vegas",
+   "network": "DAZN",
+   "bouts": [
+    {
+     "a": "Lindolfo Delgado",
+     "b": "Arthur Biyarslanov",
+     "rounds": "12 rounds",
+     "detail": "for the vacant IBF junior welterweight title",
+     "title": true
+    },
+    {
+     "a": "Albert Gonzalez",
+     "b": "Sebastian Hernandez Reyes",
+     "rounds": "12 rounds",
+     "detail": "featherweights",
+     "title": false
+    }
+   ]
+  },
+  {
    "date": "2027-02-06",
    "venue": "Las Vegas",
    "network": "DAZN",
@@ -589,5 +610,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-17T14:32:56.245Z"
+ "generatedAt": "2026-12-18T13:33:54.855Z"
 }

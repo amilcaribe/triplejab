@@ -151,18 +151,18 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "20 Nov",
+     "updated": "18 Dec",
      "fighters": [
       "David Benavidez",
       "Gilberto Ramirez",
-      "Michal Cieslak",
       "Noel Mikaelian",
       "Cheavon Clarke",
       "Chris Billam-Smith",
       "Viddal Riley",
       "Badou Jack",
-      "Ryan Rozicki",
-      "Leonardo Mosquea"
+      "Leonardo Mosquea",
+      "Michal Cieslak",
+      "Robin Safar"
      ]
     },
     {
@@ -724,7 +724,7 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "15 Sep",
+     "updated": "18 Dec",
      "fighters": [
       "Devin Haney",
       "Ryan Garcia",
@@ -734,7 +734,7 @@
       "Eimantas Stanionis",
       "Rohan Polanco",
       "Raul Curiel",
-      "Alexis Rocha",
+      "Conah Walker",
       "Rolando Romero"
      ]
     },
@@ -1317,7 +1317,7 @@
       "Ryosuke Nishida",
       "Bryan Mercado",
       "Alex Santisima",
-      "Jose Tito Sanchez",
+      "Tito Sanchez",
       "Jun Ikegawa"
      ]
     },
@@ -1978,5 +1978,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-18T05:16:33.309Z"
+ "generatedAt": "2026-12-18T14:22:39.911Z"
 }

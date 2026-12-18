@@ -608,7 +608,56 @@
      "title": true
     }
    ]
+  },
+  {
+   "date": "2027-02-27",
+   "venue": "London",
+   "network": "Paramount+",
+   "bouts": [
+    {
+     "a": "Martin Bakole",
+     "b": "TBA",
+     "rounds": "10 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Johnny Fisher",
+     "b": "TBA",
+     "rounds": "10 rounds",
+     "detail": "heavyweights",
+     "title": false
+    },
+    {
+     "a": "Lucas Roehrig",
+     "b": "TBA",
+     "rounds": "8 rounds",
+     "detail": "cruiserweights",
+     "title": false
+    },
+    {
+     "a": "Kayla Allen",
+     "b": "TBA",
+     "rounds": "6 rounds",
+     "detail": "women's junior welterweights",
+     "title": false
+    },
+    {
+     "a": "Vinnie Kemp",
+     "b": "TBA",
+     "rounds": "4 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Fred Pullen",
+     "b": "TBA",
+     "rounds": "4 rounds",
+     "detail": "lightweights",
+     "title": false
+    }
+   ]
   }
  ],
- "generatedAt": "2026-12-18T13:33:54.855Z"
+ "generatedAt": "2026-12-18T19:14:20.483Z"
 }

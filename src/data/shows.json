@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-19T22:37:56.646Z",
+  "generatedAt": "2026-12-20T00:11:41.308Z",
   "items": [
+    {
+      "title": "Fight Night LIVE on talkSPORT | 19-Dec-26",
+      "url": "https://www.youtube.com/watch?v=aPEun--h738",
+      "source": "talkSPORT Boxing",
+      "tag": "Show",
+      "publishedAt": "2026-12-20T00:08:06.000Z",
+      "id": "yt:aPEun--h738",
+      "type": "video",
+      "summary": "The latest from the world of boxing, including interviews with some of the biggest names in the sport.",
+      "videoId": "aPEun--h738",
+      "thumbnail": "https://i.ytimg.com/vi/aPEun--h738/hqdefault.jpg",
+      "duration": "178:37"
+    },
     {
       "title": "LIVE: PFL Lyon Full Card | Lapilus vs McKee | Atangana vs Battle | Abdouraguimov vs Binder",
       "url": "https://www.youtube.com/watch?v=MY-aF_oo1_A",
@@ -611,6 +624,7 @@
     "9qkuQsZMec4": 42,
     "QvUHQomQWMw": 16856,
     "MY-aF_oo1_A": 21286,
-    "bnwuZ6jRNGk": 53
+    "bnwuZ6jRNGk": 53,
+    "aPEun--h738": 10717
   }
 }

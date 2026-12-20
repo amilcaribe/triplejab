@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-20T08:12:58.217Z",
+  "generatedAt": "2026-12-20T14:38:17.664Z",
   "items": [
+    {
+      "title": "\"AJ IMPRESSED ME!\" Adam Catterall DEFENDS Anthony Joshua from \"HUG-FEST\" criticism!",
+      "url": "https://www.youtube.com/watch?v=ANPtsdYglTI",
+      "source": "talkSPORT Boxing",
+      "tag": "Show",
+      "publishedAt": "2026-12-20T14:03:40.000Z",
+      "id": "yt:ANPtsdYglTI",
+      "type": "video",
+      "summary": "Adam Catterall and Spencer Oliver reflect on Tyson Fury Vs Anthony Joshua a week after the fight.",
+      "videoId": "ANPtsdYglTI",
+      "thumbnail": "https://i.ytimg.com/vi/ANPtsdYglTI/hqdefault.jpg",
+      "duration": "41:46"
+    },
     {
       "title": "Devin Haney Cruises Past Paro, Ryan Garcia Rematch Loading? | ALL THE SMOKE FIGHT LIVE",
       "url": "https://www.youtube.com/watch?v=XerUMahlXq8",
@@ -644,6 +657,7 @@
     "OOSFOO-0MCs": 17,
     "qFRMwe9hgOQ": 86,
     "YC6SdEWTXAs": 79,
-    "XerUMahlXq8": 3061
+    "XerUMahlXq8": 3061,
+    "ANPtsdYglTI": 2506
   }
 }

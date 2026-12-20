@@ -1,16 +1,26 @@
 {
-  "generatedAt": "2026-12-20T02:20:29.456Z",
+  "generatedAt": "2026-12-20T02:59:08.723Z",
   "items": [
     {
       "title": "Devin Haney vs Liam Paro: Live blog, round-by-round and results",
       "url": "https://www.badlefthook.com/live-boxing-updates/121295/devin-haney-vs-liam-paro-live-blog-round-by-round-and-results",
       "source": "Bad Left Hook",
       "tag": "Fight News",
-      "publishedAt": "2026-12-20T02:08:56.000Z",
+      "publishedAt": "2026-12-20T02:49:03.000Z",
       "id": "ar:www.badlefthook.com/live-boxing-updates/121295/devin-haney-vs-liam-paro-live-blog-round-by-round-and-results",
       "type": "article",
       "summary": "Devin Haney and Liam Paro square off in a welterweight title unification tonight from San Francisco, and we’ll be here with live, round-by-round updates!",
       "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/12/haney-paro.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "Ramos Jr Stops Hogan In The Twelfth",
+      "url": "https://fightnews.com/ramos-jr-stops-hogan-in-the-twelfth/203009",
+      "source": "Fightnews",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T02:28:12.000Z",
+      "id": "ar:fightnews.com/ramos-jr-stops-hogan-in-the-twelfth/203009",
+      "type": "article",
+      "summary": "By Boxing Bob Newman In a battle of southpaw middleweights, Jesus Ramos Jr."
     },
     {
       "title": "比嘉大吾「ボクシングってきついけど休める時間多いじゃないですか？」",
@@ -164,10 +174,22 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40WFlQYmR1M0JhbHM1TjV1QXJUSXQ0VkxkcWs0YlZzOU50VGYwcmlidlZOYmtEOUFIWkJCQnlxU25mdXhsUFhWQlJvU3B3QUhBejFaXzJTQXNkOExNbmlyeF9JLURxTHgzNFJYQ3pJZnR0bENXX1doVEJtNDJWeFU?oc=5",
       "source": "Yahoo!ニュース",
       "tag": "Fight News",
-      "publishedAt": "2026-12-19T23:46:08.000Z",
+      "publishedAt": "2026-12-19T23:44:28.000Z",
       "lang": "jp",
       "feed": "Google News (JP)",
       "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte40wflqymr1m0jhbhm1tjv1qxjusxq0vkxkcws0ylzzou50vgywcmlidlzoymteoufiwkjcqnlxu25mdxhsufhwqljvu3b3quhbejfaxzjtqxnkoexnbmlyef9jlurxthgznfjyq3pjznr0benxx1dovejtndjwefu",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "【ボクシング】井上拓真－メディナの統一戦、3月は見送りへ ハーン会長「メディナは少しけがをしていて、この先数カ月は試合ができない」（スポーティングニュース日本版）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRNmNLX2FybFRIbmFfZm5GSUN0RnpxMnczWlBVTlBRNmplU2htUldkc2Fielh0RVdvQVE5a1paclZnMkdwTkpCdGJWOW5yMjZGaXNlSENuZ2JXczloTWh2eno5bk9aU2l1VUt6UlgydElqSmFUbnNtMDQ1NXN1M0k?oc=5",
+      "source": "Yahoo!ニュース",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-19T23:39:45.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxtfbrnmnlx2fybfribmffzm5gsun0rnpxmnczwlbvtlbrnmplu2htuldkc2fielh0rvdvqve5a1paclznmkdwtkpcdgjwow5ymjzgaxnlsenuz2jxczlotwh2eno5bk9au2l1vut6ulgydelqsmfubnntmdq1nxn1m0k",
       "type": "article",
       "summary": ""
     },
@@ -387,6 +409,18 @@
       "tag": "International",
       "publishedAt": "2026-12-19T21:39:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmijafbvv95cuxntvgzemffqxrkejrqqki5mkuxcwvfegt2ci1kwfl0b2gtyy1hanbdakt0wuxkx19tq1vbx3r1blzxtzl2oudzthc5b3hcq204dzficgjdne92wdllylryafl6bkz4snmyn3r2q0dxsevjrtfvrvrrmmcwb2zivlpgmwryawjocfk4wvdmng",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Casablanca-Settat remporte la Coupe du Trône de boxe chez les seniors dames et hommes",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVV2aldPendJVUxscXlZUXlxQzBwbE1TUXZ4LXktaDlPYVBNaGZRNmdGY1MwWDVXeHBGYzA3V2xLWXo5U1pLSUw2VzdocnJxY3BsckVyUm9adUFabXBTSXI2NEZVNGxOSlVDSmtWU2R6VWlLZUY4dmtYbk40R3cza3lLQ2szMi00MHF5M0F2RHB1VnA5cjUzeG81SmVLUQ?oc=5",
+      "source": "Yabiladi.com",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-19T21:37:00.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmingfbvv95cuxqvvv2aldpendjvuxscxlzuxlxqzbwbe1tuxz4lxktadlpyvbnagzrnmdgy1mwwdvxehbgyza3v2xlwxo5u1plsuw2vzdocnjxy3bsckvyum9adufabxbtsxi2nezvngxoslvdsmtwu2r6vwllzuy4dmtybk40r3cza3llq2szmi00mhf5m0f2rhb1vna5cjuzeg81smvluq",
       "type": "article",
       "summary": ""
     },
@@ -693,6 +727,18 @@
       "lang": "ru",
       "feed": "Google News (RU)",
       "id": "ar:news.google.com/rss/articles/cbmiwwfbvv95cuxnbjgxelbat0jwr2tkbtvvavphrti4djniwk95bem3v0jky0npdwljt1ezrdrkrjbcx2rqegv0dzmtd3dvog43durtyli4cghhsmxrowhyu2xccki1t2uwowrquf9qv3bscxrmudnsqlnhwthrdfh6dljxsks5cxptdevcwmdiujrymglkc1rzoerny1dfoe1iddrvskvzcwn0eehfnnjjcta5bjlbvhrzskyxq2pocgllmlhdqk55b3zpowc",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Devin Haney vs Liam Paro: cartelera, horario y dónde ver EN VIVO la pelea de box",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemFhX3NtWlJnZmg3aUNja0JTejNOYXhaVmlNTG9ZRFg0NUdMRUZiS2dPR2tIdW9WV2Y5YlRFNGI3VG96MjA3TzB0OUxhdVRaNmZMenFtTkh5c3hZRDJKZW9BZ3V1QmYzdFpxN2NMckF0WHFwWjYxYlpjbVN2UV9Uc28tbjBaS1JpMHExMWI4Q0JqaGdTdHdldlRjVjE2RU1oeUU1QXlRZ1BBbGI3?oc=5",
+      "source": "GQ México y Latinoamérica",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-19T17:02:00.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmirafbvv95cuxoemfhx3ntwljnzmg3aunja0jtejnoyxhavmlntg9zrfg0nudmruzis2dpr2tidw9wv2y5ylrfngi3vg96mja3tzb0ouxhdvranmzmenfttkh5c3hzrdjkzw9bz3v1qmyzdfpxn2nmckf0whfwwjyxylpjbvn2uv9uc28tbjbas1jpmhexmwi4q0jqagdtdhdldlrjvje2ru1oeuu1qxlrz1bbbgi3",
       "type": "article",
       "summary": ""
     },
@@ -1157,18 +1203,6 @@
       "id": "ar:www.nikkansports.com/battle/boxing/news/202612190001779.html",
       "type": "article",
       "summary": "フライ級で、17歳の高校生ボクサー高橋歩夢（森岡）が全日本新人王＆大会最優秀選手に輝いた。同級決勝で柳田優希（25＝湘南龍拳）と激突。キレ味良い右ストレートを打ち込み、3回にはワンツーでダウンも奪取。4回には近距離で連打を浴びせ、相手陣…"
-    },
-    {
-      "title": "【ボクシング】26年全日本新人王MVPは17歳高橋歩夢、技能賞は高岡賢伸、敢闘賞は柳生義宗（日刊スポーツ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTY2R6Ri1KR2VoMjJHMTRxOE51OTQxWTh4dHJLOTFvSDg1T3NzbXdGZy05Q3p2T2I4S3hOS2VBY3ZTS2dWMmJjVVFadlp2UmMzUWxtdTBhX1lwczB5b3NCZHBiSUFMV3hQdXFKcFZfYjdvZTdQZWtiaVFUWkNPTzg?oc=5",
-      "source": "Yahoo!ニュース",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-19T11:57:00.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxtfbty2r6ri1kr2vomjjhmtrxoe51otqxwth4dhjlotfvsdg1t3nzbxdgzy05q3p2t2i4s3hos2vby3zts2dwmmjjvvfadlp2ummzuwxtdtbhx1lwczb5b3nczhbisufmv3hqdxfkcfzfyjdvztdqzwtiavfuwknptzg",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Anthony Cacace vs Nick Ball: cuándo es, fecha, a qué hora es, canal, TV y dónde ver online boxeo",
@@ -1807,18 +1841,6 @@
       "summary": "Jarrell Miller and Tony Yoka tangled at Friday’s final press conference ahead of their heavyweight main event scheduled for Sunday in Accra, Ghana"
     },
     {
-      "title": "Boxeo en Zongolica: dos jóvenes buscarán títulos internacionales el 26 de diciembre - El Sol de Orizaba",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcUtSa3dsbWRYU3Ezd1p0X1g4c0lzUGRoZ2UtTkRQZ2p5VWlONWI0aGl0SmJ4akgtRjc2MGItaUhUXzdxN21PSDJzQnczWjJ2dncyaE91c2phUlMwSzYzdG5oZmFKZEhVU3hzbjFFOGdVNEFoY0VJaFhRS1ltSXNMMjh2M3M4VWg5MUFFWW5uU2J1MlRMaUY1WWd2dHhQZnZrSDEtLU9lVldGU2hBV0swdzQ4QjVGRlp1Rk9DOHNDSFN6b2d3OER4WmV5SEE2Mlk?oc=5",
-      "source": "El Sol de México",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-19T02:25:32.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmizwfbvv95cuxqcutsa3dsbwryu3ezd1p0x1g4c0lzugroz2uttkrqz2p5vwlonwi0agl0smj4akgtrjc2mgitauhuxzdxn21psdjzqnczwjj2dncyae91c2phulmwszyzdg5ozmfkzehvu3hzbjffogdvnefoy0vjafhrs1ltsxnmmjh2m3m4vwg5muffww5uu2j1mlrmauy1wwd2dhhqznzrsdetlu9lvldgu2hbv0swdzq4qjvgrlp1rk9dohndsfn6b2d3oer4wmv5see2mlk",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "COMBAT FC® Great American Beer Hall Tickets",
       "url": "https://fightnews.com/combat-fc-great-american-beer-hall-tickets/202927",
       "source": "Fightnews",
@@ -1857,16 +1879,6 @@
       "id": "ar:fightnews.com/weights-from-mexico-state/202934",
       "type": "article",
       "summary": "By Gabriel F. Cordero Manuel Cosme Sosa 255.40 vs Carlos Martín Villegas Aguilar 267 FECOMBOX Heavyweight Championship Shoki The post Weights From Mexico Sta…"
-    },
-    {
-      "title": "Erislandy Lara Sets Sights On Mega Fights With Canelo Alvarez And Terence Crawford",
-      "url": "https://fightnews.com/erislandy-lara-sets-sights-on-mega-fights-with-canelo-alvarez-and-terence-crawford/202938",
-      "source": "Fightnews",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-19T01:32:24.000Z",
-      "id": "ar:fightnews.com/erislandy-lara-sets-sights-on-mega-fights-with-canelo-alvarez-and-terence-crawford/202938",
-      "type": "article",
-      "summary": "Reigning WBA Middleweight World Champion Seeks Legacy-Defining Showdowns Following Sensational Knockout of Tim Tszyu Fresh off his The post Erislandy Lara Se…"
     },
     {
       "title": "Zwei neue Welt­meis­ter in der Zwei­brü­cker Fest­hal­le",
@@ -2133,18 +2145,6 @@
       "id": "ar:www.boxingscene.com/articles/ernesto-mercado-takes-aim-at-dalton-smith-and-eddie-hearn-he-wont-put-his-boy-in-with-me",
       "type": "article",
       "summary": "Tito Mercado says Dalton Smith did not beat Alberto Puello and calls him a fake Ricky Hatton."
-    },
-    {
-      "title": "Boxe : deux improbables débuts de bagarre entre Tony Yoka et Jarrell Miller à deux jours de leur combat au Ghana",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPR3BVSjA0dWhyeWl0d3hXQ1lVMTZOXzVPa3Vmb21Oc21pS1hIeXo5amJhNkExTm5Rb2dFdTdhNDZ2Y2d1UlB0VC1OV3p6SjJkbXBiVk5NZlJsRVljSUdmcnc3UzZMNWs4QnhUYzdXWXVXRjRhdmt4MzZuRzQyYk9Bek4yU0tQZ2VDSndXdDlzdFBSajRrVDItcE1vWFlBazZ3MnZVbVdaWXA2VGpwT0RyaDcxQzhucndyT3Q0Ulp2eGhIWTNlQnRiS0JPUFRqX2tkbE1fSE5yQVdZdnVRdlhQa0RnRUt5VUpBZnhfZUtHM05kUW5ENjNfSlN1d3BLbHdfQVE3cG9jdnpCWnVWLUJMcFNBaw?oc=5",
-      "source": "Le Parisien",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-18T17:30:35.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmikwjbvv95cuxpr3bvsja0dwhyewl0d3hxq1lvmtzoxzvpa3vmb21oc21ps1hiexo5amjhnkextm5rb2dfdtdhndz2y2d1ulb0vc1ov3p6sjjkbxbivk5nzljsrvljsudmcnc3uzzmnws4qnhuyzdxwxvxrjrhdmt4mzzurzqyyk9bek4yu0tqz2vdsndxddlzdfbsajrrvditce1vwflbazz3mnzvbvdawxa2vgpwt0ryadcxqzhucndyt3q0ulp2eghiwtnlqnris0jpufrqx2tkbe1fse5yqvdzdnvrdlhqa0rnrut5vupbznhfzuthm05kuw5enjnfsln1d3blbhdfqve3cg9jdnpcwnvwlujmcfnbaw",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Ex-campeão de boxe é encontrado morto em trilha na França",

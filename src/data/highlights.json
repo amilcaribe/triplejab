@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-20T02:20:29.479Z",
+  "generatedAt": "2026-12-20T06:36:24.420Z",
   "items": [
+    {
+      "title": "Brian Norman delivers vs Abel Ramos | Fight Highlights",
+      "url": "https://www.youtube.com/watch?v=7_H66FukW90",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-20T06:08:34.000Z",
+      "id": "yt:7_H66FukW90",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "7_H66FukW90",
+      "thumbnail": "https://i.ytimg.com/vi/7_H66FukW90/hqdefault.jpg"
+    },
+    {
+      "title": "Tiger Johnson gets the knockout over Luna | Fight Highlights",
+      "url": "https://www.youtube.com/watch?v=_YczqqLSki8",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-20T06:02:21.000Z",
+      "id": "yt:_YczqqLSki8",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "_YczqqLSki8",
+      "thumbnail": "https://i.ytimg.com/vi/_YczqqLSki8/hqdefault.jpg"
+    },
     {
       "title": "A Card FULL of warriors | Cacace vs. Ball | Fight Highlights",
       "url": "https://www.youtube.com/watch?v=Z65JJ1a4g6s",
@@ -696,30 +720,6 @@
       "publishedAt": "2026-11-05T22:19:51.134Z",
       "videoId": "pOZbiUG5j5I",
       "thumbnail": "https://i.ytimg.com/vi/pOZbiUG5j5I/hqdefault.jpg"
-    },
-    {
-      "id": "yt:gFqFGF1zV8Q",
-      "type": "video",
-      "title": "FULL CARD HIGHLIGHTS | Sebastian Fundora vs. Ermal Hadribeaj",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=gFqFGF1zV8Q",
-      "source": "DAZN Boxing",
-      "tag": "Highlights",
-      "publishedAt": "2026-11-05T22:19:51.134Z",
-      "videoId": "gFqFGF1zV8Q",
-      "thumbnail": "https://i.ytimg.com/vi/gFqFGF1zV8Q/hqdefault.jpg"
-    },
-    {
-      "id": "yt:kh4h01MdtkU",
-      "type": "video",
-      "title": "WHAT AN UPSET! Ricardo Sandoval vs. Sergio Mendoza | Fight Highlights",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=kh4h01MdtkU",
-      "source": "DAZN Boxing",
-      "tag": "Highlights",
-      "publishedAt": "2026-11-05T22:19:51.134Z",
-      "videoId": "kh4h01MdtkU",
-      "thumbnail": "https://i.ytimg.com/vi/kh4h01MdtkU/hqdefault.jpg"
     }
   ],
   "seen": {}

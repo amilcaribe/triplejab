@@ -1,83 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-20",
-   "venue": "Accra, Ghana",
-   "network": "DAZN",
-   "bouts": [
-    {
-     "a": "Jarrell Miller",
-     "b": "Tony Yoka",
-     "rounds": "10 rounds",
-     "detail": "heavyweights",
-     "title": false
-    },
-    {
-     "a": "Theophilous Kpakpo Allotey",
-     "b": "Charlie Edwards",
-     "rounds": "12 rounds",
-     "detail": "junior bantamweights",
-     "title": false
-    },
-    {
-     "a": "Samuel Takyi",
-     "b": "Reece Bellotti",
-     "rounds": "10 rounds",
-     "detail": "lightweights",
-     "title": false
-    },
-    {
-     "a": "Jonathan Tetteh",
-     "b": "Elvis Ahorgah",
-     "rounds": "10 rounds",
-     "detail": "super middleweights",
-     "title": false
-    },
-    {
-     "a": "Jerry Lartey",
-     "b": "Rimpassakde Kinda",
-     "rounds": "10 rounds",
-     "detail": "junior welterweights",
-     "title": false
-    },
-    {
-     "a": "Abu Kamoko",
-     "b": "Abdul Aziz Quartey",
-     "rounds": "10 rounds",
-     "detail": "light heavyweights",
-     "title": false
-    },
-    {
-     "a": "Christ Esabe",
-     "b": "Daniel Otoo",
-     "rounds": "8 rounds",
-     "detail": "featherweights",
-     "title": false
-    },
-    {
-     "a": "Odel Kamara",
-     "b": "Ally Mbukwa",
-     "rounds": "6 rounds",
-     "detail": "junior middleweights",
-     "title": false
-    },
-    {
-     "a": "Umar Musah",
-     "b": "Alfred Yartey",
-     "rounds": "4 rounds",
-     "detail": "junior welterweights",
-     "title": false
-    },
-    {
-     "a": "Divine Omojor",
-     "b": "Ignatius Onyango",
-     "rounds": "4 rounds",
-     "detail": "cruiserweights",
-     "title": false
-    }
-   ]
-  },
-  {
    "date": "2026-12-24",
    "venue": "Dubai, United Arab Emirates",
    "network": "Prime Video and DAZN",
@@ -526,5 +449,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-20T05:25:22.646Z"
+ "generatedAt": "2026-12-20T23:04:24.979Z"
 }

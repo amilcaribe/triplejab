@@ -1,12 +1,23 @@
 {
-  "generatedAt": "2026-12-20T20:14:30.791Z",
+  "generatedAt": "2026-12-20T21:04:12.125Z",
   "items": [
+    {
+      "title": "Manny Pacquiao still on two-time world champion’s hit list for next fight",
+      "url": "https://boxingnewsonline.net/news/pacquiao-still-on-champions-hit-list/",
+      "source": "Boxing News",
+      "tag": "International",
+      "publishedAt": "2026-12-20T20:49:35.000Z",
+      "id": "ar:boxingnewsonline.net/news/pacquiao-still-on-champions-hit-list",
+      "type": "article",
+      "summary": "has had a frustrating 2026, linked to a host of professional bouts but ultimately partaking in none.",
+      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797515507409353121/Manny-Pacquiao.jpg"
+    },
     {
       "title": "DIRECT. Boxe: suivez en live le combat entre Tony Yoka et Jarrell Miller au Ghana",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-live-le-combat-entre-tony-yoka-et-jarrell-miller-au-ghana_LN-202612200296.html",
       "source": "RMC Sport",
       "tag": "Fight News",
-      "publishedAt": "2026-12-20T20:13:14.000Z",
+      "publishedAt": "2026-12-20T20:44:35.000Z",
       "lang": "fr",
       "feed": "RMC Sport",
       "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-live-le-combat-entre-tony-yoka-et-jarrell-miller-au-ghana_ln-202612200296.html",
@@ -23,6 +34,30 @@
       "lang": "jp",
       "feed": "Google News (JP)",
       "id": "ar:news.google.com/rss/articles/cbmidkfvx3lxte9mdmjkcmdmm1nldhfwumdadle4m1ncq05rnfndwgd4werrrg8xy1jpmzi3t2jhoxbobkq1vmdlotjktnhhywx6n2ktunpzz0x4zwxkc2rtwg5trzbyvkjjcgzwexbssetvs1drcuzpz1k2qthnyle",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Какаче о бое с Ломаченко: только за очень большие деньги",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQktlamUtRkZDdmNqOHR2cjJscG9kcW83OUJoT3BkbjhSaE1lWGFlVFdGNTB4cGo4NnRXZ0ljeV9QSzNRSGJjZUVzb3FOTGk0dEI3ejIyUElIeEFHdW1XcXNnT0ZqY0hFb0xzZFdMYWU0NTI2WHZwdmFUZjc4UEZQalNn?oc=5",
+      "source": "vRINGe.com",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T19:55:00.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmiggfbvv95cuxpqktlamutrkzddmnqohr2cjjscg9kcw83oujot3bkbjhsae1lwgflvfdgntb4cgo4nnrxz0ljev9qsznrsgjjzuvzb3fotgk0dei3ejiyuelieefhdw1xcxnnt0zqy0hfb0xzzfdmywu0nti2whzwdmfuzjc4uezqalnn",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Berliner ist jüngster Boxweltmeister aller Zeiten Arminius Rolle schlägt seinen Gegner spektakulär k. o.",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ2ktZkFoMk0xb0g4YjdVblNBUzE4cVRfX1FpNDhkWVBRUldEQ290UmdsSXBJQ2NIT0dPaVlubVU2MzZ6SGpXNWZWNWxVb2lRN0lsVXZTdl9zR3Fqem14aGw1Z1pzRzBSUVdnMGdPeVBWbERmTmphbVJ3Z0tEUk12WVpVV0RGUzdyRUprSHdwWVZDMmtzLThNX1FvYUZXV1BpLUZaZ2NPcm9sS2gxR0FwdU16eFBkVWZ4aFFHTnV5dDRpejY4SDh5cU5Ga05zeFdKN0JZ?oc=5",
+      "source": "Tagesspiegel",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T19:54:25.000Z",
+      "lang": "de",
+      "feed": "Google News (DE)",
+      "id": "ar:news.google.com/rss/articles/cbmi0wfbvv95cuxoq2ktzkfomk0xb0g4yjdvblnbuze4cvrfx1fpndhkwvbruldeq290umdssxbjq2nit0dpavlubvu2mzz6sgpxnwzwnwxvb2lrn0lsvxztdl9zr3fqem14agw1z1pzrzbsuvdnmgdpevbwbermtmphbvj3z0teuk12wvpvv0rguzdyruprshdwwvzdmmtzlthnx1fvyuzxv1bpluzaz2npcm9ss2gxr0fwdu16efbkvwz4affhtnv5ddrpejy4sdh5cu5ga05zefdkn0jz",
       "type": "article",
       "summary": ""
     },
@@ -86,18 +121,6 @@
       "summary": ""
     },
     {
-      "title": "Какаче о бое с Ломаченко: только за очень большие деньги",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQktlamUtRkZDdmNqOHR2cjJscG9kcW83OUJoT3BkbjhSaE1lWGFlVFdGNTB4cGo4NnRXZ0ljeV9QSzNRSGJjZUVzb3FOTGk0dEI3ejIyUElIeEFHdW1XcXNnT0ZqY0hFb0xzZFdMYWU0NTI2WHZwdmFUZjc4UEZQalNn?oc=5",
-      "source": "vRINGe.com",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-20T19:17:48.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmiggfbvv95cuxpqktlamutrkzddmnqohr2cjjscg9kcw83oujot3bkbjhsae1lwgflvfdgntb4cgo4nnrxz0ljev9qsznrsgjjzuvzb3fotgk0dei3ejiyuelieefhdw1xcxnnt0zqy0hfb0xzzfdmywu0nti2whzwdmfuzjc4uezqalnn",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "\"He's a very strange guy\" Murat Gassiev on Tyson Fury's future #boxing #shorts",
       "url": "https://www.youtube.com/shorts/TP44o2ui7qs",
       "source": "Sun Boxing",
@@ -122,18 +145,6 @@
       "thumbnail": "https://i.ytimg.com/vi/hx7Zz052Y1k/hqdefault.jpg"
     },
     {
-      "title": "【ボクシング】井岡一翔「ここで終われば一度きりの人生絶対に後悔する」",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nbExGTTZiNGNBN19iTVhORXJYU1dGa2QwNHNqaWlteEFjUndqa1Y0NmxIVXRsZS1seFB2ZGJwT1Z3S1p3YlpBQXFiS3BIUWJqakNpcUVoa2tOMEJpOTVZc3Utb3Q2cEdWZHo1dFR5dFdaSUIwbGc?oc=5",
-      "source": "サンスポ",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-20T19:00:00.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmidkfvx3lxte5nbexgttzingnbn19itvhorxjyu1dga2qwnhnqawlteefjundqa1y0nmxivxrszs1sefb2zgjwt1z3s1p3ylpbqxfis3biuwjqaknpcuvoa2tomejpotvzc3utb3q2cedwzho1dfr5dfdasuiwbgc",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "¿Puede David Benavídez llenar el Estadio Azteca si pelea contra Usyk?",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcm1IcXprUTFMa2tmSFRtR2dNU0owc0czUDF6ZGhBNkVfeHdiT3ZJbE1lSUZEZ3BkVm9PaWhCbllBWFl5QmtKNElOSzJOMlJNeU90eDU3VzI4eUVMdlVGM2FoV0YyR05rSUk5NU9rSDRSNWprRjBrREktN0hTZjZpckNEd3ViYmxlVG9iaWdVcG8yWEFrVU1hdlFFaWhqWUllNDBuV1pDWFEzVzNKTmVPNHIzenFhUEE?oc=5",
       "source": "ESPN México",
@@ -142,6 +153,18 @@
       "lang": "es",
       "feed": "Google News (ES)",
       "id": "ar:news.google.com/rss/articles/cbmitwfbvv95cuxpcm1icxprutfma2tmsfrtr2dnu0owc0czudf6zghbnkvfehdit3zjbe1lsuzez3bkvm9pawhcbllbwfl5qmtkneloszjomljneu90edu3vzi4euvmdlvgm2fov0yyr05rsuk5nu9rsdrsnwprrjbrrektn0htzjzpckned3viymxlvg9iawdvcg8ywefrvu1hdlffawhqwullndbuv1pdwfezvznktmvpnhizenfhuee",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Karin Teigl alias Constantly K spendet durch ihre Charity Boxen 60.000€",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1llRnFVU0VPWFlVNldDMUx4Zm9kRjhXOE0tS0Y2ZkNYbkpzLUQwUXJwWGRxLTVDbFpnWVdadzZGV2dMWlJETjh4Q3VNV3R0TnB4aG5vOUFoNUQ4elBQNW1ZOTVETHdGRzNsR2JwZEhaOHRBUGRYWDJrY09taHBqR0Qtbko5TW9NRHRDX21EZENjdmZkY3JYYUhvX2R4UGJCM3Aweg?oc=5",
+      "source": "Ö3",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T18:00:00.000Z",
+      "lang": "de",
+      "feed": "Google News (DE)",
+      "id": "ar:news.google.com/rss/articles/cbmipafbvv95cuxqd1llrnfvu0vpwflvnlddmux4zm9krjhxoe0ts0y2zknybkpzluqwuxjwwgrxltvdbfpnwvdadzzgv2dmwljetjh4q3vnv3r0tnb4ag5voufonuq4elbqnw1zotvethdgrznsr2jwzehaohrbugrywdjry09tahbqr0qtbko5tw9nrhrdx21ezenjdmzky3jyyuhvx2r4ugjcm3aweg",
       "type": "article",
       "summary": ""
     },
@@ -202,6 +225,18 @@
       "lang": "pt",
       "feed": "Google News (PT)",
       "id": "ar:news.google.com/rss/articles/cbmifefvx3lxte1uy2i5b2dxem1stvdtqucteelxogzscwlsmwy4r0k1wkpsa2nurgr6vks1oxrjumu4sxuzn3dwshrksu5ysgdlseptmnztm0z5cg1tndkyutbpnmlrx0jzwtbfslfxrg5rddvnr1nvlxnja0hkn2dungdgwnu",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Boxe : Cédric Doumbè dévoile la tenue très spéciale qu’il va porter contre Jake Paul",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNkRvb0dZdnpEMFFEeUVmaUpRX3h3Z3RMQnp5SVlyVDRHRWN1RXFxdnpWNzFpZWdBQ3JQUzE2eGxkNUJtWWF1WnNPZmgxM1ZlaEJ3VHRGSDNRczZOUzdSNHVFaTVCNXRCcDQ4SldhbDQzZXdPYzVNUTdtV3I1SjBMeGhYUXFSQ3gyYjI2ZUNLT2FKRWNsTk5jckxQWjJGM3l1T0E3SVItSHlMN01iM29GTDBfZTRQRFVwcngw?oc=5",
+      "source": "CNews",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T17:16:39.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmiuwfbvv95cuxpnkrvb0dzdnpemffeeuvmauprx3h3z3rmqnp5svlyvdrhrwn1rxfxdnpwnzfpzwdbq3jquze2egxknujtwwf1wnnpzmgxm1zlaej3vhrgsdnrczzouzdsnhvfatvcnxrccdq4sldhbdqzzxdpyzvnutdtv3i1sjbmeghyuxfsq3gyyji2zunlt2fkrwnstk5jckxqwjjgm3l1t0e3svitshlmn01im29gtdbfztrqrfvwcngw",
       "type": "article",
       "summary": ""
     },
@@ -412,18 +447,6 @@
       "summary": ""
     },
     {
-      "title": "Boxe à l’Ehpad de Villeherviers : « Moi, je n’aime pas la boxe. Mais on est là, on en profite »",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZm9Na05kUTNGbGt3YXVlaW1vRmNicm9tempjeGVWWm1IbUZqaDBtLU9PSHV6TGxIUmY1TkFlQ0YtRzhUOXhWaDN5RmNMblJzbGNHMTFRNndoclVtdnVEYWlLUzNHMF9iRnQ2bmpvNml6RHlhMFM2ZjJ6RkxvNHhVclJrMFZodjExakUxT1FJUG1JVEZSOW5XWnNkN0RNUF9DX0IwWFBGYnhLUEhpS0pFdEhBYWRWbkNBTUdqaDZwWHhMd3JxRDZKclFENVBYaDI5ZkhNa09SWlF0ZDZi?oc=5",
-      "source": "lanouvellerepublique.fr",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-20T14:15:18.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmi3afbvv95cuxozm9na05kutngbgt3yxvlaw1vrmnicm9tempjegvwwm1ibuzqadbtlu9pshv6tgxiumy1tkflq0ytrzhuoxhwadn5rmnmbljzbgnhmtfrnndoclvtdnveywlluznhmf9irnq2bmpvnml6rhlhmfm2zjj6rkxvnhhvcljrmfzodjexakuxt1fjug1jvezsow5xwnnkn0rnuf9dx0iwwfbgynhluehps0pfdehbywrwbknbtudqadzwwhhmd3jxrdzkclfenvbyadi5zkhna09swlf0zdzi",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "\"AJ IMPRESSED ME!\" Adam Catterall DEFENDS Anthony Joshua from \"HUG-FEST\" criticism!",
       "url": "https://www.youtube.com/watch?v=ANPtsdYglTI",
       "source": "talkSPORT Boxing",
@@ -448,6 +471,18 @@
       "summary": ""
     },
     {
+      "title": "【ボクシング】井上尚弥－キャリントンのNetflix配信、ハーン会長「価値は日本にある」 米国は平日の朝でも「数字がとてつもなく大きい」",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjg0ZnVmTXhYeG44ZGZLYjdQRzltSnVBQkZPQUpMQkZ0SU1vMnFkRzhuamlVcHg2S01PUFVCSkE0MkZXSkFJWTRfU1VVNldqR0xYT092MDNfeUFUY0d0ZDBYVjFRNzVka1VrTVA5WE5NaURHckh3RHNkc0UzdlVwTVhDNTBNNHBTcHRkdGFB?oc=5",
+      "source": "Yahoo!ニュース",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T13:33:55.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmijgfbvv95cuxorjg0znvmtxhyeg44zgzlyjdqrzltsnvbqkzpqupmqkz0su1vmnfkrzhuamlvchg2s01pufvcske0mkzxskfjwtrfu1vvnldqr0xyt092mdnfeufuy0d0zdbyvjfrnzvka1vrtva5we5naurhckh3rhnkc0uzdlvwtvhdntbnnhbtchrkdgfb",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Jake Paul vs Cedric Doumbe tickets: Where can I buy them and how much do they cost for Christmas Eve clash?",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkl0ZFNjMVhBVUFjSDZkM3hmZlE2Q2U1S2Uxbk5IOVJkbEN1NXdlLUM5T3MzN0RVNWJuYmRKN19EM1dpMmtIVnJlb0VrUDRfQXQ2ejgyUndSZEFLTzFHanFxSmkwU0hTZlU1emlDWmx6U0VCX1FuT3A5TmtCNkdLRW9GMHJLQjVXMi1obG15NWVCZlE4MHJyWnB3?oc=5",
       "source": "The Sun",
@@ -466,18 +501,6 @@
       "lang": "ru",
       "feed": "Google News (RU)",
       "id": "ar:news.google.com/rss/articles/cbmirefvx3lxtfbdyxffv2xbulpwzelubjata0tmelh5ovzivezwbugyutrwmfdhz0vqbgoxedd5cvdrunbpm3lvtg9lbwpp",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Karin Teigl alias Constantly K spendet durch ihre Charity Boxen 60.000€",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnFPSGdhWkEtLWZaZlAxWjdqUGMzMEVJYmxiVmRMSWlmNDB5ZGNsT1FmS2lpOG14a0h6SnJ0SXkxbHhzcGlhZVBTbFNDMk9nWVBIZE1TdmZXRmwxd2dKUTVqMXMwbGJJSnY2aFVwY3RhWXl5Zy11dlFTUWo4Zk1ham5HZHIweDYxbW9xSFBnOXdsUHBiUVVycWNpVWxVSGlGRTdCSUoxQjNWdkwtaWNVQTc5MHYyZUlycWRtUFJITG1La0EwMExTQ2ZJcHlvOE0?oc=5",
-      "source": "Ö3",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-20T13:07:30.000Z",
-      "lang": "de",
-      "feed": "Google News (DE)",
-      "id": "ar:news.google.com/rss/articles/cbmizwfbvv95cuxocnfpsgdhwketlwzazlaxwjdqugmzmevjymxivmrmswlmndb5zgnst1fms2lpog14a0h6snj0sxkxbhhzcglhzvbtbfndmk9nwvbize1tdmzxrmwxd2dkutvqmxmwbgjjsny2afvwy3rhwxl5zy11dlftuwo4zk1ham5hzhiwedyxbw9xsfbnoxdsuhbiuvvycwnpvwxvsglgrtdcsuoxqjnwdkwtawnvqtc5mhyyzulycwrtufjitg1la0ewmextq2zjchlvoe0",
       "type": "article",
       "summary": ""
     },
@@ -787,18 +810,6 @@
       "summary": ""
     },
     {
-      "title": "Будущее Усика: Уайлдер исключён, бой с Бенавидесом возможен",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91d25NanNvM05tTHVUV2ZuQl9MZl9mbm84TWNzTWRrMjhxemMxSUNoTzdSZThOZC1zUEp2dmo4M1dQWHN4NEhZSjduanM0cjY3RjB4SGk5ck9BRzQ?oc=5",
-      "source": "Allboxing",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-20T09:08:50.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmiw0fvx3lxte91d25nannvm05tthvuv2zuql9mzl9mbm84twnztwrrmjhxemmxsunotzdszthozc1zuep2dmo4m1dqwhn4nehzsjduanm0cjy3rjb4sgk5ck9brzq",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Estudiantes del CECyTEG de Moroleón conquistan el campeonato estatal de boxeo",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOFB3RFQxNjBjTXBzRWs2YVEzUGhCRXlGTFpyRk0yeHFOM2xNc3pjTXRrZGdGMUhHelF0Z3EzNGpzSzFKMFlCOWwxckdMZ3YxXzZzVGxTeEptVFN1SDQ2ZUVGVXFEUFc4ci0zSm4wcHA0TXlVM0p0TllCUnVaQi11enFGajRNby15TUR1WHF5R1NOU3FxVmJVdWF1T3pyM0Q2Y3pwc1Vral9JcEVDX1o1OVlOYzFJdkUxM0lmQ3o2MnU2WWdSWGVQdVRIOXFHQW1tUlpjVnplUmJfOGvSAeABQVVfeXFMTV9GVG52X3hPT0trZkdNZzViZ3NvcFB3cmpRVlUtSXlGRURGZWx4d0RoVUkzTEVITlhmeHRfZWNUR0NDcHBPQ0M5SmFyN2RkV3ZSMWpZbjBlQzFxY2JfWGhoTWVyd3JyV0M3RW9PMkotX0pmeVJCQ3QxSUNsMUZfNzVjRlk0WjZCZG9uUDVXdHlmOFUtcDlYbXB5MldPNjdIbmlUdXhzUzdPOHNhbGlRajNkOWFGWHJoc3RPajdCZWpVU0xVQUV2Q1EyeTBPamc0eV82aDVpRnZaUG5nd0loQUw?oc=5",
       "source": "Periódico Correo",
@@ -831,6 +842,18 @@
       "lang": "es",
       "feed": "Google News (ES)",
       "id": "ar:news.google.com/rss/articles/cbmingfbvv95cuxqstrtddv1nes1aeq4uvpsdjzhue9mrwdtsxbisvremujuegrgbfdcekroajhsqnu2sdfyujuzofn1tuzwu0hesfz2lxfonxhpbjz0yjblnuvmlwizaghtwllkbxbys3nfskh5qk5su1i4amj6vfh0lxzfcmtqagg4re9vm0uwluw1uk5fzjznwvjoqlhdovjqzjrfd3ayqq",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Haney dominiert Paro – Garcia oder Lopez als Nächstes?",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRGlWb1M0d25VY2w2VTluSERRTWZQZ212NHlMWGZJeHN5T3VEcTl1N3BzTk9hQkxLQmhQdGt1SGhJdllDS1o2UHRJaUNJbnhmVFl6WVVWcGpUa0hSYXZMbGF1ekNZLU4xSE14SmM2UW5jc3JValFmWGlFcUliTDI2TVk5MXRIZU1QZVk0?oc=5",
+      "source": "Boxen1.com",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T08:09:38.000Z",
+      "lang": "de",
+      "feed": "Google News (DE)",
+      "id": "ar:news.google.com/rss/articles/cbmiiwfbvv95cuxprglwb1m0d25vy2w2vtluserrtwzqz212nhlmwgzjehn5t3vectl1n3bztk9hqkxlqmhqdgt1sghjdllds1o2uhrjaunjbnhmvfl6wvvwcgpua0hsyxzmbgf1eknzlu4xse14smm2uw5jc3jvalfmwglfculitdi2tvk5mxrizu1qzvk0",
       "type": "article",
       "summary": ""
     },
@@ -1927,6 +1950,18 @@
       "summary": ""
     },
     {
+      "title": "Сехудо предложил отменить живых судей. Будущее — наступило?",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTU5yVU04OXYzazdyaTQzU1pwLVVLMl9KVXd1dlpFcXhfNFljZVBVNk9QblFsTEVCQWpyQlRpbW9vOTVGc3kxLXdJaDhMdkhiMTRYYjZGZnZoM2dNWjFTd1BFOC14QTFUWFlGdHdmcWR3cUxLNldLSXlLM3NnQkMzQVBzcVJTMnlnWUtTTFA5UGhRZk1EOTZxUWdoc0lkbHprXzVTRFRvXzdEVTZyYU1WN0tXZjhiSnc4aFJiREh4V3UtQTFsV19nUmFQQWRDMzhEUk5YaWtnZ0wxSkNubjdDR2dPTXRua1hlMWlFd3IxQnIxMl80THEyS3dacEVKT0tL?oc=5",
+      "source": "https://www.championat.ru/",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-19T17:07:25.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmigajbvv95cuxptu5yvu04oxyzazdyatqzu1pwlvvlml9kvxd1dlpfcxhfnfljzvbvnk9qblfstevcqwpyqlrpbw9votvgc3kxlxdjadhmdkhimtryyjzgznzom2dnwjftd1bfoc14qtfuwflgdhdmcwr3cuxlnldlsxllm3nnqkmzqvbzcvjtmnlnwutttfa5ughrzk1eotzxuwdoc0lkbhprxzvtrfrvxzdevtzyyu1wn0txzjhisnc4afjireh4v3utqtfsv19numfqqwrdmzheuk5yawtnz0wxsknubjddr2dptxrua1hlmwlfd3ixqnixml80theys3dacevkt0tl",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Cacace retains world title after fierce battle with Ball",
       "url": "https://www.skysports.com/boxing/news/12183/13625752/anthony-cacace-retains-wba-super-featherweight-title-with-hard-fought-points-win-over-nick-ball-in-belfast",
       "source": "Sky Sports Boxing",
@@ -2118,18 +2153,6 @@
       "thumbnail": "https://i.ytimg.com/vi/mCnhbpEV48I/hqdefault.jpg"
     },
     {
-      "title": "Mädchen in Gaza boxen gegen Trauma, Krieg und Verlust",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTXA0dnRKR0lYbG5jLTdkMV9iRVMyaFFRaVBoVEgxMVdfUWRnd2xubDY4ZFRvOHBlRTMtSmIyZWJUOVBvYWQ0Q3pQUTZGM1dWVkNSdzZBdVVBenhYVjl2Z1FIZk1JVHYzMndWbXZpc1ZDVVlvM3lJQU9Ed2pha0tBZUVPNnYxZjJZUXVfN1ZFWjdYQTUzajNUVllNcEZJZWNwWUx0MWF1eGVubnZaektkcDQyWjZkWS1tMmdaNnRWT0xza0trNUE?oc=5",
-      "source": "DW.com",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-19T12:57:29.000Z",
-      "lang": "de",
-      "feed": "Google News (DE)",
-      "id": "ar:news.google.com/rss/articles/cbmixgfbvv95cuxntxa0dnrkr0lybg5jltdkmv9irvmyaffravbovegxmvdfuwrnd2xubdy4zfrvohblrtmtsmiyzwjuovbvywq0q3pqutzgm1dwvknsdzzbdvvbenhyvjl2z1fizk1jvhyzmndwbxzpc1zdvvlvm3ljqu9ed2pha0tbzuvpnnyxzjjzuxvfn1zfwjdyqtuzajnuvllncezjzwnwwux0mwf1egvubnzaektkcdqywjzkws1tmmdannrwt0xza0trnue",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Bodybuilder boxer breaks down in tears after KOing smaller opponent in 20 SECS",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNemtLdGVNV00zdW5WWHJPd2ZXZENYdXN3NkRYRmlJWU5OLU00c2NFRFNQRkYxVElFZFVDZGVOOFMtWVpVd1JYbHRFNzh4VkdkbGR4RkZQWlR0QlgxaVVBamJXSHl4RV90MmhCQ2RtZnpQRmxBUGx1Y3lHUl82Tk02SXFmTUdLdjl1RHpMajZfYVhnV2M?oc=5",
       "source": "The Sun",
@@ -2301,18 +2324,6 @@
       "thumbnail": "https://i.ytimg.com/vi/1QnPY3lGIUo/hqdefault.jpg"
     },
     {
-      "title": "Boxen: Jürgen Doberstein ist wieder GBC-Weltmeister",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNalR6OHU1eEo1YkRsTEVKeGJQSzF0X3AzNXA5a3p2RHJ6QWhKeXA0elhwTWxON3A5YjNYTERPUDIyRDNPSm5DeXBMZ0lKNUtvaVotd3F6cWhqbGxIbDNfcFRkTWtuZXNjVE5xS1hySlRHVkdnV2hBaFpVUkJNaDUteFdMcmd2SU55SFVDZ0F5QVVtOVdseXBIeHIwYw?oc=5",
-      "source": "sportschau.de",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-19T08:13:00.000Z",
-      "lang": "de",
-      "feed": "Google News (DE)",
-      "id": "ar:news.google.com/rss/articles/cbmimwfbvv95cuxnalr6ohu1eeo1ykrstevkegjqszf0x3aznxa5a3p2rhj6qwhkexa0elhwtwxon3a5yjnyterpudiyrdnpsm5dexbmz0lknutvavotd3f6cwhqbgxibdnfcfrktwtuzxnjve5xs1hyslrhvkdnv2hbafpvukjnadutefdmcmd2su55sfvdz0f5qvvtovdsexbiehiwyw",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "“DISRESPECTFUL & RIDICULOUS” - DAN RAFAEL EXPLODES ON JOSHUA WIN OVER FURY, REMATCH, DANA WHITE EXIT",
       "url": "https://www.youtube.com/watch?v=EqdfsBJwhbo",
       "source": "Pro Boxing Fans",
@@ -2403,17 +2414,6 @@
       "id": "ar:www.boxingscene.com/articles/jarrell-miller-tony-yoka-brawl-at-final-presser-before-fight",
       "type": "article",
       "summary": "Jarrell Miller and Tony Yoka tangled at Friday’s final press conference ahead of their heavyweight main event scheduled for Sunday in Accra, Ghana"
-    },
-    {
-      "title": "Devin Haney says there’s just one fighter in the world better than him",
-      "url": "https://boxingnewsonline.net/news/haney-on-one-fighter-better-than-him/",
-      "source": "Boxing News",
-      "tag": "International",
-      "publishedAt": "2026-12-18T22:23:08.000Z",
-      "id": "ar:boxingnewsonline.net/news/haney-on-one-fighter-better-than-him",
-      "type": "article",
-      "summary": "The inactivity of has cost him some places in the pound-for-pound rankings in the eyes of many fans, but in his opinion, there is only one active fighter who…",
-      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797348175622710396/Devin-Haney.jpg"
     },
     {
       "title": "Devin Haney, Liam Paro on weight for title unification fight",

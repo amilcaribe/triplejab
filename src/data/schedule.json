@@ -1,62 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-19",
-   "venue": "San Francisco",
-   "network": "DAZN",
-   "bouts": [
-    {
-     "a": "Devin Haney",
-     "b": "Liam Paro",
-     "rounds": "12 rounds",
-     "detail": "for Haney's WBO welterweight title and Paro's IBF welterweight title - Fight preview and predictions",
-     "title": true
-    },
-    {
-     "a": "Jesus Ramos Jr.",
-     "b": "Francis Hogan",
-     "rounds": "12 rounds",
-     "detail": "for Ramos' WBC interim middleweight title",
-     "title": false
-    },
-    {
-     "a": "Brian Norman Jr.",
-     "b": "Abel Ramos",
-     "rounds": "10 rounds",
-     "detail": "welterweights",
-     "title": false
-    },
-    {
-     "a": "Delante Johnson",
-     "b": "Julio Luna Avila",
-     "rounds": "10 rounds",
-     "detail": "welterweights",
-     "title": false
-    },
-    {
-     "a": "Benjamin Johnson",
-     "b": "Juan Aranda",
-     "rounds": "8 rounds",
-     "detail": "welterweights",
-     "title": false
-    },
-    {
-     "a": "Jordan Roach",
-     "b": "Guillermo Gutierrez",
-     "rounds": "8 rounds",
-     "detail": "junior bantamweights",
-     "title": false
-    },
-    {
-     "a": "Julius Ballo",
-     "b": "Luis Hernandez",
-     "rounds": "8 rounds",
-     "detail": "featherweights",
-     "title": false
-    }
-   ]
-  },
-  {
    "date": "2026-12-20",
    "venue": "Accra, Ghana",
    "network": "DAZN",
@@ -582,5 +526,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-19T23:52:51.182Z"
+ "generatedAt": "2026-12-20T05:25:22.646Z"
 }

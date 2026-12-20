@@ -1,16 +1,74 @@
 {
-  "generatedAt": "2026-12-20T04:55:23.139Z",
+  "generatedAt": "2026-12-20T05:25:19.484Z",
   "items": [
+    {
+      "title": "Devin Haney dominates Liam Paro to unify welterweight titles",
+      "url": "https://www.boxingscene.com/articles/devin-haney-dominates-liam-paro-to-unify-welterweight-titles",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T05:15:45.000Z",
+      "id": "ar:www.boxingscene.com/articles/devin-haney-dominates-liam-paro-to-unify-welterweight-titles",
+      "type": "article",
+      "summary": "Devin Haney became a unified welterweight titlist Saturday in San Francisco, dominating Liam Paro by unanimous decision scores of 118-109, 117-110, 119-108"
+    },
     {
       "title": "Devin Haney vs Liam Paro: Live blog, round-by-round and results",
       "url": "https://www.badlefthook.com/live-boxing-updates/121295/devin-haney-vs-liam-paro-live-blog-round-by-round-and-results",
       "source": "Bad Left Hook",
       "tag": "Fight News",
-      "publishedAt": "2026-12-20T04:51:56.000Z",
+      "publishedAt": "2026-12-20T05:13:12.000Z",
       "id": "ar:www.badlefthook.com/live-boxing-updates/121295/devin-haney-vs-liam-paro-live-blog-round-by-round-and-results",
       "type": "article",
       "summary": "Devin Haney and Liam Paro square off in a welterweight title unification tonight from San Francisco, and we’ll be here with live, round-by-round updates!",
       "image": "https://platform.badlefthook.com/wp-content/uploads/sites/18/2026/12/haney-paro.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "title": "Boxe. Jordy Weiss bat Ndongeni à Laval et vise la ceinture mondiale de l'Anglais Jack Rafferty",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb1hva1NGYTZ6RDl5REROdmVFejFsX3YwenZvbHBxa1FFQW5DdDJ0VGduejNOR29lYjJlUFN3ZERDSWt5MDVFRHl2Wm92ZDBDTDRoUFRQNVdOeXpNZkY0N2gyckV5a2l3Nmc3aTh6c0RVQkZEUTlKdC05UjduN2cxc1RhOG1Kem9heEdYSFhEcmV1N19URTY1bUtQVkU5UHh0T1JiNEJTZ29jMEtQZE1mVjFmYXVrcHpoUHU1aGVMaFcxcXpYOEJpbDlGRVZyaDZacXlyOVMxMUNIdF94VHFZ?oc=5",
+      "source": "lecourrierdelamayenne.fr",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T05:05:00.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmi3wfbvv95cuxob1hva1ngytz6rdl5rerodmvfejfsx3ywenzvbhbxa1ffqw5dddj0vgduejnor29lyjjlufn3zerdswt5mdvfrhl2wm92zdbdtdroufrqnvdoexpnzky0n2gyckv5a2l3nmc3ath6c0rvqkzeutlkdc05ujdun2cxc1rhog1kem9heedysfhecmv1n19urty1butqvku5uhh0t1jinejtz29jmetqze1mvjfmyxvrchpouhu1agvmafcxcxpyoejpbdlgrvzyadzacxlyovmxmunidf94vhfz",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Boxe. Un retour unanime et un rêve de titre qui se poursuit pour Jordy Weiss, tombeur de Xolisani Ndongeni à l’Espace Mayenne - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNUmMzTHU5RVYtWUJSa3N4cTBUcTIxY0JOcUktN3ZzbHdpWmd2U3ZHa1k1WWR2Z0ZiREJRdnRESFdfaUR0aFY0N2QtZjVnemVaVHRoRjJhY0I5dF9FcHh5MW5uS1dyNjM0dWRQQmpUUnYwb3FXRG9JVWE3Z1RSVTM0d0xSODJxWkQ2YW05NURLc1paS3NVMy1qd2hrRDhKQy0zZGRuY29jX2JZcFdRSWlxV05ObG5vYzFhc3JhdzVtdVA0Rm12dXpxMUJLdW1Qd3FsZml4bllnM2Frb1gxM3RrTENLM2F1Wlo0eTlkUmsyZ1lHSnZRODU2c204SWM3M2F5dDNwZ0pVcFktYkZyM19mMzEwMGVwekxKTzZLVFA0U0gxOVdo?oc=5",
+      "source": "Google News (FR)",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T05:00:13.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmipajbvv95cuxnummzthu5rvytwujsa3n4ctbuctixy0jocuktn3zzbhdpwmd2u3zha1k1wwr2z0zirejrdnresfdfaur0afy0n2qtzjvnemvavhrorjjhy0i5df9fchh5mw5us1dynjm0dwrqqmpuunywb3fxrg9jvwe3z1rsvtm0d0xsodjxwkq2yw05nurlc1pas3nvmy1qd2hrrdhkqy0zzgruy29jx2jzcfdrswlxv05obg5vyzfhc3jhdzvtdva0rm12dxpxmujldw1qd3fszml4bllnm2frb1gxm3rrtenlm2f1wlo0etlkumsyz1lhsnzrodu2c204swm3m2f5ddnwz0pvcfktykzym19mmzewmgvwekxktzzlvfa0u0gxovdo",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Retiene Jesús Ramos Jr. título mundial interino del CMB y acaba con el invicto de Hogan",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWpUblNSMERySldtYUlESmJPNnVhZFQ5VGZkWEx1X3N3UFBfZ3FKc3pFWVpPUFhyR0cxaDlUWjEzMVdmTHg3ZDVWUGxDMXg4c2VfbUxvZnZTZTZfbC1PbllFN2hEVjVYRHJiVGxnUHIwb3FfSEJJZ1M4TEpZbWtCclRFLXBCVnU2ZVVGY1Vkd242OTV2NXlIZ2xZcmROUGcyYlUwelN4eHNsX05JUkhpSjdHNFZ3VWYxbWUyOUc5cFdobzk5NGZOUVRIeUh5ZldGUWNDUXl0SVI?oc=5",
+      "source": "La Jornada",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T04:57:00.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmi2afbvv95cuxncwpublnsmerysldtyulesmjpnnvhzfq5vgzkwex1x3n3ufbfz3fkc3pfwvppufhyr0cxadluwjezmvdmthg3zdvwugxdmxg4c2vfbuxvznztztzfbc1pbllfn2hevjvyrhjivgxnuhiwb3ffsejjz1m4tepzbwtcclrflxbcvnu2zvvgy1vkd242otv2nxliz2xzcmrougcyyluweln4ehnsx05jukhpsjdhnfz3vwyxbwuyouc5cfdobzk5ngzouvrieuh5zldguwnduxl0svi",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Félix Meier will den Meistertitel im Boxen (B+)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEU2a3hqR1NiRHYyeVBxR1ZIdXFMR016TjZfb3RTX0o1YmhaWXdWTERPb1JzOXZwSmFQVnByWnZ4YnFjY1o3dUhWQnRqc2tmaHN3MWw2VUl3dUthTXc3Y2dGTlp2UENfZ29TeFI0amZDbm8zWUFjRVpTeUw5czlXU21MQTBqZk1XM3hNbGhMbllWMFkwejV2dXJPUlE5UUU?oc=5",
+      "source": "Blick",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-20T04:37:46.000Z",
+      "lang": "de",
+      "feed": "Google News (DE)",
+      "id": "ar:news.google.com/rss/articles/cbminwfbvv95cuxneeu2a3hqr1nirhyyevbxr1zidxfmr016tjzfb3rtx0o1ymhawxdwterpb1jzoxzwsmfqvnbywnz4ynfjy1o3duhwqnrqc2tmahn3mww2vul3duthtxc3y2dgtlp2uenfz29tefi0amzdbm8zwufjrvpteuw5czlxu21mqtbqzk1xm3hnbghmbllwmfkwejv2dxjpule5uuu",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "Qui est Jarrell Miller, l'Américain qui promet un K.-O. à Tony Yoka ?",
@@ -240,18 +298,6 @@
       "thumbnail": "https://i.ytimg.com/vi/aPEun--h738/hqdefault.jpg"
     },
     {
-      "title": "Félix Meier will den Meistertitel im Boxen (B+)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEU2a3hqR1NiRHYyeVBxR1ZIdXFMR016TjZfb3RTX0o1YmhaWXdWTERPb1JzOXZwSmFQVnByWnZ4YnFjY1o3dUhWQnRqc2tmaHN3MWw2VUl3dUthTXc3Y2dGTlp2UENfZ29TeFI0amZDbm8zWUFjRVpTeUw5czlXU21MQTBqZk1XM3hNbGhMbllWMFkwejV2dXJPUlE5UUU?oc=5",
-      "source": "Blick",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-20T00:07:37.000Z",
-      "lang": "de",
-      "feed": "Google News (DE)",
-      "id": "ar:news.google.com/rss/articles/cbminwfbvv95cuxneeu2a3hqr1nirhyyevbxr1zidxfmr016tjzfb3rtx0o1ymhawxdwterpb1jzoxzwsmfqvnbywnz4ynfjy1o3duhwqnrqc2tmahn3mww2vul3duthtxc3y2dgtlp2uenfz29tefi0amzdbm8zwufjrvpteuw5czlxu21mqtbqzk1xm3hnbghmbllwmfkwejv2dxjpule5uuu",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Cacace Edges Ball, Retains WBA Super Featherweight Title",
       "url": "https://fightnews.com/cacace-edges-ball-retains-wba-super-featherweight-title/202978",
       "source": "Fightnews",
@@ -327,7 +373,7 @@
       "publishedAt": "2026-12-19T23:31:48.000Z",
       "id": "ar:bigfightweekend.com/2026/12/19/devin-haney-liam-paro-results",
       "type": "article",
-      "summary": "Welcome to the live results update for Devin Haney (33-0, 15 KOs, 1 NC) vs.",
+      "summary": "Welcome to the live results update for Devin Haney vs.",
       "image": "https://media.bigfightweekend.com/wp-content/uploads/2026/12/0D4A3976-scaled.webp"
     },
     {
@@ -490,6 +536,18 @@
       "tag": "International",
       "publishedAt": "2026-12-19T22:07:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmipgfbvv95cuxpcfzqcwprmnu3mdhplwp0cwvbzkpscvpjym5zm0r4zjhmweh4yvdlnkxfzhjjmwzosjnjbef0av8xq0lkvum0nkjuqwxkt21qczk0sgpebdjbvl9gu3f5nnz6lw4zm19tnzeyq1ptsdk1vdlsbehbavb5dgnklupgwdhza01fohpqd3jyzdvmu0vrzurhyjktckfbvvzgnhkyathqmern",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Peleas de boxeo EN VIVO: Horarios y dónde ver peleas de sábado 19 y domingo 20 de diciembre | Carteleras",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb1dVbERwWFZGN3pjVVRHc09Xb0JfdFRzdkU1SzAyMDBFNkc3R205aVVWdFQ4TFU4bGhNNXFzSVJJcGdSMlNlcENITndGSmNmRkM3Ykt2bkFtbl9Ib040V21vWUk1ejRqTHhMak5kMkhxZGZPVElYRWNHV1R4djMwVzIydFY0MEYyV28zU1ROaTdLeEs2N1FWMFRsMmdMcHZUUEl5QtIBpAFBVV95cUxQb1dVbERwWFZGN3pjVVRHc09Xb0JfdFRzdkU1SzAyMDBFNkc3R205aVVWdFQ4TFU4bGhNNXFzSVJJcGdSMlNlcENITndGSmNmRkM3Ykt2bkFtbl9Ib040V21vWUk1ejRqTHhMak5kMkhxZGZPVElYRWNHV1R4djMwVzIydFY0MEYyV28zU1ROaTdLeEs2N1FWMFRsMmdMcHZUUEl5Qg?oc=5",
+      "source": "Milenio",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-19T22:07:00.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmipafbvv95cuxqb1dvberwwfzgn3pjvvrhc09xb0jfdfrzdku1szaymdbfnkc3r205avvwdfq4tfu4bghnnxfzsvjjcgdsmlnlcenitndgsmnmrkm3ykt2bkftbl9ib040v21vwuk1ejrqthhmak5kmkhxzgzpvelyrwnhv1r4djmwvziydfy0meyyv28zu1roatdlees2n1fwmfrsmmdmchzuuel5qtibpafbvv95cuxqb1dvberwwfzgn3pjvvrhc09xb0jfdfrzdku1szaymdbfnkc3r205avvwdfq4tfu4bghnnxfzsvjjcgdsmlnlcenitndgsmnmrkm3ykt2bkftbl9ib040v21vwuk1ejrqthhmak5kmkhxzgzpvelyrwnhv1r4djmwvziydfy0meyyv28zu1roatdlees2n1fwmfrsmmdmchzuuel5qg",
       "type": "article",
       "summary": ""
     },
@@ -714,6 +772,18 @@
       "image": "https://media.bigfightweekend.com/wp-content/uploads/2026/12/CBC28346-scaled.webp"
     },
     {
+      "title": "Pacquiao contesta, mas Mayweather foi mais efetivo em golpes",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNjlYM2lacTNOdFQ4WWtfendLMkhhRnA0T0dEcDBqby1hbk0yMVFoMnpFSTF4T2tpZFV5Sm5UR3BUZ0x0REZWd3UyMlJ3Q1VSaTJpZWROck1NckFiWkdRazVobTJXdGNzWVhNWXNUcjQtNDBkYU1ndWEteVBCMFl1ZklYc3JZYkxSU2dQWkFDcDlXc1o4OGFtRmNicTdxYkFMTXNmWVVzRThseEVzdjFnRTEyT213RFN0Wlc3bzRqTGFvWjRVUnI5OHlCUWVGc1U3UlFsdXBWR1lTRWt3WXA0WWpCSGdkNXFGb2NISUxyNFhFYUE?oc=5",
+      "source": "Terra",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-19T18:59:19.000Z",
+      "lang": "pt",
+      "feed": "Google News (PT)",
+      "id": "ar:news.google.com/rss/articles/cbmi8wfbvv95cuxqnjlym2lactnodfq4wwtfendlmkhhrna0t0decdbqby1hbk0ymvfomnpfstf4t2tpzfv5sm5ur3buz0x0rezwd3uymlj3q1vsatjpzwrock1nckfiwkdrazvobtjxdgnzwvhnwxnucjqtndbkyu1ndwetevbcmfl1zklyc3jzykxsu2dqwkfdcdlxc1o4ogftrmnictdxykfmtxnmwvvzrthseevzdjfnrteyt213rfn0wlc3bzrqtgfvwjrvuni5ohlcuwvgc1u3ulfsdxbwr1ltrwt3wxa0wwpcsgdknxfgb2nisuxynfhfyue",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Devin Haney vs Liam Paro: cuándo es, fecha, a qué hora es, canal, TV y dónde ver online boxeo",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeTRzR0l3ZVVsSWtrTTBFQl9reEZjT25WQnkyN2hLanNXbjk0ZUpRd0pQcFA5a2F3THdtNnNVNUhCVk5EU1ZiYWxVUTc3Y09KcVlFeFJtU1N6amJDNGFwbHpKVXQ0Snp4Um9yQ3d1NWFfNm5SempFWUhxMnN6Z084cUdtUVBnY0tlUmNGMWRIOGNLR0UzdFY2eE42OWhaYXpCWEFJQzh6MjBtT3ZDb29TQ3RVejRJOU42SUc2VjFFakVjZ0xlSUdBejhIelN1STJqX2k1YWI3ZkxZeUZMQXdqWkFtMFhCcXM?oc=5",
       "source": "DAZN",
@@ -853,18 +923,6 @@
       "lang": "es",
       "feed": "Google News (ES)",
       "id": "ar:news.google.com/rss/articles/cbmirafbvv95cuxoemfhx3ntwljnzmg3aunja0jtejnoyxhavmlntg9zrfg0nudmruzis2dpr2tidw9wv2y5ylrfngi3vg96mja3tzb0ouxhdvranmzmenfttkh5c3hzrdjkzw9bz3v1qmyzdfpxn2nmckf0whfwwjyxylpjbvn2uv9uc28tbjbas1jpmhexmwi4q0jqagdtdhdldlrjvje2ru1oeuu1qxlrz1bbbgi3",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Tony Yoka - Jarrell Miller : à quelle heure et sur quelle chaîne voir le combat ?",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQi1FcGREUmpjdFQ0THFYVUg5TFU4VUdyNWdZVm5RUF9QMDVzYmtsQ3ZxWnZ3NEk5NmF2dFNkd0VJa1Bya3RMcHhWYVFid00zcG5wTThnYXZIUmUwMDhvd0pNdFFUbXhnS01adUREc1ZJaHlVY2xlem1RYmtsRHVmazFzODNleF9xbW02cDEtZjVSZFpZRUR5UFpPdnRxZ0pVamQwa0tPZzBIOGRBQzU1dlNfS1V1RWtkUDV3WkVvVWV3ZUp2aXdiZ0ZoVWpfU0xxNDFJaFNKV3BBV25CWFdVUHRvd1YxQUU?oc=5",
-      "source": "L'Équipe",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-19T17:00:04.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmi5wfbvv95cuxoqi1fcgreumpjdfq0thfyvug5tfu4vudynwdzvm5ruf9qmdvzymtsq3zxwnz3nek5nmf2dfnkd0vja1bya3rmchhwyvfid00zcg5wtthnyxziumuwmdhvd0pndffubxhns01adurec1zjahlvy2xlem1rymtsrhvmazfzodnlef9xbw02cdetzjvszfpzrur5ufppdnrxz0pvamqwa0tpzzbiogrbqzu1dlnfs1v1rwtkudv3wkvvvwv3zup2axdiz0zovwpfu0xxndfjafnkv3bbv25cwfdvuhrvd1yxquu",
       "type": "article",
       "summary": ""
     },
@@ -1307,6 +1365,18 @@
       "summary": ""
     },
     {
+      "title": "Exclusiva: Jorge Capetillo relata como salvó a Tyson Fury",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQenpSQjNraG5qZzhaMWR2N1dHb0Z2X2VIQ1Q5M2o4V3hOM1M5RzlvTnpUNWZ1c2dJWWFtc3V4VWtsMWNtYlBZSDRZT1RZYlh0ZnNyMjdVNnJwaGlXMlRNTHBaTjgtOEFhX1JsZjFkX1gwbE9kLWdrdV91VjVKbHhqU1dlSmNvNFkwSl91U0UwenJLMmZLRTRrN0pEWQ?oc=5",
+      "source": "TUDN",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-19T11:43:45.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmimwfbvv95cuxqenpsqjnrag5qzzhamwr2n1dhb0z2x2viq1q5m2o4v3hom1m5rzlvtnpunwz1c2djwwftc3v4vwtsmwntylbzsdrzt1rzylh0znnymjdvnnjwaglxmlrnthbatjgtoefhx1jszjfkx1gwbe9klwdrdv91vjvkbhhqu1dlsmnvnfkwsl91u0uwenjlmmzlrtrrn0pewq",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Anaclet Wamba: Vom Boxweltmeister zum einsamen Tod",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLXlERzY2d2k1UDRoSEFJUHdlREI3c2JHeFJ3alNlQ1JvOHFTdVdQX0FZNEgxeUZ4ckhzV2lSYnlJcFJ4TWdRSlc1N2VmNW5UX2RHWlRWV2ItMlB0OTZrWEFrSmhndHk0SGZJaEE2ZXJtVEp6UFRMWlg3ZlQzNlM5a3NCbkFhaUU?oc=5",
       "source": "Boxen1.com",
@@ -1398,18 +1468,6 @@
       "lang": "ru",
       "feed": "Google News (RU)",
       "id": "ar:news.google.com/rss/articles/cbmiakfvx3lxte5fm3djsgnty2ytahpmmwhnai1hsjfbnur5s0fxv2tgm241qvo2z3zua0joswj3ri11zernunr6wvnlbnjwdxayqu9pteuxvgu0z3u0etzprhjqedjlbwlyy1fxou9eowlkyke",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Logan Paul aguanta hasta el octavo round a Mayweather",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakV1VTAwVFgzSWdLRjEwZnE4dHpTSEttZVdzazgtdUFpUXJzRmNrbGRndzQzeElLWkxvNkROeE5nT0ZlRzkwOHpReWNlMlhUYWFWcTY4aElfUUFKZ3NVelhMcG9SLUVkQkZWTFl2UnVpU3lsd3c2a0xnM3NIbW1QNDU0eFpvem56LThQVklxVW5ZR0JwZ0xz?oc=5",
-      "source": "TUDN",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-19T11:09:33.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmilwfbvv95cuxoakv1vtawvfgzswdlrjewzne4dhptsettzvdzazgtdufpuxjzrmnrbgrndzqzeellwkxvnkroee5nt0zlrzkwohprewnlmlhuywfwcty4aelfuufkz3nvelhmcg9sluvkqkzwtfl2unvpu3lsd3c2a0xnm3nibw1qndu0efpvem56lthqvklxvw5zr0jwz0xz",
       "type": "article",
       "summary": ""
     },
@@ -1803,18 +1861,6 @@
       "summary": ""
     },
     {
-      "title": "VIDEO: resumen de todas las peleas de Párense de Manos IV",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX29GN1o5YWRFUFhubWFvcVNaUnhHVkxlaHN2VWt6a3pPODdOM3dIRGUtdWhscGJIdlJtMzdJVER1bzhfeWpLYjByd2k0SENNRXdhWnh4LXJuczYzNTFHaDZtTEplV0txNWVfWVFUb1FrYTRkc081NVNhZkl2ZlB0VUt3aUVCcGxpb3ZDREJMTGdibEd6TmlEdXRiN3owOGdCRVZoM2Iwb2E1R1hJeEZEZA?oc=5",
-      "source": "ESPN México",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-19T05:23:00.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmisafbvv95cuxqx29gn1o5ywrfufhubwfvcvnaunhhvkxlahn2vwt6a3ppoddom3dirgutdwhscgjidljtmzdjver1bzhfewplyjbyd2k0sennrxdhwnh4lxjuczyzntfhadztteplv0txnwvfwvfub1frytrkc081nvnhzkl2zlb0vut3auvccgxpb3zdrejmtgdibed6tmledxrin3owogdcrvzom2iwb2e1r1hjeezeza",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Boxe. Jordy Weiss face à un combat décisif à Laval pour réaliser son rêve d'enfant",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRXdXMGxPblN1RDc1NTI1b0FaSk85UFpRUUtuYm5kVUhxSVNLODBXSTNpTVljWTBycUdXYXlfWmNpb1NSU2FNa3FZVWVPSzR3dW5hNjNpYk5GRHlHSXNSOGVCWXhIUnJkX1A2MnhKSDktRU00UERDbkNZWm1HZktTU1dqeDltSEtpajZzak5mS2t5aDZYNG1fLWtGZ1RVdXZkT1ZmckxDTUFMQTFHSGM3cVdRQkxMR09RenhvTFJmVlIzSWpOZXhEZmJ6Q2hSQW8?oc=5",
       "source": "lecourrierdelamayenne.fr",
@@ -1823,18 +1869,6 @@
       "lang": "fr",
       "feed": "Google News (FR)",
       "id": "ar:news.google.com/rss/articles/cbmizwfbvv95cuxqrxdxmgxpbln1rdc1nti1b0fask85ufpruutuym5kvuhxsvnlodbxstnptvljwtbycudxyxlfwmnpb1nsu2fna3fzvwvpszr3dw5hnjnpyk5grhlhsxnsogvcwxhiunjkx1a2mnhksdktru00uerdbknzwm1hzkttu1dqedltsetpajzzak5ms2t5adzyng1flwtgz1rvdxzkt1zmckxdtufmqtfhsgm3cvdrqkxmr09renhvtfjmvlizswpozxhezmj6q2hsqw8",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Alicia “Malicia”: del boxeo y las carreras atléticas a una muerte frente al Hospital Nachón de Xalapa - Diario de Xalapa",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONlkxNUs5RlBRSkRQeGl5b3dvU2szOFdBNXQ5eUJmY0lyOERqNWcya0hwRWEzRGZTLWFSZXVndWNXMEt5T3EtRnRTd1doaHB1eE1mc191OWE1OERrc19HUXRpSURrcVVTSkk2TjdudEVNQ29JaXZlQ0ZVTmJMcVRZS18xSWlnbkVzUXUzaFhJOG5uUnF6cXBPeTA1VGpQN3A0M2hUZUZ4Nm1qY0d4ZDduRGlOZ2FKdEs1MXJvMTZhQUlwR2p4YnFLek1qMHZhUEpDaGxMdTlPcnVWb0J0MjNoNg?oc=5",
-      "source": "El Sol de México",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-19T05:07:34.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmi4afbvv95cuxonlkxnus5rlbrskrqegl5b3dvu2szofdbnxq5eujmy0lyoerqnwcya0hwrwezrgztlwfszxvndwnxmet5t3etrnrtd1doahb1ee1mc191owe1oerrc19huxrpsurrcvvtskk2tjdudevnq29jaxzlq0zvtmjmcvrzs18xswlnbkvzuxuzafhjog5uunf6cxbpeta1vgpqn3a0m2huzuz4nm1qy0d4zddurgloz2fkdes1mxjvmtzhqulwr2p4ynflek1qmhzhuepdagxmdtlpcnvwb0j0mjnong",
       "type": "article",
       "summary": ""
     },
@@ -2078,18 +2112,6 @@
       "summary": ""
     },
     {
-      "title": "Du Congo à la Bretagne, Anaclet Wamba, itinéraire d'une légende de la boxe disparue dans sa ville de coeur à Saint-Brieuc",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMlZSb1JQWkZ5dFNkUjhrSzdUVFM2dmY3S1VNSnFFLWlaS2piMWJCZjhlSVBTQUdGRzRpc2dtSXFXc2xSYjJ1Rm94N3doNGlyVzB0V0ZLeUF3UERoS2tOMHZuZUxzcDBReDlsSDNQeG4xSHQ0X2ZadWxiWFh5SUw5OFRLalRWN19UQ0YzcExqZU5hMnRjZmp5RmRVOWZjajd6VUUzbzMydnZEWktDRXZTamk0RklBYWFIRVhYUEpEdlV6T1MtRFQyelhUZmdrMU13NGFKNGN6NVZwZFd6WXEtLVVLSnZBU3RvMmdjd0dJakxaMVR5NVE?oc=5",
-      "source": "L'Équipe",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-18T19:16:16.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmi9gfbvv95cuxnmlzsb1jqwkz5dfnkujhrszduvfm2dmy3s1vnsnfflwlas2pimwjczjhlsvbtqudgrzrpc2dtsxfxc2xsyjj1rm94n3donglyvzb0v0zleuf3ueros2tomhzuzuxzcdbredlssdnqeg4xshq0x2zadwxiwfh5suw5ofrlalrwn19uq0yzcexqzu5hmnrjzmp5rmrvowzjajd6vuuzbzmydnzewktdrxztamk0rklbywfirvhyuepedlv6t1mtrfqyelhuzmdrmu13ngfkngn6nvzwzfd6wxetlvvlsnzbu3rvmmdjd0djakxamvr5nve",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Heavyweight boxing isn't the same as it used to be #LennoxLewis #HeavyweightBoxing",
       "url": "https://www.youtube.com/shorts/nbsswJ2tSMw",
       "source": "Sun Boxing",
@@ -2145,18 +2167,6 @@
       "id": "ar:www.boxingscene.com/articles/ernesto-mercado-takes-aim-at-dalton-smith-and-eddie-hearn-he-wont-put-his-boy-in-with-me",
       "type": "article",
       "summary": "Tito Mercado says Dalton Smith did not beat Alberto Puello and calls him a fake Ricky Hatton."
-    },
-    {
-      "title": "Ex-campeão de boxe é encontrado morto em trilha na França",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSVhESlhlTFFSVnJjTjMtdlBUT2NVUU8wYU0xaUZIY0gyNFdxN2dveVp2ZUdKcVZuOWItckxQdGVVSEtPSWlET3ZqaDZrekxOeUV5c0ZPdEZqOGtheEtydU1LTkpVM0JVRk8xM3JLckFESDEtSnl3T2ZrdVktY1ZoaXNpUENneTFuRHBHcG5yVkhSODlBRElnaTZVOVDSAaQBQVVfeXFMTlFCSy1wX2dDSlJuMGR4cUtCX1BnNlZvX0Zqc2JOZlB1b1FCMnRuOHR5bjFra29VNnY2Qll1cHBGeEVXTV9BQklzaTdFanoxVW1Qa1BpOXQ1UjV1YWVHbHdyY2xjUnN1d1FFc09uOGFWbXRWSGNqZVl3anNfeGxCNHVDZmRDQkt6ZUg5OGZONHl0N3VjTjRueG5IQkk5bXNtbU9vdmU?oc=5",
-      "source": "A TARDE",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-18T17:02:01.000Z",
-      "lang": "pt",
-      "feed": "Google News (PT)",
-      "id": "ar:news.google.com/rss/articles/cbminafbvv95cuxnsvheslhltffsvnjjtjmtdlbut2nvuu8wyu0xauziy0gynfdxn2dvevp2zudkcvzuowitckxqdgvvsetpswlet3zqadzrekxoeuv5c0zpdezqogtheetydu1ltkpvm0jvrk8xm3jlckfesdetsnl3t2zrdvkty1zoaxnpuennetfurhbhcg5yvkhsodlbrelnatzvovdsaaqbqvvfexfmtlfcsy1wx2ddsljumgr4cutcx1bnnlzvx0zqc2jozlb1b1fcmnruohr5bjfra29vnny2qll1chbgeevxtv9bqklzatdfanoxvw1qa1bpoxq1ujv1ywvhbhdyy2xjunn1d1ffc09uogfwbxrwsgnqzvl3annfegxcnhvdzmrdqkt6zug5ogzonhl0n3vjtjrueg5iqkk5bxntbu9vdmu",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Erislandy Lara targets blockbuster fights after Tim Tszyu knockout",
@@ -3059,16 +3069,6 @@
       "summary": "Jarrell Miller discusses his fight with Tony Yoka on Sunday in Ghana, Anthony Joshua beating Tyson Fury, Martin Bakole knocking out Deontay Wilder and more.",
       "videoId": "RRPqOPXETKA",
       "thumbnail": "https://i.ytimg.com/vi/RRPqOPXETKA/hqdefault.jpg"
-    },
-    {
-      "title": "Floyd Mayweather Jnr files federal suit against 50 Cent",
-      "url": "https://www.boxingscene.com/articles/floyd-mayewather-jnr-files-federal-suit-against-50-cent",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-17T07:42:58.000Z",
-      "id": "ar:www.boxingscene.com/articles/floyd-mayewather-jnr-files-federal-suit-against-50-cent",
-      "type": "article",
-      "summary": "From canceled fights to bankruptcy claims, Floyd Mayweather's troubles keep mounting."
     },
     {
       "title": "😳 LEAKED BIZARRE FOOTAGE: FLOYD MAYWEATHER GETS ROCKED SPARRING 1 LEG PARTNER WITH LEFT HOOK🤦🏽",

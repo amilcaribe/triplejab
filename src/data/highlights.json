@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-20T01:45:53.477Z",
+  "generatedAt": "2026-12-20T02:20:29.479Z",
   "items": [
+    {
+      "title": "A Card FULL of warriors | Cacace vs. Ball | Fight Highlights",
+      "url": "https://www.youtube.com/watch?v=Z65JJ1a4g6s",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-20T01:57:39.000Z",
+      "id": "yt:Z65JJ1a4g6s",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "Z65JJ1a4g6s",
+      "thumbnail": "https://i.ytimg.com/vi/Z65JJ1a4g6s/hqdefault.jpg"
+    },
+    {
+      "title": "FIGHT HIGHLIGHTS | Chase DeMoor vs Andrei Arlovski",
+      "url": "https://www.youtube.com/watch?v=_wTMdSZIsOc",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-20T01:50:21.000Z",
+      "id": "yt:_wTMdSZIsOc",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "_wTMdSZIsOc",
+      "thumbnail": "https://i.ytimg.com/vi/_wTMdSZIsOc/hqdefault.jpg"
+    },
     {
       "title": "Anthony Cacace vs Nick Ball | Fight Highlights",
       "url": "https://www.youtube.com/watch?v=l_KGP8q8gf0",
@@ -696,30 +720,6 @@
       "publishedAt": "2026-11-05T22:19:51.134Z",
       "videoId": "kh4h01MdtkU",
       "thumbnail": "https://i.ytimg.com/vi/kh4h01MdtkU/hqdefault.jpg"
-    },
-    {
-      "id": "yt:mLVAmySNQWk",
-      "type": "video",
-      "title": "Visioli vs. Hughes | Fight Highlights",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=mLVAmySNQWk",
-      "source": "DAZN Boxing",
-      "tag": "Highlights",
-      "publishedAt": "2026-11-05T22:19:51.134Z",
-      "videoId": "mLVAmySNQWk",
-      "thumbnail": "https://i.ytimg.com/vi/mLVAmySNQWk/hqdefault.jpg"
-    },
-    {
-      "id": "yt:Ub2ibMU7ffk",
-      "type": "video",
-      "title": "HIGHLIGHTS | Armando Resendiz vs. Koen Mazoudier",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=Ub2ibMU7ffk",
-      "source": "DAZN Boxing",
-      "tag": "Highlights",
-      "publishedAt": "2026-11-05T22:19:51.134Z",
-      "videoId": "Ub2ibMU7ffk",
-      "thumbnail": "https://i.ytimg.com/vi/Ub2ibMU7ffk/hqdefault.jpg"
     }
   ],
   "seen": {}

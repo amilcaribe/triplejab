@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-20T08:12:57.962Z",
+  "generatedAt": "2026-12-20T11:46:46.217Z",
   "items": [
+    {
+      "title": "FULL CARD HIGHLIGHTS! | Devin Haney vs Liam Paro",
+      "url": "https://www.youtube.com/watch?v=n5oDxlDC0NI",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-20T11:02:00.000Z",
+      "id": "yt:n5oDxlDC0NI",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "n5oDxlDC0NI",
+      "thumbnail": "https://i.ytimg.com/vi/n5oDxlDC0NI/hqdefault.jpg"
+    },
     {
       "title": "Jesus Ramos stops Hogan in round 12! | Fight Highlights",
       "url": "https://www.youtube.com/watch?v=-HgS21zlR9A",
@@ -708,18 +720,6 @@
       "publishedAt": "2026-11-05T22:19:51.134Z",
       "videoId": "5PrpHaKTnSs",
       "thumbnail": "https://i.ytimg.com/vi/5PrpHaKTnSs/hqdefault.jpg"
-    },
-    {
-      "id": "yt:0oAF0n0vzrE",
-      "type": "video",
-      "title": "HIGHLIGHTS! Daniel Dubois vs Fabio Wardley 2",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=0oAF0n0vzrE",
-      "source": "DAZN Boxing",
-      "tag": "Highlights",
-      "publishedAt": "2026-11-05T22:19:51.134Z",
-      "videoId": "0oAF0n0vzrE",
-      "thumbnail": "https://i.ytimg.com/vi/0oAF0n0vzrE/hqdefault.jpg"
     }
   ],
   "seen": {}

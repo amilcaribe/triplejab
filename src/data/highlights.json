@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-21T12:02:13.593Z",
+  "generatedAt": "2026-12-21T20:50:18.247Z",
   "items": [
+    {
+      "title": "Jake Paul vs Cedric Doumbe Open Workout Highlights",
+      "url": "https://www.youtube.com/watch?v=OlmCTug0gNA",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-21T19:56:33.000Z",
+      "id": "yt:OlmCTug0gNA",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "OlmCTug0gNA",
+      "thumbnail": "https://i.ytimg.com/vi/OlmCTug0gNA/hqdefault.jpg"
+    },
     {
       "title": "FULL CARD HIGHLIGHTS! | Jarrell Miller vs Tony Yoka",
       "url": "https://www.youtube.com/watch?v=R2C--u7lrJk",
@@ -708,18 +720,6 @@
       "publishedAt": "2026-11-14T22:19:51.134Z",
       "videoId": "l70Icm-vFzM",
       "thumbnail": "https://i.ytimg.com/vi/l70Icm-vFzM/hqdefault.jpg"
-    },
-    {
-      "id": "yt:AtJ5hsGOwLo",
-      "type": "video",
-      "title": "FULL CARD HIGHLIGHTS | Joshua Buatsi vs. Willy Hutchinson",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=AtJ5hsGOwLo",
-      "source": "DAZN Boxing",
-      "tag": "Highlights",
-      "publishedAt": "2026-11-14T22:19:51.134Z",
-      "videoId": "AtJ5hsGOwLo",
-      "thumbnail": "https://i.ytimg.com/vi/AtJ5hsGOwLo/hqdefault.jpg"
     }
   ],
   "seen": {}

@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-21T01:47:02.948Z",
+  "generatedAt": "2026-12-21T12:02:13.593Z",
   "items": [
+    {
+      "title": "FULL CARD HIGHLIGHTS! | Jarrell Miller vs Tony Yoka",
+      "url": "https://www.youtube.com/watch?v=R2C--u7lrJk",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-21T11:47:29.000Z",
+      "id": "yt:R2C--u7lrJk",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "R2C--u7lrJk",
+      "thumbnail": "https://i.ytimg.com/vi/R2C--u7lrJk/hqdefault.jpg"
+    },
     {
       "title": "Unbeaten Allotey Stops Former Champ Charlie Edwards! | Full Highlights",
       "url": "https://www.youtube.com/watch?v=Ilg1ik1wzFU",
@@ -708,18 +720,6 @@
       "publishedAt": "2026-11-14T22:19:51.134Z",
       "videoId": "AtJ5hsGOwLo",
       "thumbnail": "https://i.ytimg.com/vi/AtJ5hsGOwLo/hqdefault.jpg"
-    },
-    {
-      "id": "yt:byUq75nL7dA",
-      "type": "video",
-      "title": "Joshua Buatsi vs. Willy Hutchinson | FIGHT HIGHLIGHTS",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=byUq75nL7dA",
-      "source": "DAZN Boxing",
-      "tag": "Highlights",
-      "publishedAt": "2026-11-14T22:19:51.134Z",
-      "videoId": "byUq75nL7dA",
-      "thumbnail": "https://i.ytimg.com/vi/byUq75nL7dA/hqdefault.jpg"
     }
   ],
   "seen": {}

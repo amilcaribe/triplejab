@@ -1762,6 +1762,12 @@
     },
     {
      "bodies": [
+      "IBF"
+     ],
+     "name": "Thanongsak Simsri"
+    },
+    {
+     "bodies": [
       "WBO"
      ],
      "name": "Rene Santiago"
@@ -1814,6 +1820,22 @@
       "Rodrigo Ramirez",
       "Raito Kataoka",
       "Jeifry Juan"
+     ]
+    },
+    {
+     "body": "IBF",
+     "updated": "3 Dec",
+     "fighters": [
+      "Regie Suganob",
+      null,
+      "Erick Rosa",
+      "Siseko Teyisi",
+      "Yuga Ozaki",
+      "Aaron de la Cruz",
+      "Arvin Magramo",
+      "Raito Kataoka",
+      "Shane Gentallan",
+      "Masataka Taniguchi"
      ]
     },
     {
@@ -1956,5 +1978,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-21T12:56:11.270Z"
+ "generatedAt": "2026-12-21T13:51:26.124Z"
 }

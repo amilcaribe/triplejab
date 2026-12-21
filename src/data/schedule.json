@@ -228,6 +228,20 @@
      "rounds": "10 rounds",
      "detail": "welterweights",
      "title": false
+    },
+    {
+     "a": "Cain Sandoval",
+     "b": "Vlad Panin",
+     "rounds": "10 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Edgar Berlanga",
+     "b": "Connor Coyle",
+     "rounds": "10 rounds",
+     "detail": "super middleweights",
+     "title": false
     }
    ]
   },
@@ -463,5 +477,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-21T16:10:34.643Z"
+ "generatedAt": "2026-12-21T18:51:05.930Z"
 }

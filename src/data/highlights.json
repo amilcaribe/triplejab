@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-20T11:46:46.217Z",
+  "generatedAt": "2026-12-21T00:17:07.743Z",
   "items": [
+    {
+      "title": "Miller Survives Round 1 Knockdown to KO Tony Yoka | Miller vs Yoka Fight Highlights",
+      "url": "https://www.youtube.com/watch?v=00yiY77Y6Wo",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-20T23:55:58.000Z",
+      "id": "yt:00yiY77Y6Wo",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "00yiY77Y6Wo",
+      "thumbnail": "https://i.ytimg.com/vi/00yiY77Y6Wo/hqdefault.jpg"
+    },
     {
       "title": "FULL CARD HIGHLIGHTS! | Devin Haney vs Liam Paro",
       "url": "https://www.youtube.com/watch?v=n5oDxlDC0NI",
@@ -708,18 +720,6 @@
       "publishedAt": "2026-11-14T22:19:51.134Z",
       "videoId": "hEPPM2aLHng",
       "thumbnail": "https://i.ytimg.com/vi/hEPPM2aLHng/hqdefault.jpg"
-    },
-    {
-      "id": "yt:5PrpHaKTnSs",
-      "type": "video",
-      "title": "HIGHLIGHTS! | Canelo Alvarez vs Christian Mbilli | WBC World Title Fight",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=5PrpHaKTnSs",
-      "source": "DAZN Boxing",
-      "tag": "Highlights",
-      "publishedAt": "2026-11-05T22:19:51.134Z",
-      "videoId": "5PrpHaKTnSs",
-      "thumbnail": "https://i.ytimg.com/vi/5PrpHaKTnSs/hqdefault.jpg"
     }
   ],
   "seen": {}

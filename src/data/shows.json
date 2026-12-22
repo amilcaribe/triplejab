@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-22T17:39:35.415Z",
+  "generatedAt": "2026-12-22T21:16:20.189Z",
   "items": [
+    {
+      "title": "\"DEEP SENSE OF F***ING SADNESS!\" talkBOXING with Simon Jordan, Frank Warren & Co. | EP203",
+      "url": "https://www.youtube.com/watch?v=QLrwoYhl2SE",
+      "source": "talkSPORT Boxing",
+      "tag": "Show",
+      "publishedAt": "2026-12-22T20:00:16.000Z",
+      "id": "yt:QLrwoYhl2SE",
+      "type": "video",
+      "summary": "Simon Jordan, Frank Warren and the talkBOXING team are back for another episode.",
+      "videoId": "QLrwoYhl2SE",
+      "thumbnail": "https://i.ytimg.com/vi/QLrwoYhl2SE/hqdefault.jpg",
+      "duration": "69:11"
+    },
     {
       "title": "The Best Knockouts of 2026 🔥",
       "url": "https://www.youtube.com/watch?v=Et3GxGOccuk",
@@ -696,6 +709,8 @@
     "Et3GxGOccuk": 1827,
     "sWuDokbUDlY": 44,
     "rs38AQTsi-E": 24,
-    "s0J9_mP00wg": 27
+    "s0J9_mP00wg": 27,
+    "8d1XX8rJIqE": 15,
+    "QLrwoYhl2SE": 4151
   }
 }

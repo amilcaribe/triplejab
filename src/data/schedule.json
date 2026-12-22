@@ -218,20 +218,6 @@
    ]
   },
   {
-   "date": "2027-01-09",
-   "venue": "Bournemouth, England",
-   "network": "DAZN",
-   "bouts": [
-    {
-     "a": "Ryan Garner",
-     "b": "James Dickens",
-     "rounds": "12 rounds",
-     "detail": "for Garner's WBC interim junior lightweight title",
-     "title": false
-    }
-   ]
-  },
-  {
    "date": "2027-01-11",
    "venue": "Tokyo",
    "network": "",
@@ -547,5 +533,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-22T20:00:44.642Z"
+ "generatedAt": "2026-12-22T21:53:17.647Z"
 }

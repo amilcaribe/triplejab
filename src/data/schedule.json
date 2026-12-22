@@ -106,6 +106,76 @@
    ]
   },
   {
+   "date": "2026-12-31",
+   "venue": "Tokyo",
+   "network": "",
+   "bouts": [
+    {
+     "a": "Daiya Kira",
+     "b": "Jean Carlos Vargas",
+     "rounds": "12 rounds",
+     "detail": "flyweights",
+     "title": false
+    },
+    {
+     "a": "Kazuto Ioka",
+     "b": "Reymart Gaballo",
+     "rounds": "12 rounds",
+     "detail": "bantamweights",
+     "title": false
+    },
+    {
+     "a": "Yuga Ozaki",
+     "b": "Arvin Magramo",
+     "rounds": "10 rounds",
+     "detail": "junior flyweights",
+     "title": false
+    },
+    {
+     "a": "Masataka Taniguchi",
+     "b": "Erick Rosa",
+     "rounds": "10 rounds",
+     "detail": "junior flyweights",
+     "title": false
+    },
+    {
+     "a": "Yukinori Oguni",
+     "b": "Alex Santisima Jr.",
+     "rounds": "8 rounds",
+     "detail": "junior featherweights",
+     "title": false
+    },
+    {
+     "a": "Kenshin Yura",
+     "b": "Romer Pinili",
+     "rounds": "8 rounds",
+     "detail": "junior welterweights",
+     "title": false
+    },
+    {
+     "a": "Akane Fujiwara",
+     "b": "Peeyalux Sanpokang",
+     "rounds": "8 rounds",
+     "detail": "women's junior featherweights",
+     "title": false
+    },
+    {
+     "a": "Kantaro Juri",
+     "b": "Ryusei Baba",
+     "rounds": "8 rounds",
+     "detail": "junior bantamweights",
+     "title": false
+    },
+    {
+     "a": "Daigo Higa",
+     "b": "Yonnaiquer Rondon",
+     "rounds": "8 rounds",
+     "detail": "junior featherweights",
+     "title": false
+    }
+   ]
+  },
+  {
    "date": "2027-01-09",
    "venue": "San Juan, Puerto Rico",
    "network": "TNT and DAZN",
@@ -477,5 +547,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-21T18:51:05.930Z"
+ "generatedAt": "2026-12-22T20:00:44.642Z"
 }

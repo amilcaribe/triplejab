@@ -1,6 +1,83 @@
 {
-  "generatedAt": "2026-12-22T15:24:35.469Z",
+  "generatedAt": "2026-12-22T16:13:25.425Z",
   "items": [
+    {
+      "title": "ProBoxTV Mexico to launch monthly series on February 5",
+      "url": "https://www.boxingscene.com/articles/proboxtv-mexico-to-launch-monthly-series-on-february-5",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T16:13:08.000Z",
+      "id": "ar:www.boxingscene.com/articles/proboxtv-mexico-to-launch-monthly-series-on-february-5",
+      "type": "article",
+      "summary": "Isaac Lucero and Alexander Duran will headline the inaugural ProBoxTV Mexico show on February 5, with the action streamed free on YouTube"
+    },
+    {
+      "title": "Chris Eubank Jr vs Kell Brook officially announced with date and location confirmed",
+      "url": "https://boxingnewsonline.net/news/eubank-jr-vs-brook-officially-announced/",
+      "source": "Boxing News",
+      "tag": "International",
+      "publishedAt": "2026-12-22T16:08:58.000Z",
+      "id": "ar:boxingnewsonline.net/news/eubank-jr-vs-brook-officially-announced",
+      "type": "article",
+      "summary": "The long-rumoured clash between and has finally been officially announced.",
+      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797928996125429000/Kell-Brook-and-Chris-Eubank-Jr.jpg"
+    },
+    {
+      "title": "Harlem Eubank to return against Greg Outlaw on February 5",
+      "url": "https://www.boxingscene.com/articles/harlem-eubank-to-return-against-greg-outlaw-on-february-5",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T16:08:40.000Z",
+      "id": "ar:www.boxingscene.com/articles/harlem-eubank-to-return-against-greg-outlaw-on-february-5",
+      "type": "article",
+      "summary": "Harlem Eubank will return in his hometown of Brighton against American welterweight Greg Outlaw following his July defeat to David Papot"
+    },
+    {
+      "title": "Chris Eubank Jr vs Kell Brook: Weight confirmed for fight for British clash",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZHhvS2RNSW5lLUx0c2RLd3RvUzNVMnZ1aExWWmJuZnR6VWRoLTRacmIzQmRMM3dXcVN5SHJUZXRPNjFlRDZWU2FSQXhHS3Q3cFd6MjY4RFJkdmplTUNSZjIyYXpWdE95Y0JMMHgxZEhRbzQxYklHNE1YQ1VTQ21WYzRSb2xfRHRV?oc=5",
+      "source": "talkSPORT",
+      "tag": "International",
+      "publishedAt": "2026-12-22T15:59:25.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmiiafbvv95cuxpzhhvs2rnsw5llux0c2rld3rvuznvmnz1aexwwmjuznr6vwroltracmizqmrmm3dxcvn5shjuzxrpnjflrdzwu2fsqxhhs3q3cfd6mjy4rfjkdmpltunszjiyyxpwde95y0jmmhgxzehrbzqxyklhne1yq1vtq21wyzrsb2xfrhrv",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "\"HE'S A F**KING B*TCH\" - Kell Brook SLAMS Chris Eubank Jr. As Fight CONFIRMED | Calls Out Conor Benn",
+      "url": "https://www.youtube.com/watch?v=cPI89EH_fhs",
+      "source": "The Stomping Ground",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T15:57:29.000Z",
+      "id": "yt:cPI89EH_fhs",
+      "type": "video",
+      "summary": "#KellBrook #ChrisEubankJr #ConorBenn The Stomping Ground is a multi-sport network, launched by Charlie Parsons in February 2024.",
+      "videoId": "cPI89EH_fhs",
+      "thumbnail": "https://i.ytimg.com/vi/cPI89EH_fhs/hqdefault.jpg"
+    },
+    {
+      "title": "“The PERFECT moment to bow out” 👋 Carl Froch on what AJ should do next #shorts",
+      "url": "https://www.youtube.com/shorts/I6XKLz4yqbE",
+      "source": "Froch on Fighting",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T15:43:03.000Z",
+      "id": "yt:I6XKLz4yqbE",
+      "type": "video",
+      "summary": "",
+      "videoId": "I6XKLz4yqbE",
+      "thumbnail": "https://i.ytimg.com/vi/I6XKLz4yqbE/hqdefault.jpg"
+    },
+    {
+      "title": "Un Día Como Hoy en el Boxeo… Diciembre 22",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ibkhBNWpMUVozZ0loaTg5VXdwMXFKM3o5V1ZUTC00V3lXcDVYVF9HQW5XMXRBeVFyVUkwRFFtYnFiMEFPOVoxbzYwdFlpVVJlWnVvNF8xSElUT0pBbXF0MUNhWGQ1WjE0Mmt1aG10VXI?oc=5",
+      "source": "World Boxing Council",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T15:41:28.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmicefvx3lxte1ibkhbnwpmuvozz0loatg5vxdwmxfkm3o5v1zutc00v3lxcdvyvf9hqw5xmxrbevfyvukwrfftynfimefpovoxbzywdflpvvjlwnvvnf8xselut0pbbxf0munhwgq1wje0mmt1ag10vxi",
+      "type": "article",
+      "summary": ""
+    },
     {
       "title": "Jake Paul: ‘I did a better job against Anthony Joshua than Tyson Fury’",
       "url": "https://www.boxingscene.com/articles/jake-paul-i-did-a-better-job-against-anthony-joshua-than-tyson-fury",
@@ -10,6 +87,17 @@
       "id": "ar:www.boxingscene.com/articles/jake-paul-i-did-a-better-job-against-anthony-joshua-than-tyson-fury",
       "type": "article",
       "summary": "Jake Paul believes he performed better against Anthony Joshua than Tyson Fury did when the two British heavyweights finally met earlier this month."
+    },
+    {
+      "title": "Boxing Pound-for-Pound Rankings: David Benavidez, Dmitry Bivol and Devin Haney make moves in December",
+      "url": "\n                                                https://www.cbssports.com/boxing/news/boxing-pound-for-pound-rankings-top-10-david-benavidez-dmitry-bivol-devin-haney/\n                    ",
+      "source": "CBS Sports Boxing",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T15:14:36.000Z",
+      "id": "ar:www.cbssports.com/boxing/news/boxing-pound-for-pound-rankings-top-10-david-benavidez-dmitry-bivol-devin-haney",
+      "type": "article",
+      "summary": "Three of the biggest players in the sport closed out 2026 on a high note and set up some big matchups for 2027",
+      "image": "https://sportshub.cbsistatic.com/i/2026/12/22/eca97d4d-07f1-499c-b394-b6a498326383/david-benavidez-boxing-p4p-december-2026.jpg"
     },
     {
       "title": "Where to watch Jake Paul vs Cedric Doumbe plus start time for Christmas Eve bout",
@@ -57,15 +145,16 @@
     },
     {
       "title": "Boxe: un pet volontaire en plein combat, la technique provocatrice de l'adversaire du Français Christ Esabe",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQ1doQkgzNHo5Z0p6UThlNHFKQk9BNGpjbk9yZWg0RWJLdkp4UE1OU1pPVEx1RXI5ZWhNMno5bGRPTE0tM2tKZ3JBS0dXdUxaWW8xeE5MbjktTHZqUDBtZ3NHUmdXRzVfOGkwY0JKb2Z0ZE1CUWZHR0pUQmpTbU82eThxeUtZXzBCNDJ5RVFqSVBNMVZmVnVVckVEMXlZQXFJdHZPaDB3ZlV6b01zM0J1YXdTX1ZSazZqak1DRGxlSHZaXzNpRE1PMkF2VGVDSHZRS0dDeUdPTDdIUUNqZnE2UEJ1c3l4WnNVd0RhcVE0TE1pY1VJMHFrd21fZEhnSVBXMXctb1RR?oc=5",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-un-pet-volontaire-en-plein-combat-la-technique-provocatrice-de-l-adversaire-du-francais-christ-esabe_AV-202612220435.html",
       "source": "RMC Sport",
       "tag": "Fight News",
       "publishedAt": "2026-12-22T14:08:47.000Z",
       "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmihgjbvv95cuxnq1doqkgznho5z0p6uthlnhfkqk9bngpjbk9yzwg0rwjldkp4ue1ou1ppvex1rxi5zwhnmno5bgrpte0tm2tkz3jbs0dxduxaww8xee5mbjktthzqudbtz3nhumdxrzvfogkwy0jkb2z0ze1cuwzhr0puqmptbu82ethxeutzxzbcndj5rvfqsvbnmvzmvnvvckvemxlzqxfjdhzpadb3zlv6b01zm0j1yxdtx1zsazzqak1drgxlshzaxznpre1pmkf2vgvdshzrs0ddeudptddiuunqzne2uej1c3l4wnnvd0rhcve0te1py1vjmhfrd21fzehnsvbxmxctb1rr",
+      "feed": "RMC Sport",
+      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-un-pet-volontaire-en-plein-combat-la-technique-provocatrice-de-l-adversaire-du-francais-christ-esabe_av-202612220435.html",
       "type": "article",
-      "summary": ""
+      "summary": "Dimanche, juste avant le combat entre Tony Yoka et Jarrell Miller, Daniel Atoo et Christ Esabe se sont affrontés dans la catégorie super-plumes.",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/2z1iNSKZXIHOMKoha7HtyMAS0Ug=/0x0:2048x1152/800x0/images/Christ-Esabe-en-2022-2406019.jpg"
     },
     {
       "title": "Mikaela Mayer now accepts defeat to Chantelle Cameron but vows revenge",
@@ -79,13 +168,13 @@
     },
     {
       "title": "Wie viel kassieren Jake Paul und Cedric Doumbe für den Boxkampf?",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWE9NbmFKUzcwRTFSMTNMUXBzNDREOTlpbXVyLUNTVzV0ZklURXhCY2ptMGxiWEJoT0pyVkZsWnZXS3JDUEQxSXZQQlJtc0hoUFJ3UHhURzBrZGNVV1Q5MTk0N0RyUU5zdHJYQzRMdHI3T0QweTJySzllM3lpMFVkejJRWWZSUDY1SDdCaWstTjRWNFBpdkJrd2xiWUNUTktTOTN2YWthLVhpZjNzY3JiblVPX2MtZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTllBLS01R0ZuR0tlVVUwU09rcnhQbFpqa0NxbHhWQWtYZVRUc0oyOVZyY09nVEJUdFZDcEp5UEZ5MHREdGo1Uk5FZVdMOVZVeHgtcXpTdnJRZllHY0RNQk5ELV96T1hEalEtdURITk5fS2hEX2M0U1FRaWF2QnBZRjVRa3ZTUnBxNExNaWF6Zl9Sd1p1cHhKZk5GTTlEYTBLQzAzckVsX3htNzU4M2lfYTU3R1Q3Zw?oc=5",
       "source": "DAZN",
       "tag": "Fight News",
       "publishedAt": "2026-12-22T13:58:10.000Z",
       "lang": "de",
       "feed": "Google News (DE)",
-      "id": "ar:news.google.com/rss/articles/cbmitgfbvv95cuxnwe9nbmfkuzcwrtfsmtnmuxbzndreotlpbxvyluntvzv0zklurxhcy2ptmgxiwejot0pyvkzswnzxs3jdueqxsxzqqljtc0houfj3uhhurzbrzgnvv1q5mtk0n0ryuu5zdhjyqzrmdhi3t0qwetjyszllm3lpmfvkejjrwwzsudy1sddcawsttjrwnfbpdkjrd2xiwunutkttotn2ywthlvhpzjnzy3jiblvpx2mtzw",
+      "id": "ar:news.google.com/rss/articles/cbmitgfbvv95cuxotllbls01r0zur0tlvvuwu09rcnhqbfpqa0nxbhhwqwtyzvruc0oyovzyy09nvejudfzdcep5uez5mhredgo1uk5fzvdmovzvehgtcxptdnjrzllhy0rnqk5elv96t1healetduritk5fs2hex2m0u1frawf2qnbzrjvra3ztunbxnexnawf6zl9sd1p1chhkzk5gttleytblqzazckvsx3htnzu4m2lfytu3r1q3zw",
       "type": "article",
       "summary": ""
     },
@@ -140,6 +229,18 @@
       "tag": "International",
       "publishedAt": "2026-12-22T13:35:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmiiafbvv95cuxqshfeotztuee5v3vmvmppa256znlubfrtclp0swvzuxp5bjbqngz2u3pna2g1ndvxbdvybdljwlzvctzedlzeclzhqlr1vdzjvvdfrjjxnldhwi1nsufucvnovw9kwdrrlwuymnl0dgt1ewlbve5zvu44r2lhzlftztb3uhz3z0iy",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Псков посетил олимпийский чемпион по боксу, чемпион мира и Европы Олег Саитов",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ1VQbU83VWJ0NTNONXRwQkJCZFlZdmltM1NGR19NXzBNbTlmN3hJM1BSZDhNeXpGc2xGei1JQUJEamRoOFJrUktOMlN4T3EtcUZfUHBfY1lob0VqOVdEVGhTUEtYVEZCMU5TQ3Q1NFJ3U3dCZTRaT1RfZmdiR0tOWHh4ZzAwR1B0NGozMzh5eVR5YWZQbXNzNlkwN3J3My1lSGo0?oc=5",
+      "source": "iLuki",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T13:35:00.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmiowfbvv95cuxpz1vqbu83vwj0ntnonxrwqkjczflzdmltm1ngr19nxzbnbtlmn3hjm1bszdhnexpgc2xgei1jqujeamroofjruktomln4t3etcuzfuhbfy1lob0vqovdevghtuetyvezcmu5tq3q1nfj3u3dcztrat1rfzmdir0towhh4zzawr1b0ngozmzh5evr5ywzqbxnznlkwn3j3my1lsgo0",
       "type": "article",
       "summary": ""
     },
@@ -200,6 +301,18 @@
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-stephanie-han-holly-holm_7439908.jpg?20261222130430"
     },
     {
+      "title": "Boxe : «Je reviendrai plus fort», Yoka veut croire à la suite malgré le KO infligé par Miller",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUjJKTDN1T0FUaDNtWHFNVTN2TmJlMFFRQ1lReWdPdElBNFM4TEt1endfY3g3b3ZTZUlTaW9KS3NrcTRLTU1JY3pyR09LdmJEZnRmNUdIRmduLUNKRVRmV3JmUlR5V2MyZU1ZTk51QzI3YkNrTlVnV2ZqOXNmbnB5M28zUmtUOTZnNE4xT3NCVnBLTGVwWlpIRHRKZzlmQ3NNbUNyRERQU3FLdmM5WGtOWXdveUtsbFRfQWdvdFdQdEtlSThPUi13?oc=5",
+      "source": "Le Figaro",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T12:56:36.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmixwfbvv95cuxqujjktdn1t0fuadntwhfnvtn2tmjlmffrq1lrewdpdelbnfm4tet1endfy3g3b3ztzultaw9ks3nrctrltu1jy3pyr09ldmjeznrmnudirmdulunkrvrmv3jmulr5v2myzu1ztk51qzi3yknrtlvnv2zqoxnmbnb5m28zumtuotznne4xt3ncvnbltgvwwlpirhrkzzlmq3nnbunyrerqu3fldmm5wgtowxdveutsbfrfqwdvdfdqdetlsthpui13",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Бесплатные тренировки по боксу запустят в Калевале благодаря гранту - Интернет-журнал",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM0lJbGZiUWtJVTdhaUNOeHBwYVo2Q2xNWER5ajJla19lYXFYU1pUc3ZkQmV0VDlVcVhFYXI4TS1OLW5VQ1lLdWRXX3NNQUVfaHVPanJTTHVqSFpTWjQ1SmhMa1ZNa0VmTnlNTDRkbHNhaDlkM0FuX3hyWk5HX1VHYm1DcUxaZ1l5R3RNYnRTMlkwbldsT2VZVkZqTTlxLUx4?oc=5",
       "source": "Google News (RU)",
@@ -243,6 +356,18 @@
       "type": "article",
       "summary": "Por Gabriel F. Cordero Se ha podido conocer que La Federación Argelina de Boxeo ha realizado su afiliación The post Federación Argelina de Boxeo se afilia al…",
       "lang": "es"
+    },
+    {
+      "title": "Двух молодых жителей Удмуртии осудили за использование сим-бокса",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sb0dGS1Z1UXd5dUJWVy02SmZoNzhlN2FFT2k0bVFLVmxsY05jZHhRdXozTVgzbmlWeV9zSUQ5N09DM1Q0ekl3QTRsQUtTMEVTNG5penl6REZjeTk3RzY2d2xFU1o?oc=5",
+      "source": "иа сусанин",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T12:41:03.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmizefvx3lxte9sb0dgs1z1uxd5dujwvy02smzonzhln2fft2k0bvflvmxsy05jzhhrdxoztvgzbmlwev9zsuq5n09dm1q0ekl3qtrsquttmevtng5penl6rezjetk3rzy2d2xfu1o",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "Algerian Boxing Federation Affiliates With WBC",
@@ -661,6 +786,18 @@
       "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/CBqCAvcp-WgsX9f2_M3LZO-bV9A=/9x163:2041x1306/800x0/images/Le-boxeur-francais-Tony-Yoka-lors-de-son-combat-face-a-Ryad-Mehry-a-Roland-Garros-1764942.jpg"
     },
     {
+      "title": "🥊🏆 В январе Самара примет Кубок России по боксу имени двукратного олимпийского чемпиона Олега Саитова. В турнире примут участие сильнейшие... 2026",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CbFN6UXVvN3dLNnRTbG5PcGNoRGJaUThZVk9TZ0pvTmIwbGZYYkhwM0Q2Mnl4b1BuTkR5QUxMQVNZLWNzWWd4NG5xUQ?oc=5",
+      "source": "ВКонтакте",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T09:32:57.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmis0fvx3lxte9cbfn6uxvvn3dlnnrtbg5pcgnorgjauthzvk9tz0pvtmiwbgzyykhwm0q2mnl4b1butkr5quxmqvnzlwnzwwd4ng5xuq",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "\"Einfach enttäuschend\" - Kabayel nach Sportler-des-Jahres-Wahl fassungslos",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZkdXWkh6bEZQRkt2YS01ckVZaGU3VTRSWTNyZ1FQZ3ZvNDZ6ZmdPMmR0cUZyTmg2WTBQRlhqeHBCOWRhZF9MOFRnRXA5NkJraXpPcjNtOF9FTnJ3dldIWFJuanV0YVJRdUg2VThFOWR4NU9DNTRwQXlRdFRVQnd4ZVpxUUcybHNVZ2VqOHZSdzJKVFB4TmQtN0MzMUJubUp4bnN3SFl1R1RnZmF2REk4bWtNYkUyV2x0dVUyejdOOGQ0SHV2TGFUbnYyUGc0ZGJoVXRLWnB1Zw?oc=5",
       "source": "DAZN",
@@ -673,36 +810,12 @@
       "summary": ""
     },
     {
-      "title": "Житель Сургута предстанет перед судом за сим-бокс для телефонных мошенников",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVVURmQ3cGp6cy03WHJRTlBTTW1yeDZ1Q2M3OG44THlYQ3E2TVNHdS00U2d1b0ktWVpOSFd5X2o4TlVINjF3ajM4emQtdy13aUx3bFBueVF5ZDdhdkxxZ1V4RmlPbV80aWNhRHBKX2VCM3psU0ZOMjNyOVB0NVJNbkpYSzNUdWdkRmZ2VHNTZnNNX2dSbE14Ny1xVF9iaktfcDQzbkF4YXAxYlNzZ1VzVFJ3?oc=5",
-      "source": "РИЦ «Югра",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-22T09:25:02.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmisgfbvv95cuxnzvvurmq3cgp6cy03whjrtlbttw1yedz1q2m3og44thlyq3e2tvnhds00u2d1b0ktwvposfd5x2o4tlvinjf3ajm4emqtdy13aux3bfbuevf5zddhdkxxz1v4rmlpbv80awnhrhbkx2vcm3psu0zomjnyovb0nvjnbkpysznudwdkrmz2vhntznnnx2dsbe14ny1xvf9iaktfcdqzbkf4yxaxylnzz1vzvfj3",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Unified boxing world champion Chantelle Cameron opens door to MMA fight at Jake Paul’s MVP",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbllIWGpxU3o2N0FUd0VTdXJidm9tcmJTSFJnRDhtdGdSZklFSTdzeTVtTW5Najg1RmhjZFFjZTBfRlI5Sk5heUV6aFJ1U0MtSUlMR3UySGVCdTZ2MHFzMzJ3SlRKVnR2UHkwQ3REV3JnM2p3WmxDODA5dnFSdDBSRTh4ZlM0aTVqeWdmcUhKeXhkVXlwT0k1eg?oc=5",
       "source": "talkSPORT",
       "tag": "International",
       "publishedAt": "2026-12-22T09:22:47.000Z",
       "id": "ar:news.google.com/rss/articles/cbmimafbvv95cuxpblliwgpxu3o2n0fud0vtdxjidm9tcmjtsfjnrdhtdgdszklfstdzetvttw5najg1rmhjzffjztbfrli5sk5heuv6afj1u0mtsulmr3uysgvcdtz2mhfzmzj3slrkvnr2uhkwq3rev3jnm2p3wmxdoda5dnfsddbsrth4zlm0atvqewdmcuhkexhkvxlwt0k1eg",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Юрий Аветян о Кубке России в Самаре",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxQVotSE5BdWRpMF9mSHBYWUE1b1RVQ3F5NzV6dEVkMFdYVXVJR0YxZ2lWWXhoZlRQR21JRmtibGdwNTcx?oc=5",
-      "source": "Федерация Бокса России",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-22T09:07:41.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmirefvx3lxtfbxqvotse5bdwrpmf9mshbywue1b1rvq3f5nzv6devkmfdyvxvjr0yxz2lwwxhozlrqr21jrmtibgdwntcx",
       "type": "article",
       "summary": ""
     },
@@ -825,13 +938,13 @@
     },
     {
       "title": "Победа на турнире по боксу",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50VS1FYlhfUzZxcmJBWUFLdDBvWHZRbEw2UGwzbVYyS2pZem11VzZXc3Y4Q01DMmtpVGJFTU5MM2RDeHhEaWdnYjJWMlRKZm5hNWF6UnA5aTU5SXVRcUdRd0ZtOTRrdC1vZlVCamRBTVl0aFlGWnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oeXhJaXNud2JCdmthb0J0R3k2TE1lYmYyUWRFQWVHOEtaOUxDdnI1OUtNVTN3eEFub2QxYW8yZzFWNkxLQUtxUnl1V2RLRHBvZF9jc3ROT3pwczZKaU5YekQzRWc1LUNQTG9NdEJPUHI?oc=5",
       "source": "Официальный сайт муниципального образования Темрюкский район",
       "tag": "Fight News",
       "publishedAt": "2026-12-22T07:48:25.000Z",
       "lang": "ru",
       "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmidkfvx3lxte50vs1fylhfuzzxcmjbwuflddbvwhzrbew2ugwzbvyys2pzem11vzzxc3y4q01dmmtpvgjftu5mm2rdehheawdnyjjwmlrkzm5hnwf6una5atu5sxvrcudrd0ztotrrdc1vzlvcamrbtvl0aflgwnc",
+      "id": "ar:news.google.com/rss/articles/cbmicefvx3lxte9oexhjaxnud2jcdmthb0j0r3k2te1lymyyuwrfqwvhoetaouxddni1outnvtn3eefub2qxyw8yzzfwnkxlqutxunl1v2rlrhbvzf9jc3rot3pwczzkau5yekqzrwc1lunqtg9ndejpuhi",
       "type": "article",
       "summary": ""
     },
@@ -979,6 +1092,18 @@
       "summary": ""
     },
     {
+      "title": "Житель Сургута предстанет перед судом за сим-бокс для телефонных мошенников",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVVURmQ3cGp6cy03WHJRTlBTTW1yeDZ1Q2M3OG44THlYQ3E2TVNHdS00U2d1b0ktWVpOSFd5X2o4TlVINjF3ajM4emQtdy13aUx3bFBueVF5ZDdhdkxxZ1V4RmlPbV80aWNhRHBKX2VCM3psU0ZOMjNyOVB0NVJNbkpYSzNUdWdkRmZ2VHNTZnNNX2dSbE14Ny1xVF9iaktfcDQzbkF4YXAxYlNzZ1VzVFJ3?oc=5",
+      "source": "РИЦ «Югра",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T06:27:13.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmisgfbvv95cuxnzvvurmq3cgp6cy03whjrtlbttw1yedz1q2m3og44thlyq3e2tvnhds00u2d1b0ktwvposfd5x2o4tlvinjf3ajm4emqtdy13aux3bfbuevf5zddhdkxxz1v4rmlpbv80awnhrhbkx2vcm3psu0zomjnyovb0nvjnbkpysznudwdkrmz2vhntznnnx2dsbe14ny1xvf9iaktfcdqzbkf4yxaxylnzz1vzvfj3",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Naoya Inoue renuncia a sus cuatro cinturones y se cita con un campeón invicto para conquistar lo que ningún boxeador japonés ha conseguido: “Mi último desafío”",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUFRa19mM1JzdURZWDZrUENrUHRZSFE5V1hOcXVIRWNlNWNLNEV2aWhiYWgxazlrbGczTDF5c0hJc0xIdGY0M0FYd0xKMEE2UE93eGNScGhXbEVSR3ZHeUtLR01faFlJMG1hOEFaeFdBOWRhVlVRLXNuYTUtWl8yUktiUGs0dVNMUE44U1Z4Z2t1eDB1QUFaWXNNczZBQWhBb3BHR0tVM3JSX3g4WjJiLWN3?oc=5",
       "source": "DAZN",
@@ -1109,6 +1234,18 @@
       "id": "ar:fightnews.com/20th-anniversary-of-the-passing-of-promoter-rafito-cedeno/203170",
       "type": "article",
       "summary": "By Gabriel F. Cordero We commemorate the 20th anniversary of the passing of the great Venezuelan and Latin The post 20th Anniversary Of The Passing Of Promot…"
+    },
+    {
+      "title": "ボクシング王者・井上尚弥『徹子の部屋』17日に初出演…ネットざわつく「絵面がシュールすぎて…」「一番の強敵じゃないすか！」",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYjA0Z3ZMRVpiZUMySTY5cG9wSF9aODIxSkdOQlBfRnJZS1g1ZW1oTTIwcEVNUTdTMFlZQ0dselZURHVLcGstVmp3bjg1RDJJbjZSVjU5RnRyVURlZHB6aEc1OUhNRE0zVEZ6aXM5anJRbWloT3JpRE1oV0FFR2t3Z3pQTzNIUWRqV3NsN1VQVnNuT1VZVlo4YjNR?oc=5",
+      "source": "山陽新聞",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T01:39:44.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxnyja0z3zmrvpizumysty5cg9wsf9aodixskdoqlbfrnjzs1g1zw1ottiwcevnutdtmflzq0dselzurhvlcgstvmp3bjg1rdjjbjzsvju5rnryvurlzhb6aec1ouhnre0zvez6axm5anjrbwlot3jpre1ov0ffr2t3z3pqtzniuwrqv3nsn1vqvnnut1vzvlo4yjnr",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "Jade Picon treina boxe com Léo Picon e exibe abdômen definido: '6 pack'; fotos",
@@ -1505,18 +1642,6 @@
       "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/iJSbJbGYZ2E4BOrVvxsoR6pZBeY=/0x0:2048x1152/800x0/images/Le-boxeur-Tony-Yoka-lors-d-une-conference-de-presse-avant-un-combat-en-fevrier-2026-2405648.jpg"
     },
     {
-      "title": "Del Anthony Joshua vs. Tyson Fury: así fue el boxeo en 2026",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1NzbEprdm0xTjh0N3J3WHZwUTdNcWJBTllUakk2R0VNRU9YcWtQc0pScjgzcUFGT1lhVk5ZZ2RkMXdtQ016NzRzSjZlMjBaZjlvQU5wOHBGdEtpQkwxdDFiQll4MFNZTHpqd2Q4Y3pwOEkzekw0eHdrQU5ESWVrQ25iZG8zYlFVZ19GVWt1bjRWYWJwQ3VMajFaZkkyYW9zNkE?oc=5",
-      "source": "Ovaciones",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-21T19:30:00.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmiogfbvv95cuxot1nzbeprdm0xtjh0n3j3whzwutdncwjbtlluakk2r0vnru9ycwtqc0pscjgzcufgt1lhvk5zz2rkmxdtq016nzrzsjzlmjbazjlvqu5wohbgdetpqkwxddfiqll4mfnzthpqd2q4y3pwoekzekw0ehdrqu5eswvrq25izg8zylfvz19gvwt1bjrwywjwq3vmajfazkkyyw9znke",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Mit 16 Jahren an der Weltspitze: Arminius Rolle schreibt Box-Geschichte",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVNSSHpieVYzejVuWWpxNkw5ZHJKN3gtUzJkQW9QalF3a1ByZ0J5Y2ZGT3RaMXRDUldsMHpZbHYyNkVkeFB2VWgtMnM0Zloxa0o1c2s2Sk5mOFk1M0xGWGQ4aTJrR3hibklBSTRMMFFNcHBGYVQ4Q2NQRW4zMGRsaHZYU1gxV0poVkJDUk01WXloaE1vZTBsN0ZCcmZXSlFCOHNQSWJmMGZ1TklhY2ozbA?oc=5",
       "source": "TAG24",
@@ -1619,18 +1744,6 @@
       "summary": "",
       "videoId": "SXFqax7B6mA",
       "thumbnail": "https://i.ytimg.com/vi/SXFqax7B6mA/hqdefault.jpg"
-    },
-    {
-      "title": "【ボクシング】内山高志「165万ですよ。買えない。普通の人じゃ」（写真・画像 1/1）",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM21CWGtPVGk2eEpkanRTS1VQaktQWmx0VTFVYV9FWU1YamVwdXY1eUJHT2lWLXVMSGVzbEc0RHZpaU9wMEFQc3pFRjVsTzQzRjlralNsQnFDYUdFREhJa2NtVFNzcGJ6V2N0OUM4TVZJbUJ6a3BHYUFjQlhnNGZ0TmVZUEVPd244YW5pRGJzNERPRFJJTl9hTTIwRFhtbERR?oc=5",
-      "source": "サンスポ",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-21T18:00:00.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmioafbvv95cuxqm21cwgtpvgk2eepkanrts1vqaktqwmx0vtfvyv9fwu1yamvwdxy1eujht2lwlxvmsgvzbec0rhzpau9wmefqc3pfrjvstzqzrjlralnsqnfdyudfrehja2ntvfnzcgj6v2n0oum4tvzjbuj6a3bhyufjqlhnngz0tmvzuevpd244yw5prgjznerprfjjtl9httiwrfhtberr",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "«J'ai encore des années devant moi» : Tony Yoka raconte son combat face à Jarrell Miller et les leçons qu'il en tire",
@@ -1787,18 +1900,6 @@
       "thumbnail": "https://i.ytimg.com/vi/t_4JKfnE3Tg/hqdefault.jpg"
     },
     {
-      "title": "Сим‑боксы и съёмные квартиры: в Саранске 18‑летний парень помогал мошенникам обзванивать россиян",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQenFiRFdrYjRhRnB2UERDanc5VVktLU9STm95cHNXUXFpNkUyc0xQd3ozTGNiR0dlSi1RX2RRajZULTRodnE5ZGxDcHN1MWRwbHllSEs3Q2RrVnBFUEQxNmdxYl9rdjVQZlpDN1VrWWNjOElLOGYyLXBIWkJBSktHUHdKMHFocU43QldBQldmU3dQWWU3cGRwWThoUWJMODhUWGNHQ1lEa1M3ZDg4UVJLWnpfc2ZSQ0pwMzRkcmVYenpOemZYTzVveVdEdkRRbkk?oc=5",
-      "source": "Известия Мордовии",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmizwfbvv95cuxqenfirfdryjrhrnb2uerdanc5vvktlu9stm95chnxuxfpnkuyc0xqd3oztgnir0dlsi1rx2rrajzultrodne5zgxdchn1mwrwbhllses3q2rrvnbfueqxnmdxyl9rdjvqzlpdn1vrwwnjoellogyylxbiwkjbskthuhdkmhfocu43qldbqldmu3dqwwu3cgrwwthouwjmodhuwgnhq1lea1m3zdg4uvjlwnpfc2zsq0pwmzrkcmvyenpoemzytzvvevdedkrrbkk",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "De vítima de bullying a campeão catarinense de boxe, jovem de SC enfrenta jornada dupla para chegar mais longe: 'Subo no ringue, esqueço tudo'",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTWVtZjB1aUZZYTJnWEdmQ3ZvU3RVQ3NWM3I4QnEtcGQ4X3FOYTJoaG9vNllQNmFLNVNwNGFqNFVYcEx3dzAxNDQ4ck1XSnl1NG1jYTNQeGVzUjA2aThLTEdMV1JuZzhtZ1d1Sm11SUJUMnRLOFFwNktKdVF2RHlBUEtadTl6SmktT1VBbjZJcWJLakVfTTBlRm9udHE2bl9YRUVrS0IzRVVhRjA5VGlZZ0cyZE1wdzlOR2YzWWRIa241WjRoSzdXa3cxT210a2FhX2RsU0pTSjhJQTdPMVpCN05RNW5RZ3YtZFJkTHBQd3owbWhsdEs3V2k2MFZFQ0NNRHFWTHZ3?oc=5",
       "source": "ND Mais",
@@ -1889,18 +1990,6 @@
       "summary": "Sun Boxing is the go-to voice for the sport and we’re going to take it up a weight by offering fans a ringside seat, giving a fresh look into the sport you l…",
       "videoId": "B2gdMosA1Js",
       "thumbnail": "https://i.ytimg.com/vi/B2gdMosA1Js/hqdefault.jpg"
-    },
-    {
-      "title": "Auxiliar de pedreiro em Brusque, Ezequiel Trajano é bicampeão catarinense de boxe",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMTNKalpJbWdKMXlTT3o2bFBac09uMGJPaWVLSW9IZUdfNXRMRzdpSE9YR3hlTDdkYUxHOF9BWHRKa0luRUhCSGhCbElDR0Nkc1UyUllGOFNrTWRiUzVKejdfYXluMHZicHRxcWhVYUVtWmNrbXY4TVdITHhrMG82bTBFaUVZbHBEdGlSTFVEbDlKNHh1aWdXUnM0emRrRVJoMV9LV0pnMmFQUm1rNWVoTV9mTUhRd01rdy1z?oc=5",
-      "source": "TopElegance",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-21T16:01:00.000Z",
-      "lang": "pt",
-      "feed": "Google News (PT)",
-      "id": "ar:news.google.com/rss/articles/cbmiuwfbvv95cuxomtnkalpjbwdkmxltt3o2bfbac09umgjpawvlsw9izudfnxrmrzdpse9yr3hltddkyuxhof9bwhrka0luruhcsghcbeldr0nkc1uyullgofnrtwriuzvkejdfyxlumhzichrxcwhvyuvtwmnrbxy4tvdithhrmg82btbfauvzbhbedglstfvebdlknhh1awdxunm0emrrrvjomv9lv0pnmmfqum1rnwvotv9mtuhrd01rdy1z",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Berlanga to fight Northern Ireland's Coyle on January 29 live on Sky",
@@ -2530,17 +2619,6 @@
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797803672143466789/Jarrell-Miller-vs-Tony-Yoka.jpg"
     },
     {
-      "title": "Bob Arum sums up Bruce Carrington’s chances of becoming the first to beat Naoya Inoue",
-      "url": "https://boxingnewsonline.net/news/bob-arum-on-carrington-inoue/",
-      "source": "Boxing News",
-      "tag": "International",
-      "publishedAt": "2026-12-20T21:50:46.000Z",
-      "id": "ar:boxingnewsonline.net/news/bob-arum-on-carrington-inoue",
-      "type": "article",
-      "summary": "Following the collapse of a showdown between Naoya Inoue and Jesse ‘Bam’ Rodriguez, promoter Bob Arum has given his champion, Bruce Carrington, a greater cha…",
-      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797802910026433160/Bruce-Carrington-and-Naoya-Inoue.jpg"
-    },
-    {
       "title": "Boxen: 16-jähriger Gymnasiast aus Berlin krönt sich zum Junioren-Weltmeister",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZURqZEdsLTJjbTRhTjJzM0JUSUZWREJYeE9pX2pfV3ptdnBOZFZuTmZIQTRBTl9oczNid25CZjQ5QWlhRU11YVY4cFM3Rm9oc2hsajNIWDU3dS15YjNHUWUzQy1TNUQ1VklvOGw0MV9DTDFudEpqUTZMZVB3eHVCWHNLalBmYXV5cVFMQTVPRksxbWh5QmhVRGFBUXNoOU9HLVZOUlI1aFBEVlE5blY4ZXpZU2tfVXJuWFBoWmFuOWFsUFZWU003VzIwckk0UUFYRXhVTFd6WQ?oc=5",
       "source": "WELT",
@@ -3134,16 +3212,6 @@
       "summary": "Haney and Paro walk to the ring around 11pm ET on DAZN PPV."
     },
     {
-      "title": "Jarrell Miller: Anthony Joshua leapfrogging me is salt in the wound",
-      "url": "https://www.boxingscene.com/articles/jarrell-miller-anthony-joshua-leapfrogging-me-is-salt-in-the-wound",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-19T14:21:57.000Z",
-      "id": "ar:www.boxingscene.com/articles/jarrell-miller-anthony-joshua-leapfrogging-me-is-salt-in-the-wound",
-      "type": "article",
-      "summary": "Eight years after their New York fight collapsed, Miller and AJ could finally meet."
-    },
-    {
       "title": "Dubois rematch in AJ's sights as team eyes undisputed title dream",
       "url": "https://www.skysports.com/boxing/news/12183/13625615/anthony-joshua-has-rematch-with-daniel-dubois-in-his-sights-as-team-eyes-dream-undisputed-title-fight-to-end-career",
       "source": "Sky Sports Boxing",
@@ -3301,16 +3369,6 @@
       "summary": "",
       "videoId": "96IRhCKmpPg",
       "thumbnail": "https://i.ytimg.com/vi/96IRhCKmpPg/hqdefault.jpg"
-    },
-    {
-      "title": "Jarrell Miller, Tony Yoka brawl at final presser before fight",
-      "url": "https://www.boxingscene.com/articles/jarrell-miller-tony-yoka-brawl-at-final-presser-before-fight",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-19T02:50:37.000Z",
-      "id": "ar:www.boxingscene.com/articles/jarrell-miller-tony-yoka-brawl-at-final-presser-before-fight",
-      "type": "article",
-      "summary": "Big Baby calls Olympic champ Tony Yoka a golden goose, while Yoka says Miller can't box."
     },
     {
       "title": "Jarrell Miller vs. Tony Yoka press conference quotes and fight prediction",
@@ -4955,19 +5013,6 @@
       "summary": ""
     },
     {
-      "title": "Boxe: \"Le combat le plus important de ma carrière\", Tony Yoka affiche ses ambitions avant d’affronter l’Américain Jarrell Miller au Ghana",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-le-combat-le-plus-important-de-ma-carriere-tony-yoka-affiche-ses-ambitions-avant-d-affronter-l-americain-jarrell-miller-au-ghana_AV-202612130454.html",
-      "source": "RMC Sport",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-13T21:27:31.000Z",
-      "lang": "fr",
-      "feed": "RMC Sport",
-      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-le-combat-le-plus-important-de-ma-carriere-tony-yoka-affiche-ses-ambitions-avant-d-affronter-l-americain-jarrell-miller-au-ghana_av-202612130454.html",
-      "type": "article",
-      "summary": "Invité de Bartoli Time ce dimanche sur RMC, Tony Yoka s’est confié à une semaine d’affronter l’Américain Jarrell Miller, challenger WBA n°1.",
-      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/RPNBoWlvmJ_IW1vel9hQS2zRuuc=/0x55:2048x1207/800x0/images/Tony-Yoka-le-26-fevrier-2026-2401026.jpg"
-    },
-    {
       "title": "'Cross fell off!' - Warren reveals bad omens during Fury's ring walk for AJ loss",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFVIX256SEF2WXo1TF9QdDhPbW1HeTA5QmlHQ1BHZUQwOU92bU52UmN2THJkNmYtcERMQWgxdzVRLW04U01SQ0NtaklxUHV2N0xTTGdka21TNldmcFpENWlIOFAyUk9VTWh5T1hVWmktaW56SXpQclRHQUxuXy1MVHhxcFluTG5NZWx6a0JEMUNveFJZ?oc=5",
       "source": "The Sun",
@@ -5711,18 +5756,6 @@
       "id": "ar:news.google.com/rss/articles/cbmingfbvv95cuxnq2f5exjoy1nhmhnvzkzgdjzta0fxstdnrmf0bzz1m0zqzk9vrelquzblyzu3svfrzk1ou241sc0tv0jjz2qwzdrptfjhbezmr2wtakfuatv1s3jix1l5x3dgnne2awe3bhm4sgfzstrnzezhzgptm0nur0m1wlfmtxdwa0fjuhcwwwq5bwnsseplwuswug9fawrzzw1tdw",
       "type": "article",
       "summary": ""
-    },
-    {
-      "title": "“ENOUGH NOW!” Spencer Brown HONEST On Tyson Fury RETIREMENT! 👀 #tysonfury",
-      "url": "https://www.youtube.com/shorts/erExcP7YbSo",
-      "source": "The Stomping Ground",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-12T11:37:34.000Z",
-      "id": "yt:erExcP7YbSo",
-      "type": "video",
-      "summary": "",
-      "videoId": "erExcP7YbSo",
-      "thumbnail": "https://i.ytimg.com/vi/erExcP7YbSo/hqdefault.jpg"
     },
     {
       "title": "CONOR MCGREGOR AND OLEKSANDR USYK BACKSTAGE SECONDS AFTER ANTHONY JOSHUA WIN OVER TYSON FURY",
@@ -6749,18 +6782,6 @@
       "thumbnail": "https://i.ytimg.com/vi/76M4dUUblYw/hqdefault.jpg"
     },
     {
-      "title": "\"Why does AJ act like a ROAD MAN?\" Carl Froch reacts to Tyson Fury vs Anthony Joshua presser",
-      "url": "https://www.youtube.com/watch?v=OciiECDSuXo",
-      "source": "Froch on Fighting",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-10T14:48:10.000Z",
-      "id": "yt:OciiECDSuXo",
-      "type": "video",
-      "summary": "Get 15% off Zapply: https://www.tryzapply.com/COBRA #boxing #anthonyjoshua #tysonfury #carlfroch #sports",
-      "videoId": "OciiECDSuXo",
-      "thumbnail": "https://i.ytimg.com/vi/OciiECDSuXo/hqdefault.jpg"
-    },
-    {
       "title": "Cartel de lujo, con José Quiles y Kiko Martínez en el primer evento ProBoxing España que se celebra en Alicante",
       "url": "https://www.mundodeportivo.com/boxeo/20261209/1004261147/cartel-lujo-jose-quiles-kiko-martinez-primer-evento-proboxing-espana-celebra-alicante.html",
       "source": "Mundo Deportivo",
@@ -7088,17 +7109,6 @@
       "type": "article",
       "summary": "Hay tres nombres famosos que han salido de los barrios obreros de Nueva Jersey llenos de inmigrantes con ganas de prosperar: Frank Sinatra, Bruce Springsteen…",
       "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/10/6af3402941784.jpeg"
-    },
-    {
-      "title": "Zuffa Boxing 13 results, highlights: Carlos Adames picks up win over Gerome Warburton in promotional debut",
-      "url": "\n                                                https://www.cbssports.com/boxing/news/zuffa-boxing-13-results-highlights-carlos-adames-winner/\n                    ",
-      "source": "CBS Sports Boxing",
-      "tag": "Fight News",
-      "publishedAt": "2026-11-14T22:37:29.000Z",
-      "id": "ar:www.cbssports.com/boxing/news/zuffa-boxing-13-results-highlights-carlos-adames-winner",
-      "type": "article",
-      "summary": "Adames took the decision in his first super middleweight fight under the Zuffa Boxing banner",
-      "image": "https://sportshub.cbsistatic.com/i/2026/11/14/959cbbb8-f27a-4639-ae78-7f121d62fbc2/carlos-adames-winner.jpg"
     },
     {
       "title": "No Rematch: Teófimo López wants to be undisputed.",

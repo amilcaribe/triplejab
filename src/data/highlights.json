@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-21T20:50:18.247Z",
+  "generatedAt": "2026-12-22T14:36:43.419Z",
   "items": [
+    {
+      "title": "Carl Frampton gives us his 2026 highlights. Did these feature in your list? 👀🔥",
+      "url": "https://www.youtube.com/shorts/7J9xH4SWC_Q",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-22T13:51:21.000Z",
+      "id": "yt:7J9xH4SWC_Q",
+      "type": "video",
+      "summary": "#DAZNReporter 🤳 BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Su…",
+      "videoId": "7J9xH4SWC_Q",
+      "thumbnail": "https://i.ytimg.com/vi/7J9xH4SWC_Q/hqdefault.jpg"
+    },
     {
       "title": "Jake Paul vs Cedric Doumbe Open Workout Highlights",
       "url": "https://www.youtube.com/watch?v=OlmCTug0gNA",
@@ -708,18 +720,6 @@
       "publishedAt": "2026-11-21T22:19:51.134Z",
       "videoId": "mb_qGz_ALRQ",
       "thumbnail": "https://i.ytimg.com/vi/mb_qGz_ALRQ/hqdefault.jpg"
-    },
-    {
-      "id": "yt:l70Icm-vFzM",
-      "type": "video",
-      "title": "HIGHLIGHTS! | Jhon Orobio vs Hendri Cedeno",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=l70Icm-vFzM",
-      "source": "DAZN Boxing",
-      "tag": "Highlights",
-      "publishedAt": "2026-11-14T22:19:51.134Z",
-      "videoId": "l70Icm-vFzM",
-      "thumbnail": "https://i.ytimg.com/vi/l70Icm-vFzM/hqdefault.jpg"
     }
   ],
   "seen": {}

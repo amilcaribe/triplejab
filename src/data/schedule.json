@@ -17,7 +17,7 @@
      "b": "Mikaela Mayer",
      "rounds": "10 rounds",
      "detail": "for Cameron's WBO, WBA and WBC women's junior middleweight titles",
-     "title": false
+     "title": true
     },
     {
      "a": "Alistair Overeem",
@@ -226,7 +226,7 @@
      "a": "Shokichi Iwata",
      "b": "Rene Santiago",
      "rounds": "12 rounds",
-     "detail": "for Iwata's WBC junior lightweight title and Santiago's WBA and WBO junior lightweight titles",
+     "detail": "for Iwata's WBC junior flyweight title and Santiago's WBA and WBO junior flyweight titles",
      "title": true
     },
     {
@@ -332,6 +332,34 @@
      "b": "Sebastian Hernandez Reyes",
      "rounds": "12 rounds",
      "detail": "featherweights",
+     "title": false
+    }
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "venue": "Atlantic City, New Jersey",
+   "network": "Paramount+",
+   "bouts": [
+    {
+     "a": "Richardson Hitchins",
+     "b": "Julian Rodriguez",
+     "rounds": "10 rounds",
+     "detail": "welterweights",
+     "title": false
+    },
+    {
+     "a": "Jalil Hackett",
+     "b": "Serhii Bohachuk",
+     "rounds": "10 rounds",
+     "detail": "middleweights",
+     "title": false
+    },
+    {
+     "a": "Andreas Katzourakis",
+     "b": "Leo Ruiz",
+     "rounds": "10 rounds",
+     "detail": "middleweights",
      "title": false
     }
    ]
@@ -547,5 +575,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-23T14:22:31.937Z"
+ "generatedAt": "2026-12-23T19:36:01.456Z"
 }

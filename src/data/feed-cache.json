@@ -1,6 +1,85 @@
 {
-  "generatedAt": "2026-12-23T13:28:26.999Z",
+  "generatedAt": "2026-12-23T14:22:27.958Z",
   "items": [
+    {
+      "title": "LIVE: Jake Paul and Cedric Doumbe weigh-ins at Dubai’s Covebeach",
+      "url": "https://www.youtube.com/watch?v=mrWnOAptjHs",
+      "source": "Sun Boxing",
+      "tag": "International",
+      "publishedAt": "2026-12-23T14:16:09.000Z",
+      "id": "yt:mrWnOAptjHs",
+      "type": "video",
+      "summary": "Credit: DAZN Watch the fight week press conference live.",
+      "videoId": "mrWnOAptjHs",
+      "thumbnail": "https://i.ytimg.com/vi/mrWnOAptjHs/hqdefault.jpg"
+    },
+    {
+      "title": "Peter Fury urges Anthony Joshua to stay away from one heavyweight: “He’ll be undisputed champion”",
+      "url": "https://boxingnewsonline.net/news/peter-fury-on-who-joshua-should-avoid/",
+      "source": "Boxing News",
+      "tag": "International",
+      "publishedAt": "2026-12-23T14:13:27.000Z",
+      "id": "ar:boxingnewsonline.net/news/peter-fury-on-who-joshua-should-avoid",
+      "type": "article",
+      "summary": "Peter Fury has urged to steer clear of one heavyweight who, in his educated opinion, will become the division’s next undisputed king.",
+      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1798035175919481860/anthony-joshua-close-up.jpg"
+    },
+    {
+      "title": "Um was geht es beim Kampf von Jake Paul gegen Cedric Doumbe?",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeVVHV3lhOUcwNzZSQnhlUlRTUTlFY0MwUWROQjF5enpYaW0xRE5wUFlHelhsUG1DRHdZUDZJb0h1XzE2ZkFYbkdxWlp5QkNJTmhmSVZPdnlwS1NNR2hzYjJ3VHNOZlN0Nk9YMnVMRHhVZ1JGd0VoQWw0aGRPalpONXUwY3dubDBDWndvUk5BRWpyZ29OX2UzQ0pnZEprSFdPM2t2MDExRkVYWXp1cW1tdGx3MFBZVHJCbGJmaURpNUM?oc=5",
+      "source": "DAZN",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T14:08:29.000Z",
+      "lang": "de",
+      "feed": "Google News (DE)",
+      "id": "ar:news.google.com/rss/articles/cbmiwafbvv95cuxnevvhv3lhoucwnzzsqnhlulrtutlfy0mwuwroqjf5enpyaw0xre5wuflhelhsug1drhdzudzjb0h1xze2zkfybkdxwlp5qknjtmhmsvzpdnlws1nnr2hzyjj3vhnozln0nk9ymnvmrhhvz1jgd0voqww0agrpalponxuwy3dubdbdwndvuk5brwpyz29ox2uzq0pnzeprsfdpm2t2mdexrkvywxp1cw1tdgx3mfbzvhjcbgjmaurpnum",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Melhor luva de boxe 2026: modelos das melhores marcas",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MRWpDSVc4X0FDTW1vUi02Z2RTLTRfMFJJZXhtODgwSlZwM0VKaG5MN2E4ZmlNMkJGRDVpbnExYml2ajRNUjQ3RlZhUTVhbWdjbUVPVXAwM3RKWmM1aXpFdG5BNl9jN25SLWpr?oc=5",
+      "source": "LANCE!",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T13:55:07.000Z",
+      "lang": "pt",
+      "feed": "Google News (PT)",
+      "id": "ar:news.google.com/rss/articles/cbmia0fvx3lxte1mrwpdsvc4x0fdtw1vui02z2rtltrfmfjjzxhtodgwslzwm0vkag5mn2e4zmlnmkjgrdvpbnexyml2ajrnujq3rlzhutvhbwdjbuvpvxawm3rkwmm1axpfdg5bnl9jn25slwpr",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Jake Paul makes bold comparison between his and Tyson Fury’s fights with Anthony Joshua",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObmpMYXF3clRxcXNkRFBiZElBQy1pdGRfaUZUeFJDdm1QWXJmenZzUFUtZjNIcXdyRDRBWHRXTHJzTDhUZVgyejZDR1pVUVZkNXFfNTdhMjd3WWRCOFFmUzVUS3YwejBNX1Y0UTFCaURUb056NmFhcEFzanh4bjhQUGZfeUNqazg?oc=5",
+      "source": "talkSPORT",
+      "tag": "International",
+      "publishedAt": "2026-12-23T13:54:11.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmihwfbvv95cuxobmpmyxf3clrxcxnkrfbizelbqy1pdgrfauzuefjddm1qwxjmenzzufutzjnicxdyrdrbwhrxthjztdhuzvgyejzdr1pvuvzknxffntdhmjd3wwrcoffmuzvus3ywejbnx1y0utfcaurub056nmfhcefzanh4bjhqugzfeunqazg",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Новогодний бокс-офис вырастет на 20% — прогноз эксперта — Новости на Фильм Про",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WOU9takdlUG9qekRXZW1SN0JDS01taTAySGNCRVRkVFBrX0NZdWgxZUZGeklScDh5M1VrM3M1YlRaZ0ZQUTFmU2ZkbDZyY0E?oc=5",
+      "source": "Фильм Про",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T13:30:40.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmit0fvx3lxte5wou9takdlug9qekrxzw1sn0jds01tataysgncrvrkvfbrx0nzdwgxzuzgeklscdh5m1vrm3m1ylraz0zqutfmu2zkbdzyy0e",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Jake Paul's next opponent building mum house in Cameroon so she can return home",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONGFKUnVWY0JZanlaODE3VVpiQTk4bWp6Y05vWU01NGdjZG5sZnRfVHloaHA0R2dXM2loQ0oxUU9JVDl1TTVFMFBZaDQwSUhzZ1QzXzdsSU1laUQxMVdRcjB1RXBVWDN0dlRtUUYzQVE2eEQ5bUxqNWxKbWtZdXQ1aGRleFhwWFE?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-23T13:27:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmihwfbvv95cuxongfkunvwy0jzanlaode3vvpiqtk4bwp6y05vwu01ngdjzg5sznrfvhloaha0r2dxm2loq0oxuu9jvdl1ttvfmfbzadqwsuhzz1qzxzdssu1lauqxmvdrcjb1rxbvwdn0dlrtuuyzqve2eeq5buxqnwxkbwtzdxq1agrlefhwwfe",
+      "type": "article",
+      "summary": ""
+    },
     {
       "title": "Jake Paul questions scales after initially missing cruiserweight limit",
       "url": "https://www.boxingscene.com/articles/jake-paul-questions-scales-after-initially-missing-cruiserweight-limit",
@@ -18,6 +97,18 @@
       "tag": "International",
       "publishedAt": "2026-12-23T13:13:26.000Z",
       "id": "ar:news.google.com/rss/articles/cbmiggfbvv95cuxoltzqeee5bmmxvmrjsfbtnhr2v1jteufsnutnbhbjnxlnwkjhdudpumlqq29lbnpwwglnei04cfiyb1rxaxe4b0nlrghxdu40t0ldlwzpv0j1uvbcy054ae1idzyzumzotkvxt2vbndzbvkh5nle5buv2nffwt2eycwdb",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "「運命に導かれた」ロンドン五輪金の村田諒太が帝拳ジムの新会長に",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BT3EtdmlJSXkzSWpnU2s0cGdTb3RER1RTbFdKaTdRMmdxUmtlaWd2VS0tXzFCcGVxVmM0aFQ1Si1jWk1fQmtWcEFWS3h1RktiWUpndTZsOXEwalYzR191MUtZUFJnZ1U?oc=5",
+      "source": "朝日新聞",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T13:09:24.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmiz0fvx3lxte1bt3etdmljsxkzswpnu2s0cgdtb3rer1rtbfdkatdrmmdxumtlawd2vs0txzfccgvxvmm0afq1si1jwk1fqmtwcefws3h1rktiwupndtzsoxewalyzr191mutzufjnz1u",
       "type": "article",
       "summary": ""
     },
@@ -138,16 +229,30 @@
       "thumbnail": "https://i.ytimg.com/vi/Dmx2br-oZUs/hqdefault.jpg"
     },
     {
-      "title": "再起戦に向け練習公開 ボクシング",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvNllOQWdUNHFjMmJiU2p2aGtLd3N3MDhCdjhKSGpYQ3AyTWJVRDlZQm1OWHJxeVlHLXN5ZW9UUnloMEFTc0E5Y01PNmloZmQ0MlA2QUd3?oc=5",
-      "source": "伊勢志摩経済新聞",
+      "title": "\"J'en peux plus de cette merde\", le gros craquage de Jake Paul après avoir validé sa pesée pour son combat contre Cédric Doumbè",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/j-en-peux-plus-de-cette-merde-le-gros-craquage-de-jake-paul-apres-avoir-valide-sa-pesee-pour-son-combat-contre-cedric-doumbe_AV-202612230380.html",
+      "source": "RMC Sport",
       "tag": "Fight News",
-      "publishedAt": "2026-12-23T12:22:25.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmivkfvx3lxtfbvnlloqwdunhfjmmjiu2p2agtld3n3mdhcdjhksgpyq3aytwjvrdlzqm1owhjxevlhlxn5zw9uunlomeftc0e5y01pnmlozmq0mla2qud3",
+      "publishedAt": "2026-12-23T12:30:15.000Z",
+      "lang": "fr",
+      "feed": "RMC Sport",
+      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/j-en-peux-plus-de-cette-merde-le-gros-craquage-de-jake-paul-apres-avoir-valide-sa-pesee-pour-son-combat-contre-cedric-doumbe_av-202612230380.html",
       "type": "article",
-      "summary": ""
+      "summary": "Le combattant et YouTubeur américain Jake Paul a hurlé son soulagement après avoir validé sa pesée ce mercredi à la veille du combat contre Cédric Doumbé, pr…",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/nxHNYDs3BAJTjub2HL8QMQA-vo8=/1x5:609x347/800x0/images/Jake-Paul-lors-de-la-pesee-avant-son-combat-contre-Cedric-Doumbe-le-23-decembre-2026-2406498.jpg"
+    },
+    {
+      "title": "\"Mon sport favori, c'était la bouffe\": le poids, l'autre combat de Cédric Doumbè avant son choc contre Jake Paul",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/mon-sport-favori-c-etait-la-bouffe-le-poids-l-autre-combat-de-cedric-doumbe-avant-son-choc-contre-jake-paul_AN-202612230377.html",
+      "source": "RMC Sport",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T12:26:38.000Z",
+      "lang": "fr",
+      "feed": "RMC Sport",
+      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/mon-sport-favori-c-etait-la-bouffe-le-poids-l-autre-combat-de-cedric-doumbe-avant-son-choc-contre-jake-paul_an-202612230377.html",
+      "type": "article",
+      "summary": "Parce qu'il est resté inactif pendant plus de deux ans, la plus longue période sans combattre de sa carrière, et parce qu'il n'a jamais caché sa passion pour…",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/d5NCQ8eJMpz9ZKYnPjH8I1eeBGo=/0x150:2032x1293/800x0/images/Cedric-Doumbe-avant-son-combat-contre-Jake-Paul-en-decembre-2026-a-Dubai-2406495.jpg"
     },
     {
       "title": "Muay Thai Attitude 10 em Conflans: Hakim Bah e Oumar Bathily disputam o título europeu",
@@ -215,6 +320,18 @@
       "lang": "jp",
       "feed": "Google News (JP)",
       "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxtfbwc2vndxnhs01yv1r3sdrvuwppn21ov05bu3frsfvytf9omncttjn1tjdkuwo5a2zvafr0t0pquuvun0t4mwxmwmyyudngndrpx21ndzvmnmrkrgzbu2fmcu80zjftchvswdfwnjlmttfctuhoqxlnukixsm9hwm8",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "再起戦に向け練習公開 ボクシング",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQRkVoSnQ3cWRpVkFqY3diTFN0ZXAtcTI3R2tUNi0yd3Nsam9aVERjZlpfSjRPbjQ4THBhZDJGa2k5NVRaejAxTThBaGNTck5z?oc=5",
+      "source": "佐賀経済新聞",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T12:01:07.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmiuefvx3lxtfbqrkvosnq3cwrpvkfqy3ditfn0zxatcti3r2tuni0yd3nsam9averjzlpfsjrpbjq4thbhzdjga2k5nvraejaxtthbagntck5z",
       "type": "article",
       "summary": ""
     },
@@ -449,18 +566,6 @@
       "summary": ""
     },
     {
-      "title": "村田諒太氏 名門・帝拳ジム新会長に就任 ボクシングジム会長の仕事とは…（スポーツ報知）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tMUdaWTZjQVZfeTdLTHRsd3dPamIxcEtmWGF4a3d4b0pJZ01BaFdZRVZTWWxrRG9PYTE2RlV2X3Q0akdaOVdTSjJVSkhRWi1rLTZIYWtCWGNjWW1WSEt2YkFMemUzTjZJSkhHTjJJMTFJWFp3alpBdWltNldHWmM?oc=5",
-      "source": "Yahoo!ニュース",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-23T10:10:41.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte8tmudawtzjqvzfetdlthrsd3dpamixcetmwgf4a3d4b0pjz01bafdzrvztwwxrrg9pyte2rlv2x3q0akdaovdtsjjvskhrwi1rltziywtcwgnjww1wset2ykfmemuztjzjskhhtjjjmtfjwfp3alpbdwltnldhwmm",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Jake Paul launches into bizarre rant after weigh-in scales record ‘wrong’ weight",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQXdoeVE3ZmstQ00zM2lncE5tMklUdnlqTUxDZmdjaXoyMVZrV2dRanowUWFDOGxvamxnRnFxdTZBU0tENGF2ZWRxeTlhSzg0QUZmRi1vNGdCRjZFZi0yZXZiRzZ3WlE2b2wtWmN5QkZ1OENRUl9ObUlCTWY5MnhlaWxISVQ1bGlwS0NV?oc=5",
       "source": "talkSPORT",
@@ -492,6 +597,18 @@
       "type": "article",
       "summary": "Jake Paul (12-2, 7 KOs) will soon take on Cédric Doumbé (1-0, 0 KOs) in an eight-round cruiserweight clash.",
       "image": "https://media.bigfightweekend.com/wp-content/uploads/2026/12/20261222-184527_Press_Conference_EL-scaled.webp"
+    },
+    {
+      "title": "「どんな新しい風を吹き込むのか」元世界王者の重大発表にファン期待！ 名門ジムの新たな門出に熱視線「大いにボクシング界を盛り上げて」（THE DIGEST）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zSlBOd1JuZzdBWGUwcm0tZnl6UzhKLXNHTC00czlFa2VpSkpmT2FqTjhMUVNVUEg1YVNyemc3M29HTEE4UDg4eFdZeHEzS1laaGstb3pKMFBqUGVXVzBrOTgyXzhHbmpSamdWRE50eElESTFxa0MybEQtSTQxUnc?oc=5",
+      "source": "Yahoo!ニュース",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T09:58:00.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte8zslbod1juzzdbwguwcm0tznl6uzhklxnhtc00czlfa2vpskpmt2fqtjhmuvnvueg1yvnyemc3m29htee4udg4efdzehezs1laagstb3pkmfbqugvxvzbrotgyxzhhbmpsamdwre50eelestfxa0mybeqtstqxunc",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "Derek Chisora names the heavyweight Anthony Joshua will fight next: “That’s going to happen”",
@@ -529,6 +646,18 @@
       "summary": ""
     },
     {
+      "title": "画像・写真：再起戦に向け練習公開：時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lRzdXbGFUV1NweFJGSUZQakdjREN3UkRzZ1Bmb25aMVloak5kbi1GdFRXLTNVSHl1bk9LRTF5OHRaQWY4NE5vX3E4Q1lyYnZrak9HLU85WnF1dmIzUmlfYXI4ZFo?oc=5",
+      "source": "時事ドットコム",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T09:21:10.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmizefvx3lxte1lrzdxbgfuv1nwefjgsuzqakdjren3ukrzz1bmb25amvloak5kbi1gdfrxltnvshl1bk9lrtf5ohraqwy4ne5vx3e4q1lyynzrak9hlu85wnf1dmizumlfyxi4zfo",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Джейк Пол оказался тяжелее Седрика Думбе в преддверии боя по боксу в Дубае",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ2ZHUEw2OGdjaWVlUHJGekcxNFU4d1Bmd1JSUXZZNUJlZ3FGUnFObVdGTTExOFlqeTI5MWRNMmtUNExmUTNWQk5MNER6VkFCY2dRMWpSdGZsSWFmQ0VzV1JDVWhHTDc0b1dLNnRYdFdfckYxdmd0ZjVfeXN5SnQ5MmdTU2JidnpncURpWW9yZVE0UTRya0h2N2E1bkdIU2VST0hrWWgwamJyZXZ6ZzNVQ0JfV29GckNXYURNYkRlS1lob2s5cGhuM25R?oc=5",
       "source": "https://www.championat.ru/",
@@ -561,18 +690,6 @@
       "lang": "de",
       "feed": "Google News (DE)",
       "id": "ar:news.google.com/rss/articles/cbmi5wfbvv95cuxnunzazkn0cfzquzmxwkjex3flzg9kdjnwmtlpujuzy1qydwn0wxa4aejjwe1lx0fjcdlmakqys29rrva1qnkwuwxjdm5lwxvvczd4wlfitvdsnfb0anpxajdonmzemfb3etlxvjnovnfawwzeawvfz3zjbznuvlpqzgnwvuewylnsu09ithhawddorxzfbgpnlwrpn0jmnfg3qxdqam4xttndqzlndghkmkvqcxjwrxbywfcwvkxnejfzd1bhtv80rjjzwvrvn192zjrhwdexudbxak5kdjrrcwfqsknivvk",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "３７歳井岡一翔「覚悟を持って」＝再起戦に向け練習公開―ボクシング",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GTWhBNW1ialdPOXNLOGgyY3RCdTN3WFBPRzgzWDVnN0xqazFvdnprRU5jcWdBTm5od2RERVI5TUd1bWwtMnBLOUNTVldQTmgyYm03UQ?oc=5",
-      "source": "時事通信ニュース",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-23T08:52:00.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmivefvx3lxte9gtwhbnw1ialdpoxnloggyy3rcdtn3wfbprzgzwdvnn0xqazfvdnprru5jcwdbtm5od2rervi5tud1bwwtmnblountvldqtmgyym03uq",
       "type": "article",
       "summary": ""
     },
@@ -667,18 +784,6 @@
       "summary": ""
     },
     {
-      "title": "【ボクシング】井岡一翔、井上尚弥の５階級制覇挑戦にエール「彼は偉大なボクサー。５階級制覇を達成して日本人ボクサーとしての強さを世界に証明して」…大みそか決戦へ公開練習（スポーツ報知）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GRHJXcUJCQVAtQ1AtbE5oNTZGUjNoUjhoYjdGSFMyZ0NGNDFfUWhtWGI1SEVvWE91OTliYkUtX254MVJDcTVjTGJVMGJYMk42eWViaUx0WFBuTnVqNEhWdnBvUFY3MGRJUmh5c2ZWcUctbkhaSU1CQThaaVVaa1k?oc=5",
-      "source": "Yahoo!ニュース",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-23T08:14:28.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte1grhjxcujcqvatq1atbe5ontzgujnoujhoyjdgsfmyz0ngndffuwhtwgi1sevvwe91otliykutx254mvjdctvjtgjvmgjymk42ewviaux0wfbutnvqnehwdnbvufy3mgrjumh5c2zwcuctbkhasu1cqthaavvaa1k",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Hughie Fury sums up cousin Tyson Fury’s performance against Anthony Joshua",
       "url": "https://boxingnewsonline.net/news/hughie-fury-on-tyson-loss-to-joshua/",
       "source": "Boxing News",
@@ -702,18 +807,6 @@
       "summary": ""
     },
     {
-      "title": "ボクシングの再起戦へ向けて練習する井岡一翔＝23日、東京都内 - 37歳井岡「覚悟を持って」 31日再起戦へ決意 - 写真・画像(1/1)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11MkxUS1RYMlg5Z1NFcTNYMTV0WU9mSFpRdzA3aUR1RkhCemI1REZiU3JsQThBZWF2eHBhS0ZURnk1aUpDcFJVajRkUGhWQ3Z1S2s4Tlc0bw?oc=5",
-      "source": "西日本新聞me",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmiv0fvx3lxte11mkxus1rymlg5z1nfctnymtv0wu9msfprdza3aur1rkhcemi1reziu3jsqthbzwf2ehbhs0zurnk1aupdcfjvajrkughwq3z1s2s4tlc0bw",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "\"Anthony Joshua sollte sich von Agit Kabayel fernhalten\" - n-tv.de",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjBGUGh0V2xwVzMyNmtjbEM3LWRMN3pPUFJpVE92a3NqclJVRjZGN0RJVk83V3dLNFowMkIxQkxxcmhJVzdWanowUmZDOElCcDV0NEVUQ3FaQjJmc2JWUnpvUkRZbDBmUlE0bURLamlZYkZVc05XMlA2eEpCbHQzeG5OcFI0TzdFb3JoWnBUZnpQMTN3d1Jlb05LRld5THNwUE81ZlI1dFhnMG1lcmtuc0liTGpsaEU?oc=5",
       "source": "Google News (DE)",
@@ -724,6 +817,19 @@
       "id": "ar:news.google.com/rss/articles/cbmitwfbvv95cuxqqjbgugh0v2xwvzmynmtjbem3lwrmn3ppufjpve92a3nqcljvrjzgn0rjvk83v3dlnfowmkixqkxxcmhjvzdwanowumzdoelccdv0nevuq3faqjjmc2jwunpvukrzbdbmule0burlamlzykzvc05xmla2eepcbhqzeg5ocfi0tzdfb3jownbuznpqmtn3d1jlb05lrld5thnwue81zli1dfhnmg1lcmtuc0litgpsaeu",
       "type": "article",
       "summary": ""
+    },
+    {
+      "title": "Jake Paul-Cédric Doumbè: et si c'était la dernière fois que l'on voyait \"The Best\" sur un ring?",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/cedric-doumbe-peut-il-raccrocher-les-gants-apres-son-combat-contre-jake-paul_AN-202612230011.html",
+      "source": "RMC Sport",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T07:04:00.000Z",
+      "lang": "fr",
+      "feed": "RMC Sport",
+      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/cedric-doumbe-peut-il-raccrocher-les-gants-apres-son-combat-contre-jake-paul_an-202612230011.html",
+      "type": "article",
+      "summary": "Deux ans et sept mois après sa dernière apparition dans une cage de MMA, Cédric Doumbè affronte ce jeudi 24 décembre l'Américain Jake Paul en boxe anglaise,…",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/DIs-uGkVilj6-BsJGcHJcYqxrP8=/0x46:2048x1198/800x0/images/Cedric-Doumbe-en-mars-2024-2402726.jpg"
     },
     {
       "title": "В Кирове пожар уничтожил частный гаражный бокс",
@@ -770,18 +876,6 @@
       "lang": "ru",
       "feed": "Google News (RU)",
       "id": "ar:news.google.com/rss/articles/cbmiukfvx3lxte50dks3qjdduju1dgphzm9jszlvzgtwtudjv0dmruh2djhlnzh6mk5knky5txptx1plz2rhsnzxrlnjx0t0u2tlr2u4b2pfuhfvswc",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "De entrenar a escondidas de su madre a noquear delante de Mbappé: Cédric Doumbé, el rival que desafía a Jake Paul",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORnRxanhNVmM1ZDN1Vndhbmt3RVI3dzljQVJCSHBKTFI4SDNBNDVJdndKUVpyTHRZcktUM1hfXzBaWW1OTHVkY1kwNHh0R29RRVJKcUJodFNtSFlydEMxRWpHYTB4UmhKeWlIeE1hakNUeXJEcGFNaWtSQmhUR2JiU2ZmYkNWODJxYnZleW1lWDA?oc=5",
-      "source": "DAZN",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-23T06:45:29.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmikafbvv95cuxornrxanhnvmm1zdn1vndhbmt3rvi3dzljqvjcshbktfi4sdnbndvjdndkuvpythrzcktum1hfxzbaww1othvky1kwnhh0r29rrvjkcujodfntsflydemxrwphytb4umhkewliee1haknuexjecgfnawtsqmhur2jiu2zmyknwodjxynzlew1lwda",
       "type": "article",
       "summary": ""
     },
@@ -869,26 +963,14 @@
       "image": "https://e2.365dm.com/26/11/1920x1080/skysports-chantelle-cameron_7405790.jpg?20261125134501"
     },
     {
-      "title": "【ボクシング】村田諒太氏、亡き長野ハルマネジャーの「帝拳をお願いします」の最後の言葉に名門の新会長就任を決断「人間として成長できる場にしたい」 （スポーツ報知）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95ZlM3RXE1blZCZmFKeWNMSDJrNzBSWW1rbmZ6MnUwZGxTbGcwcm5HX0lkWGRka3d2R1NKRVRucEVjTkg2UWNySlRwQkZJTVpCMElTTWN2U3NQVWZSNjBUSGRKV25xWW5sMGNBbEtKZk1xSTJTUGZmejd3Rmp5Qnc?oc=5",
+      "title": "【U-NEXT BOXING 大晦日編】“大みそか男”井岡一翔が公開練習 サラス氏も合流「井岡はボクシング史に新たな歴史を刻もうとしている選手」（オリコン）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZQkNzR1E2TGxWTkU3eVhzR05laW9sX3IzOHlFdGdtaW9KYWlEZHJVejlfS21rYWduUmlkeVJodVdIMjZUTmo2RFoxM1VaT0QzQ3lvVEtpazNqUkU3TlRSQ3gzVWMwaVlLME9QVG5aS2lTUVdTaVZlNW5FUjU1S0k?oc=5",
       "source": "Yahoo!ニュース",
       "tag": "Fight News",
-      "publishedAt": "2026-12-23T05:58:23.000Z",
+      "publishedAt": "2026-12-23T05:54:24.000Z",
       "lang": "jp",
       "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte95zlm3rxe1blzczmfkewnmsdjrnzbsww1rbmz6mnuwzgxtbgcwcm5hx0lkwgrka3d2r1nkrvrucevjtkg2uwnyslrwqkzjtvpcmelttwn2u3nqvwzsnjbusgrkv25xww5smgnbbetkzk1xstjtugzmejd3rmp5qnc",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "【U-NEXT BOXING 大晦日編】“大みそか男”井岡一翔が公開練習 サラス氏も合流「井岡はボクシング史に新たな歴史を刻もうとしている選手」",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nN0lPZ01XUmswU3QyU0FkdlhSUGFPSTdMRVhMTVhJQ3lfck5mY21hdXZsQXJkTXo2Z21rWXd3dnpIdGZoYmhGV0xEc09Ea0RqTlRxU1JR?oc=5",
-      "source": "オリコンニュース",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-23T05:54:00.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmivkfvx3lxte1nn0lpz01xumswu3qyu0fkdlhsugfpstdmrvhmtvhjq3lfck5my21hdxzsqxjktxo2z21rwxd3dnpidgzoymhgv0xec09ea0rqtlrxu1jr",
+      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte5zqknzr1e2tgxwtku3evhzr05law9sx3izohlfdgdtaw9kywlezhjvejlfs21rywduumlkevjodvdimjzutmo2rfoxm1vat0qzq3lvvetpaznquku3tlrsq3gzvwmwavllme9qvg5as2ltuvdtavzlnw5fuju1s0k",
       "type": "article",
       "summary": ""
     },
@@ -1109,6 +1191,18 @@
       "thumbnail": "https://i.ytimg.com/vi/uSVW1JlHKLM/hqdefault.jpg"
     },
     {
+      "title": "村田諒太氏、帝拳ジム会長に就任 五輪金、元世界王者の４０歳―ボクシング",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rLUFtRUVHcTNVMkUtT016SV8yLU41UUpwbU5JNkJmLThGX2VRM0wzVDJwV3NHWk1RcWw4cnVjWkdMckhXeWJvQ0dyZjBWQ1NzUFlBNnhXZVhuR19SbVBQOGFwVQ?oc=5",
+      "source": "時事ドットコム",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T01:54:00.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmiy0fvx3lxte5rluftruvhctnvmkutt016sv8ylu41uupwbu5jnkjmlthgx2vrm0wzvdjwv3nhwk1rcww4cnvjwkdmckhxewjvq0dyzjbwq1nzuflbnnhxzvhur19sbvbqogfwvq",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "62年ぶりに帝拳ジムトップ交代 新会長の村田諒太氏とは…",
       "url": "https://www.nikkansports.com/battle/boxing/news/202612230000415.html",
       "source": "Nikkan Sports",
@@ -1119,6 +1213,30 @@
       "id": "ar:www.nikkansports.com/battle/boxing/news/202612230000415.html",
       "type": "article",
       "summary": "ボクシングの12年ロンドン五輪男子ミドル級金メダリストで元WBA世界同級スーパー王者の村田諒太氏（40）が、名門・帝拳ジムの会長に就任することが23日、分かった。1965年（昭40）から会長を務めてきた本田明彦氏（79）から交代する。"
+    },
+    {
+      "title": "「こりゃびっくり！」 水曜9時…日本ボクシング界に飛び込んだBIGニュース「うおーマジか」「益々強くなる」 名門に新会長",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WYmtyRzZSdVZPTHEtWWdpbUdnLWVfbElZWWx1ZWx3N2pRSHlaWFAzYVoxX0otaENnd1dQdFN6emRsQndCb2VGcU80LUd0Z3FSOEx6VEZGdjZvOHY5MXJaN2hES0VGQnBTNHJoMDRmT0JrSWVPMXpaRzhmZTJIZGc?oc=5",
+      "source": "Yahoo!ニュース",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T01:34:44.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte1wymtyrzzsdvzpthetwwdpbudnlwvfbelzwwx1zwx3n2prshlawfazyvoxx0otaennd1dqdfn6emrsqndcb2vgcu80lud0z3fsoex6vezgdjzvohy5mxjan2hes0vgqnbtnhjomdrmt0jrswvpmxparzhmztjizgc",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "ボクシング帝拳ジム新会長に村田諒太氏",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IcXU5RmRWbVNVaG1mOEcwTFIzX3puQ0ZKVkhMcTRQRmRNcHloeVRGcEtJVjR4OFNZSF9QVE5wRGw3MVdxUXlTWDVWTVNZR0JtUFdGQ3MxZ1BkQXZfTldxcGJ5RjhPeElxbDlrSzY1ZW9aeEhjcFRfdNIBhAFBVV95cUxPcG9iRVFISGhLSkhTaWJYVGl5dWNZX0FkTC1DeDZnbkg5NnIxZUVFTVpPZUdfU1d3VmZEVWR0TlJ1eTlQSXcta2N0WXBEZVlVQ0hHZ2NkWldXZ2F4UEtQVHJYcGE4SFB6ZzJsU1A0SmI3bHVLWTI2MEhXTWMwendEYmtCX2s?oc=5",
+      "source": "大分合同新聞",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-23T01:27:00.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmieefvx3lxte1icxu5rmrwbvnvag1moecwtfizx3puq0zkvkhmctrqrmrnchloevrgcetjvjr4ofnzsf9qve5wrgw3mvdxuxltwdvwtvnzr0jtufdgq3mxz1bkqxzftldxcgj5rjhpeelxbdlrszy1zw9aeehjcfrfdnibhafbvv95cuxpcg9irvfisghlskhtawjyvgl5dwnzx0fktc1dedznbkg5nnixzuvftvppzudfu1d3vmzevwr0tlj1etlqsxcta2n0wxbezvlvq0hhz2nkwldxz2f4uetqvhjycge4sfb6zzjsu1a0smi3bhvlwti2mehxtwmwendeymtcx2s",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "Fátima Herrera logra tres podios en Copas del Mundo de Boxeo 2026",
@@ -1337,6 +1455,18 @@
       "summary": "Email: Boxingwave3@gmail.com Cashapp: Boxingwave Venmo.com/Boxingwave Instagram: Boxingwave10 X(Twitter): Boxingwave10 #boxingwave #naoyainoue #shushucarring…",
       "videoId": "7qi76yNME-4",
       "thumbnail": "https://i.ytimg.com/vi/7qi76yNME-4/hqdefault.jpg"
+    },
+    {
+      "title": "Reconocen a los mejores del boxeo y la lucha libre en SLRC",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY3lkLW5iWEcyUU50QURQMjFtblNlbU5NeTJTQzZpWC0xZldmNnliT0R5QUxKekpYZUVWdzJIZWRzcFJlWnd6WEI5MzZNMmtDcXNuZTc4SUk0WUd0dXBRckdPVU90R3VTT2ZaZWFRd3VYOVM5LWZNQ2V3Yno5YlQxLXZfZzMwLXpySjZrbDNUVGNSQ1NtcGNTT3pBNVZkSU9jYzNiNUVTN3FwdVJGWmcweTdn?oc=5",
+      "source": "El Sol de México",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T22:04:35.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmisgfbvv95cuxpy3lklw5iwecyuu50qurqmjftblnlbu5netjtqzzpwc0xzldmnnlit0r5quxkekpyzuvwdzjizwrzcfjlwnd6wei5mzznmmtdcxnuztc4suk0wud0dxbrckdpvu90r3vtt2zazwfrd3vyovm5lwznq2v3yno5ylqxlxzfzzmwlxpysjzrbdnuvgnsq1ntcgntt3pbnvzksu9jyzninuvtn3fwdvjgwmcwetdn",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "‘They never faced a fighter like me’: Teofimo Lopez talks upcoming unification with Ryan Garcia",
@@ -1833,6 +1963,18 @@
       "summary": "Ahead of his Christmas Eve return against Cedric Doumbe in Dubai, Jake Paul says he fought Anthony Joshua better than Tyson Fury did."
     },
     {
+      "title": "Daniel Chapo exalta Mambinhas, Jogos da AUSC e boxe no informe anual",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSExXdGttbU5iVEtzdkl5ZFNzZVRkV0RaRDBhRHYxRDBmY0FuaXpuNHF1alI2RHQ0Ql9qTFJjSmF4SEMyMmZHQ2w5Mlc1Y0txUWJ3NVFaT2VCWkl1MFdOdWF6bXdMYnlqLXVoMGw1TXNSb2lfQUJmZ1NWY3dtSERYajE0aG4tbGVoMlg1OFNyb1NhSU0?oc=5",
+      "source": "Rádio Moçambique",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T15:19:38.000Z",
+      "lang": "pt",
+      "feed": "Google News (PT)",
+      "id": "ar:news.google.com/rss/articles/cbmikwfbvv95cuxnsexxdgttbu5ivetzdkl5zfnzzvrkv0rardbhrhyxrdbmy0fuaxpunhf1ali2rhq0ql9qtfjjsmf4semymmzhq2w5mlc1y0txuwj3nvfat2vcwkl1mfdodwf6bxdmynlqlxvomgw1txnsb2lfqujmz1nwy3dtseryaje0ag4tbgvomlg1ofnyb1nhsu0",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Boxing Pound-for-Pound Rankings: David Benavidez, Dmitry Bivol and Devin Haney make moves in December",
       "url": "\n                                                https://www.cbssports.com/boxing/news/boxing-pound-for-pound-rankings-top-10-david-benavidez-dmitry-bivol-devin-haney/\n                    ",
       "source": "CBS Sports Boxing",
@@ -2150,18 +2292,6 @@
       "summary": ""
     },
     {
-      "title": "Вновь порадовал болельщиков выпускник никифоровской спортшколы",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONUV3NXdRWXd5dnBsUmVqYlZsLWN4S1ZXMW03NGM4UF9leWRxV2JGXzhKYWkyb002Z1ZXODd5dm1sdjhqQVRJdGpCQjlETWRIblpGakQ0Q1g0cTZhYXZ1WkdXaGdzdlNQTGRPVl9sUkgtZ0JvVjJJS2drUC1WaTFNZDFQcG51SE9BRGwta1JXdW1YOVpNdVBXNVA3bFc2TVpmQ2tFaGFyR1NHZlRKb1NBYnBrel9xRzkwVGx3U1dn?oc=5",
-      "source": "Знамя",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-22T12:06:00.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmivgfbvv95cuxonuv3nxdrwxd5dnbsumvqylzslwn4s1zxmw03ngm4uf9lewrxv2jgxzhkywkyb002z1zxodd5dm1sdjhqqvrjdgpcqjletwriblpgakq0q1g0ctzhyxz1wkdxagdzdlnqtgrpvl9sukgtz0jvvjjjs2druc1watfnzdfqcg51se9brgwta1jxdw1yovpndvbxnva3bfc2tvpmq2tfagfyr1nhzlrkb1nbynbrel9xrzkwvgx3u1dn",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Auxiliar de pedreiro de Brusque iniciou no boxe para superar bullying e hoje sonha com cinturão",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWk43d3VLTVJPcFhiWlAyMTZ2NlBpajdJYjV6V05iZHN0RnFPNUJzSjJqMnByU1dDOXFta3pfOHBVaXVJTFo1bEZjdFd2dV9wZllxNXRFbmFVcWxqSHliVGZlVzR5RHB2bXpIQ281dGZjY1ZqNzRqT2h5b3IwSFBkTkxKNU44ejN6d1Y0YUVQd0pIWHEwOTgyQl9MVkNCZkxwOU9CNmp0M25YQ2dXYUVOdVdud2RtSkctSWhDczB4V19RNGh5ZEVwUzhaRQ?oc=5",
       "source": "O Município",
@@ -2180,18 +2310,6 @@
       "tag": "International",
       "publishedAt": "2026-12-22T11:49:00.000Z",
       "id": "ar:news.google.com/rss/articles/cbmimafbvv95cuxnvetiuhpjn0jwx3dhvy1jrhjbttdumhzsrdjbmvuwdjl3ek4zne1obkitzjrpcejxnhjxqug5afvdufatdfnwltdhnw8ywtrczm1wevm2zwnrv241d3bhvkpxd2rfc3pxwnb0rxddr3r6bzm0ytdttwjfnk5xu2hysnhowfmywtndnfbst3pjswnxsktfbvjxdg",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Jade Picon exibe tanquinho em treino de boxe com o irmão Léo Picon",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOUVrMm9aaGtfc3BKVWFMMWE3NkQ1dDJ2eUNIeWRqaXBvWnc2X2FHbXNVamRWSXR1aVowMlphZkNUTHhOSFVCYVJRc0VLeDNXbTg5UDF0ZzRidUtVQmhxbmd0VlM1Zk1fQ1J2bHE2OG9jYm0xT0xEWmd6S3hTR0dISmpSWGFqU3dUdFRxSVRFSEh2a3ZmOGlsNmJ3ZW5qRVNZS2Fwc0c0aWVYMWh5TmNDY1k0QTdaZmp0Z3FsSWdVMmFrcG5oMzFuOW1ydS1iNmlDV2dFUmpfdlJBdGlIeEhGdGpKVm43MDjSAecBQVVfeXFMT1ZyVUdYS0dRMG4yU1duTlZ2QnhEZFRvZS0zV3cxeE53RkYtVDkzMnZQSDNpMHkzUDdLS1J5S3Qza2dMNTh2TTVSRjVHbV9UN1ZhbmRKN1lKQ1dfVUFvaDI2M19KWURBemd4RWdCWnNCMlJFSU5JbU9ZV3ZJZXNYWjEzVDFPWk5RWVlleU8tMFNkOHRVek9xU1VVMUoyZzd3X1UxSUZCZTJTNGhzZlowVHBiRUxPUEtlejdaSkZqRzQ3SnhVYzg0WmZYLUZ2NFFGVmZwQUFsd1JLY01VbHFaUUoyaHYzNFFn?oc=5",
-      "source": "Portal UAI",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-22T11:47:00.000Z",
-      "lang": "pt",
-      "feed": "Google News (PT)",
-      "id": "ar:news.google.com/rss/articles/cbmi5wfbvv95cuxnouvrmm9aagtfc3bkvwfmmwe3nkq1ddj2euniewrqaxbvwnc2x2fhbxnvamrwsxr1avowmlphzknuthhosfvcyvjrc0vlednxbtg5udf0zzridutvqmhxbmd0vlm1zk1fq1j2bhe2og9jym0xt0xewmd6s3htr0dismpswgfqu3dudfrxsvrfseh2a3zmoglsnmj3zw5qrvnzs2fwc0c0awvymwh5tmndy1k0qtdazmp0z3fsswdvmmfrcg5omzfuow1yds1inmldv2dfumpfdljbdglieehgdgpkvm43mdjsaecbqvvfexfmt1zyvudys0drmg4yu1dutlz2qnhezfrvzs0zv3cxee53rkytvdkzmnzqsdnpmhkzuddls1j5s3qza2dmnth2ttvsrjvhbv9un1zhbmrkn1lkq1dfvufvadi2m19kwurbemd4rwdcwnncmljfsu5jbu9zv3zjzxnywjezvdfpwk5rwvlleu8tmfnkohrvek9xu1vvmuoyzzd3x1uxsuzcztjtnghzzlowvhbiruxpuetlejdaskzqrzq3snhvyzg0wmzyluz2nffgvmzwqufsd1jly01vbhfauuoyahyznffn",
       "type": "article",
       "summary": ""
     },
@@ -2441,6 +2559,18 @@
       "thumbnail": "https://i.ytimg.com/vi/X3y9VCacPQ8/hqdefault.jpg"
     },
     {
+      "title": "Jake Paul - Cédric Doumbè : horaire, diffusion TV, prize money… Tout savoir du combat de boxe qui enflamme les réseaux sociaux - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNcnRBZWFhdWxac3ctZU1JWklycWIzNHVMei16eFhPUUNBUENkdTRIelRMM2k2czdrdnZrOTllZFZ0aF9UbW42Y01TWUtMdk9tUldOYV9OUWZQWjJldlZKQW1MSHZGRmtmUEF3OERGNjFyWXRkcnZjRzdTUWlGZVlGODVlYUZIQkZFajFZMHFqRThDWGFGWEljWlVMM3hMOFZKYXFWTUNuTEhkMGNHVWYxdU5iYURmNERtYjZabzNTemJVeHU0aHVRSkpDUUZOUGltOEpMcF8tZHN2NEVNNEM2TGhXcDVseWtyYVVtWGZCbTF3bnE2TlhTWk1vcFVFaFZrc3RBQU11S203TEhfWjB2ZnRvNEpPam11Sm1PNHRFRjA?oc=5",
+      "source": "Google News (FR)",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-22T05:58:04.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmioajbvv95cuxncnrbzwfhdwxac3ctzu1jwklycwiznhvmei16efhpuunbuenkdtrielrmm2k2czdrdnzrotllzfz0af9ubw42y01twutmdk9tuldoyv9ouwzqwjjldlzkqw1mshzgrmtmuef3oergnjfywxrkcnzjrzdtuwlgzvlgodvlyuziqkzfajfzmhfqrthdwgfgweljwlvmm3hmofzkyxfwtunutehkmgnhvwyxdu5iyurmnertyjzabzntemjvehu0ahvrskpduuzougltoepmcf8tzhn2nevnnem2tghxcdvsewtyyvvtwgzcbtf3bne2tlhtwk1vcfvfafzrc3rbqu11s203tehfwjb2znrvneppam11sm1pnhrfrja",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Boxe: Cédric Doumbè promet de mettre KO Jake Paul \"dans le 3e ou 4e round\"",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-cedric-doumbe-promet-de-mettre-ko-jake-paul-dans-le-3e-ou-4e-round_AV-202612220050.html",
       "source": "RMC Sport",
@@ -2500,18 +2630,6 @@
       "type": "article",
       "summary": "Ryan Garcia vs Teofimo Lopez is undoubtedly one of the best fights that can be made, and we will see these two clash on February 6 at the MGM Grand Garden Ar…",
       "image": "https://media.bigfightweekend.com/wp-content/uploads/2026/09/APA09699_I4zdXqeJ-scaled.webp"
-    },
-    {
-      "title": "Une défaite de plus ou de trop : Est-ce déjà la fin pour Yoka ?",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRzBCRFpBNS13dmxnamlPcm1MaEVyd25rWkNhdTQwdDNyRjl6Y2RjNVR0MFJiYVc5VG40NE5GZHlJR3JMS05YaXlUYUpoUmlDR1BsNzVScExsbkxoMEhhSTRoNWRtNDVXZ0kxRndyLUJnZUtOb3d4N29Ha3pZaWhZZEJUZDlFYVpwVGtpbnRpTmJaSnhTUGNxUW1nS3V3bDZ2bm83ZDNZN3hyMjJMMEtlX3QxUk9wNlJwSnF4ZzN5RkVpYXMtNmc0X2I3Tm44MTZvM0lmbFpFdkxjQlBzdkwzak1HTk4ycnhlRXpacVpRdlVYMDVqbnhZemNKeV9sVXNFdV9xeUhwNE8yMVQzMDlERktRSnhmWUUtUTBYT01lVQ?oc=5",
-      "source": "Eurosport",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-21T22:50:00.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbminwjbvv95cuxqrzbcrfpbns13dmxnamlpcm1maevyd25rwknhdtqwddnyrjl6y2rjnvr0mfjiyvc5vg40ne5gzhljr3jms05yaxluyupoumldr1bsnzvscexsbkxomehhstronwrtndvxz0kxrndylujnzutob3d4n29ha3pzawhzzejuzdlfyvpwvgtpbnrptmjasnhtugnxuw1ns3v3bdz2bm83zdnzn3hymjjmmetlx3qxuk9wnljwsnf4zzn5rkvpyxmtnmc0x2i3tm44mtzvm0lmbfpfdkxjqlbzdkwzak1htk4ycnhlrxpacvprdlvymdvqbnhzemnkev9svxnfdv9xeuhwne8ymvqzmdlerktrsnhmwuututbyt01lvq",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "LEAKED MUST WATCH FOOTAGE: DEVIN HANEY FATHER/TRAINER BILL CRASHES RYAN VS TEOFIMO PRESS CONFERENCE",
@@ -2641,18 +2759,6 @@
       "summary": ""
     },
     {
-      "title": "Zoirov boxt sich zu Gold im Fliegengewicht",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUTNWRzg0WUZJQmpiclZSbnROYWZ0M21qVnQxdkRJdUhHMndSR1VCUS1ubUNtWXRSNWRKZWZHdXBpQjU5ajFGdXZYdzh6anM4SHdOekF2OEpEUVg1QzFDQk9aWklYZ3dVbjFXbV84QzRnQktiNmFRRHk2ekQxU0xDYmdfeWZoeWZFSGdIRElDM3paTU9odWc?oc=5",
-      "source": "olympics.com",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-21T18:58:50.000Z",
-      "lang": "de",
-      "feed": "Google News (DE)",
-      "id": "ar:news.google.com/rss/articles/cbmilgfbvv95cuxoutnwrzg0wuzjqmpiclzsbnroywz0m21qvnqxdkrjduhhmndsr1vcus1ubuntwxrsnwrkzwzhdxbpqju5ajfgdxzydzh6anm4shdoekf2oepeuvg1qzfdqk9awklyz3dvbjfxbv84qzrnqktinmfrrhk2ekqxu0xdymdfewzoewzfsgdireldm3patu9odwc",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "👀 FANS OUTRAGED (MUST WATCH) VIDEO: ANDRE WARD SAYS DEVIN HANEY IS TOP #4 POUND 4 POUND !",
       "url": "https://www.youtube.com/shorts/SXFqax7B6mA",
       "source": "Blue Blood Sports TV",
@@ -2663,17 +2769,6 @@
       "summary": "",
       "videoId": "SXFqax7B6mA",
       "thumbnail": "https://i.ytimg.com/vi/SXFqax7B6mA/hqdefault.jpg"
-    },
-    {
-      "title": "Zab Judah names the new pound for pound best fighter in the world",
-      "url": "https://boxingnewsonline.net/news/judah-on-the-new-p4p-best-fighter/",
-      "source": "Boxing News",
-      "tag": "International",
-      "publishedAt": "2026-12-21T17:44:20.000Z",
-      "id": "ar:boxingnewsonline.net/news/judah-on-the-new-p4p-best-fighter",
-      "type": "article",
-      "summary": "Former undisputed welterweight king Zab Judah has rejected Noaya Inoue, Oleksandr Usyk and Shakur Stevenson as his current number one pound-for-pound operator.",
-      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797866979457135165/Zab-Judah.jpg"
     },
     {
       "title": "Edgar Berlanga set to face Connor Coyle, January 29",
@@ -3751,18 +3846,6 @@
       "summary": ""
     },
     {
-      "title": "Heavyweight boxing isn't the same as it used to be #LennoxLewis #HeavyweightBoxing",
-      "url": "https://www.youtube.com/shorts/nbsswJ2tSMw",
-      "source": "Sun Boxing",
-      "tag": "International",
-      "publishedAt": "2026-12-18T19:15:38.000Z",
-      "id": "yt:nbsswJ2tSMw",
-      "type": "video",
-      "summary": "Three-time undisputed heavyweight world champion Lennox Lewis returns to the Corner Talk studio for our final show of the year delivering his unfiltered verd…",
-      "videoId": "nbsswJ2tSMw",
-      "thumbnail": "https://i.ytimg.com/vi/nbsswJ2tSMw/hqdefault.jpg"
-    },
-    {
       "title": "Bakole and Fisher set to make return on Zuffa Boxing 17",
       "url": "https://www.skysports.com/boxing/news/12183/13625412/martin-bakole-and-johnny-fisher-return-to-action-on-zuffa-boxing-17-at-londons-copper-box-arena-in-february",
       "source": "Sky Sports Boxing",
@@ -4480,19 +4563,6 @@
       "image": "https://i.dailymail.com/1s/2026/12/15/23/113108407-0-image-m-81_1797377581453.jpg"
     },
     {
-      "title": "Boxe: l'Algérienne Imane Khelif, phénomène des JO 2024, s'impose avant la limite pour son premier combat professionnel",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-l-algerienne-imane-khelif-phenomene-des-jo-2024-s-impose-avant-la-limite-pour-son-premier-combat-professionnel_AN-202612150965.html",
-      "source": "RMC Sport",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-15T23:22:55.000Z",
-      "lang": "fr",
-      "feed": "RMC Sport",
-      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/boxe-l-algerienne-imane-khelif-phenomene-des-jo-2024-s-impose-avant-la-limite-pour-son-premier-combat-professionnel_an-202612150965.html",
-      "type": "article",
-      "summary": "Deux ans et demi après son titre olympique, la boxeuse algérienne Imane Khelif a réussi ses débuts professionnels, ce mardi soir à Paris.",
-      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5SnXwSMrcufasSeTNDW1rW0PRM8=/0x106:2048x1258/800x0/images/Imane-Khelif-a-Paris-le-15-decembre-2026-2402372.jpg"
-    },
-    {
       "title": "Lennox Lewis sums up Anthony Joshua’s chance against other world heavyweight champions",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVGhiSW00SGZlM0x2VjZXVTlaUmtUSllhRTE0enBZUFZWWFA0UkozdzlfcnhGbUZnbnc1Zy1Ibmt1eXN0bmhrOGx6RTFsZHIzZ01NQ0lwalJDTFlydThYQUtNZndjMFVtSDlJd1JNSGVvSThUME4wUzFORWdBYTE3RGJTc0kyU2JPaFhaQnFmcWxGOW56YWtN?oc=5",
       "source": "talkSPORT",
@@ -4501,19 +4571,6 @@
       "id": "ar:news.google.com/rss/articles/cbmilwfbvv95cuxnvghisw00sgzlm0x2vjzxvtlaumtusllhrte0enbzufzwwfa0ukozdzlfcnhgbuznbnc1zy1ibmt1exn0bmhrogx6rtfszhizz01nq0lwaljdtflydthyqutnzndjmfvtsdljd1jnsgvvsthume4wuzforwdbyte3rgjtc0kyu2jpafhaqnfmcwxgow56ywtn",
       "type": "article",
       "summary": ""
-    },
-    {
-      "title": "\"Un très faible QI\": la tension monte entre Jake Paul et Cédric Doumbè à une semaine de leur combat",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/un-tres-faible-qi-la-tension-monte-entre-jake-paul-et-cedric-doumbe-a-une-semaine-de-leur-combat_AN-202612150889.html",
-      "source": "RMC Sport",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-15T21:00:36.000Z",
-      "lang": "fr",
-      "feed": "RMC Sport",
-      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/un-tres-faible-qi-la-tension-monte-entre-jake-paul-et-cedric-doumbe-a-une-semaine-de-leur-combat_an-202612150889.html",
-      "type": "article",
-      "summary": "À un peu plus d'une semaine de leur combat de boxe, le 24 décembre à Dubaï, l'Américain Jake Paul et le Français Cédric Doumbè ont durci le ton au moment de…",
-      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qikKjI5NfvCqE7FF72TdFTgtGrM=/0x180:2048x1332/800x0/images/Jake-Paul-et-Cedric-Doumbe-a-Paris-le-10-novembre-2026-2402320.jpg"
     },
     {
       "title": "HIGHLIGHTS | ANGRY GINGE VS GYMSKIN • FIRST PRESS CONFERENCE | DAZN BOXING",
@@ -4838,19 +4895,6 @@
       "id": "ar:news.google.com/rss/articles/cbmiogfbvv95cuxnymtpwgnzetrcdxlzb3q5dez2vme1rghlu2lhyw96uvnoszbyeflisvmwmvhhdufvoxfmqtqtmlhsa21ay1zvrue1vjnewwhnq29zzzjtnelhb2prbw9omta0bwfymk5dcxfjmnlqa1dxr09pq1jzxzzkd2z0bemzwezlodblzzg1nnjxaulqywjotxbnotlktgranmdnrvh1tke",
       "type": "article",
       "summary": ""
-    },
-    {
-      "title": "\"Je suis prête pour une nouvelle histoire\": le grand défi de la championne olympique de boxe Imane Khelif",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/je-suis-prete-pour-une-nouvelle-histoire-le-nouveau-defi-de-la-championne-olympique-de-boxe-imane-khelif_AV-202612150015.html",
-      "source": "RMC Sport",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-15T05:50:00.000Z",
-      "lang": "fr",
-      "feed": "RMC Sport",
-      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/je-suis-prete-pour-une-nouvelle-histoire-le-nouveau-defi-de-la-championne-olympique-de-boxe-imane-khelif_av-202612150015.html",
-      "type": "article",
-      "summary": "On l’avait quittée après les Jeux olympiques de Paris 2024, médaille d’or autour du cou, et polémiques en cascade autour de son identité de genre et de sa \"l…",
-      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/7HyNLt0p-kLmYqx3I-0EIQIyfOE=/0x96:2048x1248/800x0/images/La-boxeuse-algerienne-Imane-Khelif-avant-ses-debuts-professionnels-10-decembre-2026-2401057.jpg"
     },
     {
       "title": "DEVIN HANEY VS LIAM PARO BREAKDOWN!!!",

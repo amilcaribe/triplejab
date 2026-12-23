@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-23T11:02:07.891Z",
+  "generatedAt": "2026-12-23T18:06:43.451Z",
   "items": [
+    {
+      "title": "CRAZY PUSH! Jake Paul vs. Cédric Doumbé weigh-in highlights",
+      "url": "https://www.youtube.com/watch?v=pg1desW9Js0",
+      "source": "DAZN Boxing",
+      "tag": "Highlights",
+      "publishedAt": "2026-12-23T18:00:04.000Z",
+      "id": "yt:pg1desW9Js0",
+      "type": "video",
+      "summary": "BUY DAZN PPVs & DAZN ULTIMATE HERE: https://www.dazn.com/homeofboxing Subscribe to our YouTube channel 👉 http://bit.ly/DAZNBoxingYouTube Subscribe to the DA…",
+      "videoId": "pg1desW9Js0",
+      "thumbnail": "https://i.ytimg.com/vi/pg1desW9Js0/hqdefault.jpg"
+    },
     {
       "title": "\"WATCH HIS A** GET KICKED!\" Jake Paul vs. Cédric Doumbé Final Press Conference Highlights",
       "url": "https://www.youtube.com/watch?v=Hg9ZmEj-7WA",
@@ -708,18 +720,6 @@
       "publishedAt": "2026-11-21T22:19:51.134Z",
       "videoId": "5oGYzGu9v4Q",
       "thumbnail": "https://i.ytimg.com/vi/5oGYzGu9v4Q/hqdefault.jpg"
-    },
-    {
-      "id": "yt:YdWpG1vwxSo",
-      "type": "video",
-      "title": "Yaser Al Ghena vs Ben Marksby | Fight Highlights",
-      "summary": "",
-      "url": "https://www.youtube.com/watch?v=YdWpG1vwxSo",
-      "source": "DAZN Boxing",
-      "tag": "Highlights",
-      "publishedAt": "2026-11-21T22:19:51.134Z",
-      "videoId": "YdWpG1vwxSo",
-      "thumbnail": "https://i.ytimg.com/vi/YdWpG1vwxSo/hqdefault.jpg"
     }
   ],
   "seen": {}

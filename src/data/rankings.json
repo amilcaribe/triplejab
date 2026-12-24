@@ -891,6 +891,22 @@
      ]
     },
     {
+     "body": "IBF",
+     "updated": "3 Dec",
+     "fighters": [
+      "Lindolfo Delgado",
+      null,
+      "Arthur Biyarslanov",
+      "Adam Azim",
+      "Ernesto Mercado",
+      "Gabriel Valenzuela",
+      "Raymond Muratalla",
+      "Emiliano Vargas",
+      "Jhon Orobio",
+      "Keyshawn Davis"
+     ]
+    },
+    {
      "body": "WBO",
      "updated": "10 Nov",
      "fighters": [
@@ -1613,7 +1629,8 @@
    "holders": [
     {
      "bodies": [
-      "WBC"
+      "WBC",
+      "WBA"
      ],
      "name": "Sergio Mendoza"
     },
@@ -1622,6 +1639,12 @@
       "WBC interim"
      ],
      "name": "Galal Yafai"
+    },
+    {
+     "bodies": [
+      "WBA interim"
+     ],
+     "name": "Abraham Perez"
     },
     {
      "bodies": [
@@ -1667,6 +1690,22 @@
       "Ndabezinhle Phiri",
       "Samuel Carmona",
       "Arvin Paciones"
+     ]
+    },
+    {
+     "body": "WBA",
+     "updated": "3 Dec",
+     "fighters": [
+      "Kyosuke Takami",
+      "Jonathan Gonzalez",
+      "Samuel Carmona",
+      "Jean Vargas",
+      "Yuberjen Martinez",
+      "Ricardo Sandoval",
+      "Kosuke Tomioka",
+      "Yankiel Rivera",
+      "Enkhmandakh Kharkhuu",
+      "Joel Agustin Contreras"
      ]
     },
     {
@@ -1939,5 +1978,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-24T12:24:43.895Z"
+ "generatedAt": "2026-12-24T13:29:22.561Z"
 }

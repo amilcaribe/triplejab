@@ -1,18 +1,58 @@
 {
-  "generatedAt": "2026-12-24T22:24:04.394Z",
+  "generatedAt": "2026-12-24T23:02:56.788Z",
   "items": [
     {
-      "title": "DIRECT. Doumbè-Paul: suivez en direct le combat de boxe du réveillon de Noël",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-direct-le-combat-entre-cedric-doumbe-et-jake-paul_LN-202612240205.html",
-      "source": "RMC Sport",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-24T22:22:23.000Z",
-      "lang": "fr",
-      "feed": "RMC Sport",
-      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-direct-le-combat-entre-cedric-doumbe-et-jake-paul_ln-202612240205.html",
+      "title": "Jake Paul suffers brutal knockout loss in boxing comeback fight against MMA star... as former rival Anthony Joshua watched on ringside in Dubai",
+      "url": "https://www.dailymail.com/sport/boxing/article-16393403/jake-paul-knockout-loss-dubai.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "source": "Daily Mail",
+      "tag": "International",
+      "publishedAt": "2026-12-24T22:58:39.000Z",
+      "id": "ar:www.dailymail.com/sport/boxing/article-16393403/jake-paul-knockout-loss-dubai.html",
       "type": "article",
-      "summary": "Suivez en direct le combat de boxe anglaise entre le Français Cédric Doumbè, ancien spécialiste de kickboxing et de MMA, et l'Américain Jake Paul, YouTubeur…",
-      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/feQPXoxVy-6GVNdqLC5WNRcSY28=/141x99:2013x1152/800x0/images/Jake-Paul-et-Cedric-Doumbe-le-23-decembre-2026-a-Dubai-2406579.jpg"
+      "summary": "The YouTuber-turned-boxer made his return to the ring on Thursday night, one year after suffering a broken jaw in his fight against British heavyweight Antho…",
+      "image": "https://i.dailymail.com/1s/2026/12/24/22/113274047-0-image-a-33_1798153074923.jpg"
+    },
+    {
+      "title": "【ボクシング】吉良大弥VSバルガス WBA世界フライ級王座決定戦の比較表／一覧（日刊スポーツ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MT2VBMjdEMGhzcjVrNXdCYThMTXRrNVQ0Wlg0cUtuSEh3TThEWWJHTWhoWUVBdnlKaTNpNFRteG1QdVgxQnJ6Y2hiRTV4dG1SN3NXQlBCcGtEZnp3Tk9nQ2l3SjR3NFg4alRNQVpYUHVQWml2UFh5bWszUHc3d0E?oc=5",
+      "source": "Yahoo!ニュース",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-24T22:55:19.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte9mt2vbmjdemghzcjvrnxdcythmtxrrnvq0wlg0cutuseh3tthewwjhtwhowuvbdnlkatnpnfrteg1qdvgxqnj6y2hirtv4dg1sn3nxqlbccgteznp3tk9nq2l3sjr3nfg4alrnqvpyuhvqwml2ufh5bwszuhc3d0e",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Mizuki Hiruta 'steals Christmas' and Yokasta Valle cruises",
+      "url": "https://www.boxingscene.com/articles/mizuki-hiruta-steals-christmas-and-yokasta-valle-cruises",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-24T22:53:20.000Z",
+      "id": "ar:www.boxingscene.com/articles/mizuki-hiruta-steals-christmas-and-yokasta-valle-cruises",
+      "type": "article",
+      "summary": "Mizuki Hiruta won by stoppage (and stole the Christmas Eve show), while Yokasta Valle also defended her belt Thursday in Dubai, United Arab Emirates"
+    },
+    {
+      "title": "Jake Paul KNOCKED OUT by Cedric Doumbe as Frenchman scores brutal KO victory on Christmas Eve",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWNqRHBRMU54dkFNU1pHVnJyd3VYanUtUXYwQzdpd0VyVlIwZkpZZmdVdnktLVJwTGNkWlk1ZS1LLVFvdVdNTGIyRDVxSlFhRmVoemw2TnB2R2s3emVwZmVaOGZ4eFo4TVhpazJOZHdaUERpX0ZPRHc0VGdFS0FwYjdsTkp5QQ?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-24T22:52:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmihgfbvv95cuxocwnqrhbrmu54dkfnu1phvnjyd3vyanutuxywqzdpd0vyvliwzkpzzmdvdnktlvjwtgnkwlk1zs1llvfvdvdntgiyrdvxslfhrmvoemw2tnb2r2s3emvwzmvaogz4efo4tvhpazjozhdauerpx0zprhc0vgdfs0fwyjdstkp5qq",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Anthony Joshua poses with glamorous ring girl as he attends Jake Paul fight after Tyson Fury win",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNnQwQnhxWThycXl4YkxYQzFnZ08zQ2JrcGtsWXlMbE40ZlFBT2EyVXJjZDFqbHNVSFZ5Y212amw2YXJmQlNCWHA3bUZ2WS1ZRWhyUGhGckdoVExGZng2ZndjS1pZcl90bW14UUt5MzNDVGVmTjFtQjR1cS1Rb2Z4a2EydGk1MG1zaE1Dek55ZFk?oc=5",
+      "source": "The Sun",
+      "tag": "International",
+      "publishedAt": "2026-12-24T22:27:00.000Z",
+      "id": "ar:news.google.com/rss/articles/cbmikafbvv95cuxqnnqwqnhxwthycxl4ykxyqzfnz08zq2jrcgtswxlmbe40zlfbt2eyvxjjzdfqbhnvsfz5y212amw2yxjmqlncwha3buz2ws1zrwhyughgckdovexgzng2zndjs1pzcl90bw14uut5mzndvgvmtjftqjr1cs1rb2z4a2eydgk1mg1zae1dek55zfk",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "🤔 TIM BRADLEY SAYS RYAN DOMINATES TEOFIMO ! HERE’S WHY I DISAGREE ! TEO FEET FASTER THAN RYAN BRAIN?",
@@ -39,19 +79,6 @@
       "summary": ""
     },
     {
-      "title": "Yamal, Joshua, Usyk, Hakimi… Pluie de stars pour le combat entre Cédric Doumbè et Jake Paul",
-      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/yamal-joshua-usyk-hakimi-pluie-de-stars-pour-le-combat-entre-cedric-doumbe-et-jake-paul_AN-202612240544.html",
-      "source": "RMC Sport",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-24T21:57:32.000Z",
-      "lang": "fr",
-      "feed": "RMC Sport",
-      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/yamal-joshua-usyk-hakimi-pluie-de-stars-pour-le-combat-entre-cedric-doumbe-et-jake-paul_an-202612240544.html",
-      "type": "article",
-      "summary": "De nombreuses stars du sport étaient présentes jeudi soir à Dubaï pour assister au combat de boxe entre Cédric Doumbè et Jake Paul, à la Coca-Cola Arena.",
-      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/GivgpD3mNnM7sLjTJqyahujM0cg=/4x10:1028x586/800x0/images/Lamine-Yamal-a-la-Coca-Cola-Arena-pour-le-combat-Jake-Paul-Cedric-Doumbe-le-24-decembre-2026-2407091.jpg"
-    },
-    {
       "title": "Female boxer on Jake Paul undercard suffers GRUESOME facial swelling and doctor allows her to fight on despite sickening injury",
       "url": "https://www.dailymail.com/sport/boxing/article-16393367/Jake-Paul-Brook-Sibrian-swelling-undercard.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
       "source": "Daily Mail",
@@ -61,6 +88,18 @@
       "type": "article",
       "summary": "Jake Paul's undercard on Thursday night featured one of the most gruesome haematomas in recent memory.",
       "image": "https://i.dailymail.com/1s/2026/12/24/20/113272571-0-image-a-98_1798144266708.jpg"
+    },
+    {
+      "title": "Джейк Пол: Санчес бил сильнее, чем Энтони Джошуа",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JTVlLUERLNGJSS0tFT1RQcVczQ0dwY0M4M245dU9SS2hCdkxicmJaWkMxNmlCbnhiRVlvX2ZuYTJrSDJlRjhFZUMtMkVHdU5FRi1QZGdHTTUyRFk?oc=5",
+      "source": "Allboxing",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-24T21:38:38.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmiw0fvx3lxte1jtvlluerlngjss0tft1rqcvczq0dwy0m4m245du9ss2hcdkxicmjawkmxnmlcbnhirvlvx2zuytjrsdjlrjhfzumtmkvhdu5fri1qzgdhttuyrfk",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "Canelo Álvarez te enseña su rutina para bajar de peso en Navidad",
@@ -95,6 +134,19 @@
       "id": "ar:news.google.com/rss/articles/cbmi6gfbvv95cuxpegjzunzqcuwxt19adu85qmzdumhuuktoadzdtvronm5drjbwsjvcrlpxmm1yovr5mmdzzglszfzmy1jkrgzazdvoa0zvd3nsnufjdzvlexm2cmg4v1iyqvzxzdgtcw9fqwhxwf9qdgdwa3zlrjmznehweucwbhb4rxp4bvrmbeduanjfuwe2a21dtwdjuzzzrxhuavjunzhrak90rvnhz3qynmf0xzvfahzxanf5zhrlwejmdenmbupjawlyu05wmzdwbldwewvwrupas0nsm2fsaxziserhyw9wb3a5x3pbcwfsayqcqvvfexfmuhnycgqxwdvgreh0vwdhz3f2tezlehppa0d4mutsm1fuwlp5evh5t0xfznhxthvmdmt1nkdiu0tuqnhpcxvka1rmz0dzmm1esmetvmztegh5ugyyzllwtwdkqvzlx1rnr19qvgktavoxekrltwh4shphn2rgv2xstxixoujys0xamwfpmktmcze3ndvcsulzz0flbtc3awxpugliek04ykozwfdwymjmqvffyvretfvlvze0wghhvzu3amzox0c2sktmtghwt0m0tenjqzhoyxpivw5omjnoegs1adc0b1hbvlhztmi5cjm3rvngqwzlmmrvzu1ynnjhuvlar0g",
       "type": "article",
       "summary": ""
+    },
+    {
+      "title": "DIRECT. Doumbè-Paul: suivez en direct le combat de boxe du réveillon de Noël",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-direct-le-combat-entre-cedric-doumbe-et-jake-paul_LN-202612240205.html",
+      "source": "RMC Sport",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-24T21:24:41.000Z",
+      "lang": "fr",
+      "feed": "RMC Sport",
+      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/direct-boxe-suivez-en-direct-le-combat-entre-cedric-doumbe-et-jake-paul_ln-202612240205.html",
+      "type": "article",
+      "summary": "Suivez en direct le combat de boxe anglaise entre le Français Cédric Doumbè, ancien spécialiste de kickboxing et de MMA, et l'Américain Jake Paul, YouTubeur…",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/feQPXoxVy-6GVNdqLC5WNRcSY28=/141x99:2013x1152/800x0/images/Jake-Paul-et-Cedric-Doumbe-le-23-decembre-2026-a-Dubai-2406579.jpg"
     },
     {
       "title": "VÍDEO: Alistair Overeem Aplica Nocaute No Estilo Poatan E Desafia Lenda No Boxe",
@@ -308,18 +360,6 @@
       "summary": ""
     },
     {
-      "title": "Джейк Пол: Санчес бил сильнее, чем Энтони Джошуа",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JTVlLUERLNGJSS0tFT1RQcVczQ0dwY0M4M245dU9SS2hCdkxicmJaWkMxNmlCbnhiRVlvX2ZuYTJrSDJlRjhFZUMtMkVHdU5FRi1QZGdHTTUyRFk?oc=5",
-      "source": "Allboxing",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-24T18:37:55.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmiw0fvx3lxte1jtvlluerlngjss0tft1rqcvczq0dwy0m4m245du9ss2hcdkxicmjawkmxnmlcbnhirvlvx2zuytjrsdjlrjhfzumtmkvhdu5fri1qzgdhttuyrfk",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "World title challenger suffers horrific injury on Jake Paul vs Cedric Doumbe undercard",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0FWcDlrN2FOV2NTSUloMWNleHpqa3FfZjg3LXpNbG5RaVNmVkRTVXZxb2ZjTkllRkVZQTVhUUloU2RoM1V4UjUtbmc3Uk10ajJySVVNMnBvNS1KT0Z6YlMxR0dOSW9kVHlqZzA1R0FVN0RMbDFGalBjakYxNG44a1F5bzU5TFZsMWtneU5Pby1FdXhfZVlISURTMUlickNT?oc=5",
       "source": "talkSPORT",
@@ -362,6 +402,18 @@
       "summary": ""
     },
     {
+      "title": "Cédric Doumbé vs Jake Paul : comment regarder le combat de boxe en streaming ce jeudi 24 décembre ? - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcUdPNnRKdUdLYXFLX09pYndLTllOb2p6Vi1yb1Z3NmZWd1BhenVoSjJFdEI0N28wNXRtb0loN1JZaVdXeDJyZGdVRkkzWUdWeUxpLXp5ai1aeTA2ZncxNy04Yms5RnpRYnhPeURzZm45U3FSaTRFZGVQNFFkNUxSbXNZNXdfNGVPS2c2d3BsOWxUd1pwcjlKNXJXSVZ6b19Sck95Q0lrbjRIc0c2VWFFdzNwUDFUSlFrMll6R2xhT1Z0RVhfUlM3SnlDNm5tZ19mOWdiVVdGMWlRYnpMa2o5UkI4Y3huNnVtR0FsUy1QaTV1VWFVTHFwU3JSNVlYRnlWdEV6Vy1OVzdWU3c?oc=5",
+      "source": "Google News (FR)",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-24T17:39:02.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmiiwjbvv95cuxncudpnnrkdudlyxflx09pyndltllob2p6vi1yb1z3nmzwd1bhenvosjjfdei0n28wnxrtb0lon1jzavdxedjyzgdvrkkzwudweuxplxp5ai1aeta2zncxny04yms5rnprynhpeurzzm45u3fsatrfzgvqnffknuxsbxnznxdfngvps2c2d3bsowxud1pwcjlknxjxsvz6b19sck95q0lrbjric0c2vwffdznwudfuslfrmll6r2xht1z0rvhfulm3snldnm5tz19mowdivvdgmwlrynpma2o5uki4y3hunnvtr0fsuy1qatv1vwfvthfwu3jsnvlyrnlwdev6vy1ovzdwu3c",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Boxing star suffers sickening haematoma on Jake Paul vs Cedric Doumbe undercard as fight is allowed to CONTINUE",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaUh0R05Sejg4dUlZWVBFOEV2b0VvZFAxSTF3aUNoTGxMNnhya1UwZkN1UGRfOFp4eU03TTMtdmVFUVJlVFlxWVdVTmExamw3cWZ1aFlRLU8wb3hpMnJQUFk2OUw1Z2Zyd2RQUXltOFZaUmlmcFVKbFZodllvVWZJVlRwM3ZkRUctM2RnVlZNY0wzVDA?oc=5",
       "source": "The Sun",
@@ -380,6 +432,18 @@
       "lang": "de",
       "feed": "Google News (DE)",
       "id": "ar:news.google.com/rss/articles/cbmiqwfbvv95cuxnyvrlbujjx1b6ajbydxz4dhzxvwo0qmxyx01ssnvzchrwv3iyvv9fuk5mejrssufnym9owekyui1mm3luzgntnxq4rdvftghiluvqq2fimu9kmmvvb0prn0x5agg3ttnozumydfdntthonffnvknmef9tchdhstzkeldnyvy2vvvjdxc3z2f5wlrwqnflunbnbwuzt0nwykffwjfswdvgd2rfrnc",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Анахит Ароян стала чемпионкой мира IBO на карде Пола в Дубае",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fZlJ0amdlVU5XelMzYVlGOExPTm00Q2xvdDFydWdFSHd4dy1Sam9FbTR0NWw2ZGlZZ25RYWdRYU9xOFB1VTg4cC1KaUJ4RUV0X1FhVDJEVmRXRnl1a1JmX0JmTVZKeHlGd3NUSDdR?oc=5",
+      "source": "vRINGe.com",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-24T17:20:00.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmibkfvx3lxte9fzlj0amdlvu5xelmzyvlgoexptm00q2xvddfydwdfshd4dy1sam9fbtr0nww2zglzz25rywdryu9xofb1vtg4cc1kauj4ruv0x1fhvdjevmrxrnl1a1jmx0jmtvzkehlgd3nusddr",
       "type": "article",
       "summary": ""
     },
@@ -418,6 +482,18 @@
       "summary": ""
     },
     {
+      "title": "EN VIVO Jake Paul vs Cedric Doumbé: Sigue la pelea",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdzBMcVJ2enF4UXBfNjEyT1BRTkt2Tk5xV0J3TXFxMjEwOHhlME5wb1pGT01xTGlYcjJWckJWMUVSNTU1al9RRWVzeFJTbEhZQ3RUbGE5R3pOMVJTZHUtckgzdUpHNTJkQWx1dlMwMTVJbk9kYS1sVlFBWF9COGNJNkZFaHBMZWtNLUxpaGx3aTdVSTZMWC1kRkNyRmdWdXVZZmRMSFFLQS01VE9HeFpxUVRMU3Q1c28?oc=5",
+      "source": "ESPN México",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-24T17:00:00.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmitwfbvv95cuxndzbmcvj2enf4uxbfnjeyt1brtkt2tk5xv0j3txfxmjewohhlme5wb1pgt01xtglycjjwckjwmuvsntu1al9rrwvzefjtbehzq3rubge5r3pomvjtzhutckgzduphntjkqwx1dlmwmtvjbk9kys1svlfbwf9cognjnkzfahbmzwtnluxpagx3atdvstzmwc1krknyrmdwdxvzzmrmsfflqs01ve9hefpxuvrmu3q1c28",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Jake Paul vs. Cedric Doumbe, Boxen heute live sehen: Wer zeigt / überträgt den Kampf im TV und Livestream?",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSEFHZ0txX2NjNDVPTm9Wd3hCNGd1am4zV3dlcU9tYnhSQjg1YjBoelFDbFB3b2ZhYjh5b25yRWtVRUlFUHRzeUczQm9TTEFUcFBoZXZ4MDJIaDc4RGRrb3hwNFk0S3FJOWJLODJRNVdxUFF3XzJOQXlCNkIwSTRWSjljTVUtR210UWpFVC1QTTRVaXN2VTlaRU9GMlY3MFM4ZlN1Y2RRUVQ5SVRqbWpXc1ZubDE2YTZwOW1ETDhnNUpkZUJRWlJ6TkdUVkx5X0tWM0JKcDQyZldUaWo4MUNpY3lLXzBKWTF4bHc?oc=5",
       "source": "SPOX",
@@ -426,18 +502,6 @@
       "lang": "de",
       "feed": "Google News (DE)",
       "id": "ar:news.google.com/rss/articles/cbmi6gfbvv95cuxosefhz0txx2njndvptm9wd3hcngd1am4zv3dlcu9tynhsqjg1yjboelfdbfb3b2zhyjh5b25yrwtvrulfuhrzeuczqm9ttefucfbozxz4mdjiadc4rgrrb3hwnfk0s3fjowjlodjrnvdxuff3xzjoqxlcnkiwstrwsjljtvutr210uwpfvc1qttrvaxn2vtlaru9gmly3mfm4zln1y2rruvq5svrqbwpxc1zubde2ytzwow1etdhnnupkzujrwlj6tkduvkx5x0twm0jkcdqyzlduawo4munpy3llxzbkwtf4bhc",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Анахит Ароян стала чемпионкой мира IBO на карде Пола в Дубае",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fZlJ0amdlVU5XelMzYVlGOExPTm00Q2xvdDFydWdFSHd4dy1Sam9FbTR0NWw2ZGlZZ25RYWdRYU9xOFB1VTg4cC1KaUJ4RUV0X1FhVDJEVmRXRnl1a1JmX0JmTVZKeHlGd3NUSDdR?oc=5",
-      "source": "vRINGe.com",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-24T16:40:09.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmibkfvx3lxte9fzlj0amdlvu5xelmzyvlgoexptm00q2xvddfydwdfshd4dy1sam9fbtr0nww2zglzz25rywdryu9xofb1vtg4cc1kauj4ruv0x1fhvdjevmrxrnl1a1jmx0jmtvzkehlgd3nusddr",
       "type": "article",
       "summary": ""
     },
@@ -719,6 +783,18 @@
       "thumbnail": "https://i.ytimg.com/vi/hOkv2GfMG2g/hqdefault.jpg"
     },
     {
+      "title": "Assista Jake Paul vs. Doumbe: Prelims ao vivo online | DAZN BR",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT0xNR3V1a2pVMjg1Sm5ZR21nNGdac013NHBfUlRfVEJrZkVNSHdZNVF6MnZSM1hDX2lzcnFFSElUM2xxWF9HNm5adUZrRE1pRlRISW1qZng4RTlGck1BOTZkRjNNOGJqSXd5WmlBaXpnWUdkcVZxYVEweGFmQnh5bUNiSnJrUWpJWkNJUw?oc=5",
+      "source": "DAZN",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-24T13:00:00.000Z",
+      "lang": "pt",
+      "feed": "Google News (PT)",
+      "id": "ar:news.google.com/rss/articles/cbmijafbvv95cuxqt0xnr3v1a2pvmjg1sm5zr21nngdac013nhbfulrfvejrzkvnshdznvf6mnzsm1hdx2lzcnffselum2xxwf9hnm5aduzrre1prlrisw1qzng4rtlgck1botzkrjnnogjqsxd5wmlbaxpnwudkcvzxyvewegfmqnh5bunisnjruwpjwknjuw",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "Terence Crawford offered world title fight in the one division he skipped: “I’m ready”",
       "url": "https://boxingnewsonline.net/news/terence-crawford-world-title-fight/",
       "source": "Boxing News",
@@ -774,18 +850,6 @@
       "type": "article",
       "summary": "DAILYMAIL+ BEST OF 2026: There's a statue of a boxer in the hallway of Ray and Carol Hatton's home.",
       "image": "https://i.dailymail.com/1s/2026/12/22/15/113232767-0-image-a-5_1797954329597.jpg"
-    },
-    {
-      "title": "【ボクシング】吉良大弥「理想はKO 圧倒的にポイント取って流れで倒す」世界最速2階級制覇へ（日刊スポーツ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ucms4TlBNRFZZbmYtTTkxYjZIVFVNdEZyNG40cXhuSU5EYnVacURNWXE1X1dMT3UybGZxUFRQZ1JtRjE0WjZWNXpOaGVDRHNzaTJ1aWdVR0FjTEM4c3VOQkpGai1pUE9DbjRsZ2tBZFBOUlVybnlETFJ6VkZfWHM?oc=5",
-      "source": "Yahoo!ニュース",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-24T12:00:04.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte9ucms4tlbnrfzzbmytttkxyjzivfvndezyng40cxhusu5eynvacurnwxe1x1dmt3uybgzxufrqz1jtrje0wjzwnxpoagvdrhnzatj1awdvr0fjtem4c3voqkpgai1pue9dbjrsz2tbzfboulvybnletfj6vkzfwhm",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "【ボクシング】吉良大弥「理想はKO 圧倒的にポイント取って流れで倒す」世界最速2階級制覇へ",
@@ -1302,18 +1366,6 @@
       "summary": ""
     },
     {
-      "title": "Dónde ver el Avious Griffin vs Jhan Carlos Ubarnes: cartelera, cuándo es, fecha, a qué hora es, canal, TV y streaming online del combate de boxeo en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOQzREVjU2LTF1UTlhdkUzd0Itb1FTdUlQZHpYMWo5YjhsVi1NUmhmYTNoZXJINDRRRER1cmZ2ZmZ3TE5lTWxuQmlHYzl0TVJLZzlfRXRiRUYtdF82ellPS1BCa0xmU0RocUFCLU9FdWxWWG5sZTlZblF0R29vTWJFRVRPWU9BUWhZeEE2dFJld2htbkhNWDNSVm9qaFpVU2oxUWdNTVFicmhJNnFoM3MweHd6ZjYyaXRlZDRPU0V3V2cwZ0piVnU2VjFqZklmcXhXdlhxTnk3dGRDakVnQ1FQSDQwTkRqLXFZS1R1c3FpYWdxdkhUSUpUMkpQcmZjZ1Q4b3EzSDZ0X291UEFudUxOV1h4bUI1SGFGOWgtaDJVeFBpV3NGMjBLR2NKb1RkcHFjMmdkWjFfXzFPZTBO?oc=5",
-      "source": "DAZN",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-24T07:53:48.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmivajbvv95cuxoqzrevju2ltf1utlhdkuzd0itb1ftdulqzhpymwo5yjhsvi1numhmytnozxjindrrrer1cmz2zmz3te5ltwxuqmlhyzl0tvjlzzlfrxriruytdf82ellps1bca0xmu0rocufclu9fdwxwwg5sztlzblf0r29vtwjfrvrpwu9buwhzeee2dfjld2htbkhnwdnsvm9qafpvu2oxuwdntvficmhjnnfom3mwehd6zjyyaxrlzdrpu0v3v2cwz0pivnu2vjfqzklmcxhxdlhxtnk3dgrdakvnq1fqsdqwtkrqlxfzs1r1c3fpywdxdkhusupumkpqcmzjz1q4b3ezsdz0x291uefuduxov1h4bui1sgfgowgtadjvefbpv3ngmjblr2nkb1rkchfjmmdkwjffxzfpztbo",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Двукратный олимпийский чемпион по боксу Олег Саитов посетил Псков",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzlQeE03OE9uNGdGMl9jZDBaQ0RVLTUyNmRuNldZX0Z6eEh2bFdVOTc2MVZRMi1yeEpMcmtWYkJnQlpDYi1melVyWTBSTkNyNkViNW4xU1Q3QVk4SDgyeS10M2QzQjNXMWlXTVpfTFpPM0VLOUpFdzBRSWxFbVJkY1YwS19IRFI1V3h2cHRTVDEwdw?oc=5",
       "source": "iLuki",
@@ -1543,18 +1595,6 @@
       "summary": "プロボクシングWBA世界ライトフライ級王者の吉良大弥（23＝志成）は世界最速の世界2階級制覇に向けて準備万端だ。31日、東京・EBARA WAVEアリーナおおたでWBA世界フライ級4位のジャンカルロス・バルガス（23＝ベネズエラ）との同…"
     },
     {
-      "title": "Jake Paul - Cédric Doumbé : sur quelle chaîne et à quelle heure voir le combat de boxe en direct ? - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdXdjTnZWODJQZ0ZQanpaTXFWWjhOa18tYmJRTHpDX1dNMWhkUGEzcnJ2RXBrNy11Q3A1b01pTEVyZlpqeUJLNm5aRmVyMDQzLUp3YVFlN2UwcUlMZE1xLXFSUFkxdXhBZTdUNXV1cjZlcnRSTkhVN0dUcnlPT0pfLVZ5VmtiQXFvRldvbXZXTUZuOXk1UzlzZ1I1OUNBdmtIZy1lNTU2QTdaMTI2U29tMnhlUGdPbHNfaXdyRGxSVXBiTHVnNUlURTFUX21ZUWduV3Nmak1XT3g0VHZHcWNRb1N4SzlCV3d4aGxXY3dmclJyRkROUjFZUGJudEM?oc=5",
-      "source": "Google News (FR)",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-24T05:10:03.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmi_afbvv95cuxndxdjtnzwodjqz0zqanpatxfwwjhoa18tymjrthpdx1dnmwhkugezcnj2rxbrny11q3a1b01ptevyzlpqeujlnm5armvymdqzlup3yvfln2uwculmze1xlxfsufkxdxhbztdunxv1cjzlcnrstkhvn0ducnlpt0pflvz5vmtiqxfvrldvbxzxtuzuoxk1uzlzz1i1ounbdmtizy1lntu2qtdamti2u29tmnhlugdpbhnfaxdyrgxsvxbithvnnulurtfux21zuwduv3nmak1xt3g0vhzhcwnrb1n4szlcv3d4agxxy3dmcljyrkroujfzugjudem",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Jake Paul - Cédric Doumbé : à quelle heure et sur quelle chaîne TV regarder le combat de boxe en direct ?",
       "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/jake-paul-cedric-doumbe-a-quelle-heure-et-sur-quelle-chaine-tv-regarder-le-combat-de-boxe-en-direct_AN-202612240011.html",
       "source": "RMC Sport",
@@ -1721,18 +1761,6 @@
       "lang": "jp",
       "feed": "Google News (JP)",
       "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte5tnvftzflxeeryuwnenunkcgfftk9ycu9kz3dicnnxtzhmrtqtrkjyoenfnzdtsllsvgrmt1l4xzdsdgxiak1ksu5mvvlmsmg0slhszepwr0yxdmg2cl9rqljjvmrpzhe1q0lswghqmvndzxr0ttnjx1fiog50clk",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "上地雄輔が「蹴り納め」ボクシングトレーニング動画を公開し「迫力すごい」と賞賛の声",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUFidW5ma0k5a0V0XzFDN01aMWFPWUVXclRpQnd2aVZ0aUtMX0hlMzJlOUpLd0l5OUc2SlllTFBsWGhRajJoWktXZTNBNlNDQkltTkt5NjZhWmZsZnVpME9DSml0SzNpMFQ0Qm5DNEROSzRzZzRpcWJuSkZ1TVJfY3ZUTDQ1UXVs?oc=5",
-      "source": "日刊スポーツ",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-24T00:55:00.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmiiafbvv95cuxnyufidw5ma0k5a0v0xzfdn01amwfpwuvxclrpqnd2avz0autmx0hlmzjloupld0l5ouc2sllltfbswghrajjowktxztnbnlndqklttkt5njzhwmzsznvpme9dsml0sznpmfq0qm5dneroszrzzzrpcwjuskz1tvjfy3zutdq1uxvs",
       "type": "article",
       "summary": ""
     },
@@ -2000,18 +2028,6 @@
       "lang": "pt",
       "feed": "Google News (PT)",
       "id": "ar:news.google.com/rss/articles/cbmitgfbvv95cuxqsdawskl4slfqegv6c29qwgn2wlr5senfdfvysmpgblbxyud1me1iou5vnukyvf94y2fplxhvx1dannjbeenyndfjumxrr0tpuxdydg91ouzrx1zwrlvomm4wngpzylzxmi1mdejtctv3v0pmdtz5zhr3cermqmnlmmt3v3b4cmj0ue9smvo1uhplwm9cdlzey2wxaupxenlyddm1sdjlrvhba1i5vfdnbej2nu9hzw",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "VÍDEO: Jovens de projeto social em Cajazeiras conquistam cinturão e vice no Campeonato Paraibano de Boxe",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeS1qQ0dleHcyU2p2SG9lSWZLTElzRmhxaGdVN0FWd29yYllFUGl0OFEzb3JLS3dGbllLNlVCNnc3aXl2UWNBY3pZQ3Z6aE8yR3N3dEpUaUtxZzVrc3FiTUZvSG5OZkc1QXphNGxlYUVTSUlEX2hTNVZoOFlvdk5tY1E3T1p1d3NBQllkQllxOFFnTUEwNlJ6dzcxSHZmSDNNOXcyZFp0Y0FGWExHQ2J5bjlYOUhMUUpzSkV2ZExvbzBhbUZ0LW15d1FEM2IwUktMaEVMajRJYXd1Zm5qUjBlSUFxeHNRcnlrRTJndUI4ZU4wWGc?oc=5",
-      "source": "Diário do Sertão",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-23T19:18:00.000Z",
-      "lang": "pt",
-      "feed": "Google News (PT)",
-      "id": "ar:news.google.com/rss/articles/cbmi8wfbvv95cuxoes1qq0dlehcyu2p2sg9lswzltelzrmhxagdvn0fwd29yyllfugl0ofezb3jls3dgblllnlvcnnc3axl2uwnby3pzq3z6ae8yr3n3depuautxzzvrc3fituzvsg5ozkc1qxphngxlyuvtsulex2htnvzooflvdk5ty1e3t1p1d3nbqllkqllxoffntuewnlj6dzcxshzmsdnnoxcyzfp0y0fgwexhq2j5bjlyouhmuupzskv2zexvbzbhbuz0lw15d1fem2iwuktmaevmajrjyxd1zm5qujblsufxehnrcnlrrtjndui4zu4wwgc",
       "type": "article",
       "summary": ""
     },
@@ -3510,6 +3526,19 @@
       "thumbnail": "https://i.ytimg.com/vi/mBU8m1thV3k/hqdefault.jpg"
     },
     {
+      "title": "\"Je ne m’appelle pas Irma\": quel avenir pour Tony Yoka après sa défaite sur un KO terrible en demi-finale mondiale?",
+      "url": "https://rmcsport.bfmtv.com/sports-de-combat/boxe/je-ne-m-appelle-pas-irma-quel-avenir-pour-tony-yoka-apres-sa-defaite-sur-un-ko-terrible-en-demi-finale-mondiale_AV-202612210646.html",
+      "source": "RMC Sport",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-21T19:36:24.000Z",
+      "lang": "fr",
+      "feed": "RMC Sport",
+      "id": "ar:rmcsport.bfmtv.com/sports-de-combat/boxe/je-ne-m-appelle-pas-irma-quel-avenir-pour-tony-yoka-apres-sa-defaite-sur-un-ko-terrible-en-demi-finale-mondiale_av-202612210646.html",
+      "type": "article",
+      "summary": "Tony Yoka a subi une nouvelle désillusion dimanche soir au Ghana, face à l’Américain Jarrell Miller avec un KO et avenir désormais en suspens.",
+      "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/iJSbJbGYZ2E4BOrVvxsoR6pZBeY=/0x0:2048x1152/800x0/images/Le-boxeur-Tony-Yoka-lors-d-une-conference-de-presse-avant-un-combat-en-fevrier-2026-2405648.jpg"
+    },
+    {
       "title": "Jake Paul vs Cedric Doumbe: Prediction and fight card for December 24",
       "url": "https://bigfightweekend.com/2026/12/21/jake-paul-vs-cedric-doumbe-prediction/",
       "source": "Big Fight Weekend",
@@ -3759,16 +3788,6 @@
       "summary": "Lennox Lewis tells talkSPORT about the one heavyweight that got away...",
       "videoId": "sVtAvovhEHo",
       "thumbnail": "https://i.ytimg.com/vi/sVtAvovhEHo/hqdefault.jpg"
-    },
-    {
-      "title": "Netflix to stream Naoya Inoue-Bruce Carrington showdown from Tokyo Dome",
-      "url": "https://www.boxingscene.com/articles/netflix-to-stream-naoya-inoue-bruce-carrington-showdown-from-tokyo-dome",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-21T10:27:39.000Z",
-      "id": "ar:www.boxingscene.com/articles/netflix-to-stream-naoya-inoue-bruce-carrington-showdown-from-tokyo-dome",
-      "type": "article",
-      "summary": "Unbeaten WBC champion Bruce Carrington has the size edge, but Naoya Inoue is chasing history."
     },
     {
       "title": "Jarrell Miller gives Anthony Joshua ultimatum after epic recovery JO",
@@ -5681,17 +5700,6 @@
       "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxtfbiyzhntkjiwwrrulpyylzjzeljevnqznbmofnibvrrohbgcnvssnltbvgwbupazhu3cfjzvlfxr0jhmwhnymq4ntvwn3jvvwj1thcxnwpqtxjfam5ktmpky1c5chbhqwzfdfdbr1c4u0xbv181ze5hsjlzogpythm",
       "type": "article",
       "summary": ""
-    },
-    {
-      "title": "Dana White vows to 'wipe out' Eddie Hearn in furious foul-mouthed rant after being slammed for leaving Tyson Fury vs Anthony Joshua early",
-      "url": "https://www.dailymail.com/sport/boxing/article-16366147/dana-white-eddie-hearn-feud.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "source": "Daily Mail",
-      "tag": "International",
-      "publishedAt": "2026-12-13T13:28:37.000Z",
-      "id": "ar:www.dailymail.com/sport/boxing/article-16366147/dana-white-eddie-hearn-feud.html",
-      "type": "article",
-      "summary": "Eddie Hearn and Dana White's feud shows no signs of fading after the UFC boss threatened to 'wipe out' the British boxing promoter after being slammed for le…",
-      "image": "https://i.dailymail.com/1s/2026/12/13/13/113060703-0-image-a-11_1797168019847.jpg"
     },
     {
       "title": "Dana White gives brutal reply when asked why he left AJ vs Fury early",

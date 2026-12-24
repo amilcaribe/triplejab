@@ -485,12 +485,6 @@
       "WBA"
      ],
      "name": "Erislandy Lara"
-    },
-    {
-     "bodies": [
-      "IBF"
-     ],
-     "name": "Aaron McKenna"
     }
    ],
    "lists": [
@@ -540,22 +534,6 @@
       "Joel Camilleri",
       "Shane Mosley Jr",
       "Gerome Warburton"
-     ]
-    },
-    {
-     "body": "IBF",
-     "updated": "3 Dec",
-     "fighters": [
-      "Amari Jones",
-      null,
-      "Jahi Tucker",
-      "Vadim Tukov",
-      "George Liddard",
-      "Vito Mielnicki",
-      "Callum Walsh",
-      "Michel Soro",
-      "Bradley Goldsmith",
-      "Etinosa Oliha"
      ]
     },
     {
@@ -1978,5 +1956,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-24T13:29:22.561Z"
+ "generatedAt": "2026-12-24T21:48:02.005Z"
 }

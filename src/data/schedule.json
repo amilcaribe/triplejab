@@ -1,111 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-24",
-   "venue": "Dubai, United Arab Emirates",
-   "network": "Prime Video PPV and DAZN PPV",
-   "bouts": [
-    {
-     "a": "Jake Paul",
-     "b": "Cedric Doumbe",
-     "rounds": "8 rounds",
-     "detail": "cruiserweights",
-     "title": false
-    },
-    {
-     "a": "Chantelle Cameron",
-     "b": "Mikaela Mayer",
-     "rounds": "10 rounds",
-     "detail": "for Cameron's WBO and WBA women's junior middleweight titles",
-     "title": true
-    },
-    {
-     "a": "Alistair Overeem",
-     "b": "Errol Zimmerman",
-     "rounds": "6 rounds",
-     "detail": "heavyweights",
-     "title": false
-    },
-    {
-     "a": "Jahmal Harvey",
-     "b": "Craig Morgan",
-     "rounds": "8 rounds",
-     "detail": "lightweights",
-     "title": false
-    },
-    {
-     "a": "Tamm Thibeault",
-     "b": "Melinda Watpool",
-     "rounds": "10 rounds",
-     "detail": "for Thibeault's WBO and IBF women's middleweight titles",
-     "title": true
-    },
-    {
-     "a": "Skye Nicolson",
-     "b": "Narymane Benloucif Berche",
-     "rounds": "10 rounds",
-     "detail": "for Nicolson's women's WBC junior featherweight title",
-     "title": true
-    },
-    {
-     "a": "Mizuki Hiruta",
-     "b": "Stephanie Silva",
-     "rounds": "10 rounds",
-     "detail": "for Hiruta's WBO women's junior bantamweight title",
-     "title": true
-    },
-    {
-     "a": "Yokasta Valle",
-     "b": "Brook Sibrian",
-     "rounds": "10 rounds",
-     "detail": "for Valle's WBC women's strawweight title",
-     "title": true
-    },
-    {
-     "a": "Avious Griffin",
-     "b": "Jhan Carlos Ubarnes",
-     "rounds": "10 rounds",
-     "detail": "welterweights",
-     "title": false
-    },
-    {
-     "a": "Nelvie Tiafack",
-     "b": "Seun Salami",
-     "rounds": "8 rounds",
-     "detail": "heavyweights",
-     "title": false
-    },
-    {
-     "a": "Luan Medeiros",
-     "b": "Keshan Jacoby Koaly",
-     "rounds": "8 rounds",
-     "detail": "lightweights",
-     "title": false
-    },
-    {
-     "a": "Pedro Conceicao",
-     "b": "Noah Villaverde",
-     "rounds": "6 rounds",
-     "detail": "welterweights",
-     "title": false
-    },
-    {
-     "a": "Albina Moldazhanova",
-     "b": "Helene Connart",
-     "rounds": "8 rounds",
-     "detail": "women's junior welterweights",
-     "title": false
-    },
-    {
-     "a": "Anahit Aroyan",
-     "b": "Sharadene Fortuin",
-     "rounds": "10 rounds",
-     "detail": "women's bantamweights",
-     "title": false
-    }
-   ]
-  },
-  {
    "date": "2026-12-31",
    "venue": "Tokyo",
    "network": "",
@@ -575,5 +470,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-24T21:48:02.037Z"
+ "generatedAt": "2026-12-24T23:38:52.449Z"
 }

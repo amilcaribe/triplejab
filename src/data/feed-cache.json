@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:10:37.754Z",
+  "generatedAt": "2026-12-25T21:42:15.928Z",
   "items": [
     {
       "title": "😳 LEAKED AUDIO: DEVIN HANEY IS TOUGHER & BETTER THAN SHAKUR ! SAYS ROBERT GARCIA & RAYMOND MURATALLA",
@@ -56,6 +56,18 @@
       "lang": "jp",
       "feed": "Google News (JP)",
       "id": "ar:news.google.com/rss/articles/cbmis0fvx3lxte96wtfuwmzenfuwrxdwtvewrziycva2defqrnnvbwvbseziqlb3bfhrodc5vtjqvhkyrlkwrevztxy1amr5mkvdzno3aw",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Jake Paul, en la lona: el youtuber más famoso del boxeo terminó nocaut y hay dudas sobre su futuro",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORUw2T2ZtLTN0cHhhRWpjX1BYUnlCWGFkbWpzcXllbUw2SmZzaXNpRXYyVVhGMTB1aE5ldFhmRFo2dlVRbUsyWGpDbUcwX0x1Y2w0OHZjWTZEb2h3UzRjc2JGU1lTdlhMaXRqUEtCLUZmcGtpcGNweHZzVlhRbk1Td0lQVFFENmhKdVoxQndrWUVzVmtzTVNVQ1MtRmpDT0NlVERQaVRDa3lKQjhRMlFQQ3ZpY3dyYTJqYjAwY3ZPMW5WUUJ3YmgyMFJOWldWZzY5WnZVQThGMzNWOHZTSjFtaGpfSnBaODQ?oc=5",
+      "source": "La Nación",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-25T20:33:00.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmi5wfbvv95cuxoruw2t2ztltn0chhhrwpjx1byunlcwgfkbwpzcxllbuw2smzzaxnprxyyvvhgmtb1ae5ldfhmrfo2dlvrbusywgpdbucwx0x1y2w0ohzjwtzeb2h3uzrjc2jgu1ltdlhmaxrquetcluzmcgtpcgnwehzzvlhrbk1td0lqvffenmhkdvoxqndrwuvzvmtztvnvq1mtrmpdt0nlverqavrda3lkqjhrmlfqq3zpy3dyytjqyjawy3zpmw5wuuj3ymgymfjowldwzzy5wnzvqthgmznwohztsjftagpfsnbaodq",
       "type": "article",
       "summary": ""
     },
@@ -1287,18 +1299,6 @@
       "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/EPvqv01enX1ngBTDoNK1ptxJCd4=/0x76:2032x1219/800x0/images/Cedric-Doumbe-prend-le-dessus-sur-Jake-Paul-le-24-decembre-2026-a-Dubai-2407117.jpg"
     },
     {
-      "title": "Doumbè envoie Jake Paul au tapis",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnN2TTEwcUtLZkRvUWJjXzYwX25OdGMyRW9xeU1fSkdwUHR3U0Y1WjNMNFMwcjVheUNPb3B6Q2o2RDBzY2RKdVlUQ3h4bTVwUVpHd1RqWEpFYU5TSWJ5cVVvczJOdFFHRjFGSXlmZHlKdm1BLVZhYjk5NVpMSzJuOEkwMmdodGFFLXI2bXNQVUhmYnZQV1RWenN4UkVZSG1Yd3VCWE96V0ZJQ2xKMDVrY1Vwbw?oc=5",
-      "source": "Eurosport",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-25T06:36:00.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmiswfbvv95cuxnqnn2ttewcutlzkrvuwjjxzywx25odgmyrw9xeu1fskdwuhr3u0y1wjnmnfmwcjvheunpb3b6q2o2rdbzy2rkdvluq3h4btvwuvphd1rqwepfyu5tswj5cvvvczjodffhrjfgsxlmzhlkdm1blvzhyjk5nvpmszjuoekwmmdodgfflxi2bxnqvuhmynzqv1rwenn4ukvzsg1yd3vcwe96v0zjq2xkmdvry1vwbw",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "Остапенко сфотографировалась с Усиком и рэпером Young Thug на вечере бокса в Дубае",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lc2ZSNXVCTjZCNzJKTW5jdTJFTFJDeXNtYVVDZlRyVzk1Yi1RaDk0QkVJZVl5Sm5IX1JrQ3dhcDlEb29UbzM4MWE4c0ViRno4NVVTTg?oc=5",
       "source": "Спорт Mail",
@@ -1334,6 +1334,18 @@
       "type": "article",
       "summary": "Battu ce jeudi par Cédric Doumbè après avoir subi un énorme KO, Jake Paul a dû tenir son pari au milieu du ring dans la foulée de l'annonce de la victoire du…",
       "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/X8vUu0j6rDTk6cSKt2fVd8v-akk=/86x3:726x363/800x0/images/Cedric-Doumbe-et-Jake-Paul-le-24-decembre-2026-2407152.jpg"
+    },
+    {
+      "title": "Doumbè envoie Jake Paul au tapis",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnN2TTEwcUtLZkRvUWJjXzYwX25OdGMyRW9xeU1fSkdwUHR3U0Y1WjNMNFMwcjVheUNPb3B6Q2o2RDBzY2RKdVlUQ3h4bTVwUVpHd1RqWEpFYU5TSWJ5cVVvczJOdFFHRjFGSXlmZHlKdm1BLVZhYjk5NVpMSzJuOEkwMmdodGFFLXI2bXNQVUhmYnZQV1RWenN4UkVZSG1Yd3VCWE96V0ZJQ2xKMDVrY1Vwbw?oc=5",
+      "source": "Eurosport",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-25T06:15:00.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmiswfbvv95cuxnqnn2ttewcutlzkrvuwjjxzywx25odgmyrw9xeu1fskdwuhr3u0y1wjnmnfmwcjvheunpb3b6q2o2rdbzy2rkdvluq3h4btvwuvphd1rqwepfyu5tswj5cvvvczjodffhrjfgsxlmzhlkdm1blvzhyjk5nvpmszjuoekwmmdodgfflxi2bxnqvuhmynzqv1rwenn4ukvzsg1yd3vcwe96v0zjq2xkmdvry1vwbw",
+      "type": "article",
+      "summary": ""
     },
     {
       "title": "【ボクシング】ジェイク・ポール、元GLORY王者ドゥンベに壮絶KO負け！大の字ダウン（イーファイト）",
@@ -1665,6 +1677,18 @@
       "summary": ""
     },
     {
+      "title": "VIDÉO - Le résumé de Jake Paul - Cédric Doumbé",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnBVSkdUSkJEUC1wSGVPbUFCMWd1M1Y3WE1SUV9WMDRmLThZcm5WdmMzTVZITXNuWENCVzljSWExOURtM1Q4YkIzOU56WlRwcmtLOVRiaWl6cHlRTzFWSDlBRDVtY0s0djJvVlV0R3R6SGNySjBQT0d6cFdJQS10d2lKV1kxQUNWQXBQaVo5VHZaQTdnYnU3a0dHbDNOVzZrTGE5cmk4ek8?oc=5",
+      "source": "DAZN",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-25T00:26:28.000Z",
+      "lang": "fr",
+      "feed": "Google News (FR)",
+      "id": "ar:news.google.com/rss/articles/cbmiqafbvv95cuxonnbvskduskjeuc1wsgvpbufcmwd1m1y3we1suv9wmdrmlthzcm5wdmmztvzitxnuwencvzljswexourtm1q4ykizou56wlrwcmtlovriawl6chlrtzfwsdlbrdvty0s0djjvvlv0r3r6sgnysjbqt0d6cfdjqs10d2lkv1kxqunwqxbqavo5vhzaqtdnynu3a0dhbdnovzzrtge5cmk4ek8",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "JAKE PAUL IN HOSPITAL AFTER DEVASTATING KNOCKOUT LOSS TO CEDRIC DOUMBE #Shorts",
       "url": "https://www.youtube.com/shorts/-EYmiID4Vzw",
       "source": "Pro Boxing Fans",
@@ -1829,18 +1853,6 @@
       "summary": "Email: Boxingwave3@gmail.com Cashapp: Boxingwave Venmo.com/Boxingwave Instagram: Boxingwave10 X(Twitter): Boxingwave10 #boxingwave #dazn #mvp #jakepaul #cedr…",
       "videoId": "kKn8UAC-3tQ",
       "thumbnail": "https://i.ytimg.com/vi/kKn8UAC-3tQ/hqdefault.jpg"
-    },
-    {
-      "title": "Eddy Reynoso, líder del Canelo Team, reacciona a los problemas de salud que Mauricio Sulaimán enfrenta",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMGtzT29uZ1J2VW80RzRfQWdFbGxwc2wtemNfWjBMOG9WMlAzdmtrVm1jSS1iWHM2ZGxKQ2hrM3BDdGJNOGdtOG00cVVYZVltYW1seW9NT3FHcENoY2djTTVMcUlWc2hjazREN0lDWDA0UFRVd0diTG5sYU4wM2tWNmVrejFtcVE0ZURyYloyRGxOQmttRHl6Mm9QN1U1amVZT1M4Mjl3VnVRamctaGk2M3F0MC1PTGNKYl80NTBIQUo1OEZkMDdJSnNMdC1UbXJla24wTnBreXNqVVlMN1hyUmhyTkMtd2fSAYICQVVfeXFMTlRtZ1N0MkdFc0RfcFcwd1Y2OGU0bmRBT3lPUXRMNTFOQVhkQUd4dEk3VGNrWkVja1RkaDl2RXNaT1gzRGlIbTBtZGZ2YVljUUhhV2hhUzZRbWlGX0V3VHotbmI1VzlBX3hXWXBRVGZkLWhaaXNZQ2tuNkVRNkphTVpBSEVXenR2eENYWXB0eTBaaEhBbnRPNUhSR2lzNVhaUWhCRTJBMFB0TlFYU2VGVzliZ2NaOEdFQWE3Rm5fYlFTakYwUlZsV3FsNmIyd19seFVRR2pjR3F4YVI4cnF3bUhSclZsN1NfSlRhMk9PeU9fV2h3UDg5N0FJdC13clBYazVn?oc=5",
-      "source": "Infobae",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-24T23:03:00.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmi5wfbvv95cuxomgtzt29uz1j2vw80rzrfqwdfbgxwc2wtemnfwjbmog9wmlazdmtrvm1jss1iwhm2zgxkq2hrm3bddgjnogdtog00cvvyzvltyw1sew9nt3fhcenoy2djttvmculwc2hjazren0ldwda0ufrvd0ditg5syu4wm2twnmvrejftcve0zuryyloyrgxoqmttrhl6mm9qn1u1amvzt1m4mjl3vnvramctagk2m3f0mc1ptgnkyl80ntbiquo1oezkmddjsnnmdc1ubxjla24wtnbrexnqvvlmn1hyumhytkmtd2fsayicqvvfexfmtlrtz1n0mkdfc0rfcfcwd1y2ogu0bmrbt3lpuxrmntfoqvhkqud4dek3vgnrwkvja1rkadl2rxnat1gzrglibtbtzgz2yvljuuhhv2hhuzzrbwlgx0v3vhotbmi1vzlbx3hxwxbrvgzklwhaaxnzq2tunkvrnkphtvpbsevxenr2eenywxb0etbaaehbbnrpnuhsr2lznvhauwhcrtjbmfb0tlfyu2vgvzliz2naoedfqwe3rm5fylftakywulzsv3fsnmiyd19sefvrr2pjr3f4yvi4cnf3buhsclzsn1nfslrhmk9peu9fv2h3udg5n0fjdc13clbyazvn",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Chantelle Cameron outpoints Mikaela Mayer to retain world titles",

@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-12-24T17:17:14.633Z",
+  "generatedAt": "2026-12-26T11:22:22.423Z",
   "items": [
+    {
+      "title": "‘Fury v Joshua Was An Anti-Climax!’ Simon Jordan & the Panel’s 2026 Boxing Awards | talkBOXING EP204",
+      "url": "https://www.youtube.com/watch?v=z4rvLX7FBGI",
+      "source": "talkSPORT Boxing",
+      "tag": "Show",
+      "publishedAt": "2026-12-26T11:00:37.000Z",
+      "id": "yt:z4rvLX7FBGI",
+      "type": "video",
+      "summary": "Simon Jordan, Spencer Oliver & Paul Smith give out their awards for 2026 in the world of Boxing!",
+      "videoId": "z4rvLX7FBGI",
+      "thumbnail": "https://i.ytimg.com/vi/z4rvLX7FBGI/hqdefault.jpg",
+      "duration": "64:19"
+    },
     {
       "title": "THE KING! Canelo Alvarez vs Christian Mbilli | FULL FIGHT",
       "url": "https://www.youtube.com/watch?v=7H3-M2ndg4M",
@@ -774,6 +787,7 @@
     "9IoCEQBtunU": 14,
     "eIgfe_8w_Z4": 224,
     "4vZJNyLeBLA": 919,
-    "2q6X_gu29Pg": 157
+    "2q6X_gu29Pg": 157,
+    "z4rvLX7FBGI": 3859
   }
 }

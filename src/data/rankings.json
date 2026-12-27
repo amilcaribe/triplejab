@@ -151,7 +151,7 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "18 Dec",
+     "updated": "27 Dec",
      "fighters": [
       "David Benavidez",
       "Gilberto Ramirez",
@@ -159,10 +159,10 @@
       "Cheavon Clarke",
       "Chris Billam-Smith",
       "Viddal Riley",
-      "Badou Jack",
       "Leonardo Mosquea",
       "Michal Cieslak",
-      "Robin Safar"
+      "Robin Safar",
+      "Lenar Perez"
      ]
     },
     {
@@ -496,15 +496,15 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "17 Dec",
+     "updated": "27 Dec",
      "fighters": [
       "Carlos Adames",
       "Yoenli Hernandez",
       "Erislandy Lara",
       "Aaron McKenna",
       "Amari Jones",
-      "Troy Isley",
       "Jesus Ramos",
+      "Troy Isley",
       "George Liddard",
       "Jahi Tucker",
       "Denzel Bentley"
@@ -724,7 +724,7 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "18 Dec",
+     "updated": "27 Dec",
      "fighters": [
       "Devin Haney",
       "Ryan Garcia",
@@ -735,7 +735,7 @@
       "Rohan Polanco",
       "Raul Curiel",
       "Conah Walker",
-      "Rolando Romero"
+      "Tiger Johnson"
      ]
     },
     {
@@ -877,14 +877,14 @@
     },
     {
      "body": "WBA",
-     "updated": "1 Nov",
+     "updated": "27 Dec",
      "fighters": [
-      null,
+      "Jose Nunez",
+      "Jhon Orobio",
       "Kevin Hayler Brown",
       "Oscar Duarte",
       "Andy Hiraoka",
-      "Jose Nunez",
-      "Jhon Orobio",
+      "Kurt Scoby",
       "Hovhannes Bachkov",
       "Frank Martin",
       "Israel Mercado"
@@ -1081,10 +1081,10 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "17 Dec",
+     "updated": "27 Dec",
      "fighters": [
-      "Emanuel Navarrete",
       "Anthony Cacace",
+      "Emanuel Navarrete",
       "Charly Suarez",
       "Raymond Ford",
       "Ryan Garner",
@@ -1195,18 +1195,18 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "27 Nov",
+     "updated": "27 Dec",
      "fighters": [
       "Rafael Espinoza",
       "Bruce Carrington",
       "Brandon Figueroa",
-      "Nick Ball",
       "Albert Gonzalez",
       "Cristobal Lorente",
       "Omar Trinidad",
       "Lorenzo Parra",
       "Liam Davies",
-      "Mikito Nakano"
+      "Mikito Nakano",
+      "Brandon Mosqueda"
      ]
     },
     {
@@ -1222,7 +1222,7 @@
       "Mikito Nakano",
       "Toshiki Shimomachi",
       "Joet Gonzalez",
-      "Brandon Mejia Mosqueda"
+      "Brandon Mosqueda"
      ]
     },
     {
@@ -1307,18 +1307,18 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "20 Oct",
+     "updated": "27 Dec",
      "fighters": [
       "Sam Goodman",
       "Murodjon Akhmadaliev",
       "Junto Nakatani",
-      "Sebastian Hernandez",
       "Ramon Cardenas",
       "Ryosuke Nishida",
       "Bryan Mercado",
       "Alex Santisima",
       "Tito Sanchez",
-      "Jun Ikegawa"
+      "Jun Ikegawa",
+      "Carl Jammes Martin"
      ]
     },
     {
@@ -1541,7 +1541,7 @@
    "lists": [
     {
      "body": "The Ring",
-     "updated": "27 Nov",
+     "updated": "27 Dec",
      "fighters": [
       "David Jimenez",
       "Kenshiro Teraji",
@@ -1549,8 +1549,8 @@
       "Phumelela Cafu",
       "Andrew Moloney",
       "Tomoya Tsuboi",
-      "Willibaldo Garcia",
       "Theophilous Allotey",
+      "Willibaldo Garcia",
       "Sikho Nqothole",
       "Angel Ayala"
      ]
@@ -1978,5 +1978,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-27T05:28:46.876Z"
+ "generatedAt": "2026-12-27T09:44:42.855Z"
 }

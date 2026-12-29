@@ -443,6 +443,22 @@
       "Callum Simpson",
       "Darius Fulghum"
      ]
+    },
+    {
+     "body": "WBO",
+     "updated": "5 Oct",
+     "fighters": [
+      "Janibek Alimkhanuly",
+      "Diego Pacheco",
+      "Jacob Bank",
+      "Kevin Lele Sadjo",
+      "Armando Resendiz",
+      "Bektemir Melikuziev",
+      "Edgar Berlanga",
+      "Hebert Conceicao",
+      "Milorad Zizic",
+      "Callum Simpson"
+     ]
     }
    ]
   },
@@ -1270,6 +1286,7 @@
       "The Ring",
       "WBC",
       "WBA",
+      "IBF",
       "WBO"
      ],
      "name": "Naoya Inoue"
@@ -1279,6 +1296,12 @@
       "WBA interim"
      ],
      "name": "Gary Antonio Russell"
+    },
+    {
+     "bodies": [
+      "IBF interim"
+     ],
+     "name": "Sam Goodman"
     }
    ],
    "lists": [
@@ -1328,6 +1351,22 @@
       "Kevin Gonzalez",
       "Joe McGrail",
       "Alex Vallecillo"
+     ]
+    },
+    {
+     "body": "IBF",
+     "updated": "3 Dec",
+     "fighters": [
+      null,
+      null,
+      "Bryan Mercado",
+      "Murodjon Akhmadaliev",
+      "Yoshiki Takei",
+      "Junto Nakatani",
+      "Ryosuke Nishida",
+      "Mukhammad Shekhov",
+      "Kenneth Llover",
+      "Ramon Cardenas"
      ]
     },
     {
@@ -1939,5 +1978,5 @@
    ]
   }
  ],
- "generatedAt": "2026-12-29T14:26:32.647Z"
+ "generatedAt": "2026-12-29T15:15:09.217Z"
 }

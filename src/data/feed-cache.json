@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-29T06:25:59.038Z",
+  "generatedAt": "2026-12-29T07:46:40.470Z",
   "items": [
+    {
+      "title": "Another Floyd Mayweather Jnr event in legal peril, company claims",
+      "url": "https://www.boxingscene.com/articles/another-floyd-mayweather-jnr-event-in-legal-peril-company-claims",
+      "source": "BoxingScene",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-29T06:48:48.000Z",
+      "id": "ar:www.boxingscene.com/articles/another-floyd-mayweather-jnr-event-in-legal-peril-company-claims",
+      "type": "article",
+      "summary": "CSI Sports/FIGHT Sports announced its lawsuit against Wynn Records to stop the planned broadcast of the Mayweather-Matt Floyd fight exhibition"
+    },
+    {
+      "title": "Heavyweight champion offers Anthony Joshua chance to unify: “I’ll knock him out”",
+      "url": "https://boxingnewsonline.net/news/champion-offers-joshua-chance-to-unify/",
+      "source": "Boxing News",
+      "tag": "International",
+      "publishedAt": "2026-12-29T06:41:16.000Z",
+      "id": "ar:boxingnewsonline.net/news/champion-offers-joshua-chance-to-unify",
+      "type": "article",
+      "summary": "Having regained the heavyweight throne, looks to be eyeing up world title unification opportunities for 2027, but one of his fellow world titleholders has wa…",
+      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1798465292052370263/Anthony-Joshua.jpg"
+    },
+    {
+      "title": "Amir Khan sums up Tyson Fury’s loss to Anthony Joshua",
+      "url": "https://boxingnewsonline.net/news/amir-khan-on-fury-vs-joshua-fight/",
+      "source": "Boxing News",
+      "tag": "International",
+      "publishedAt": "2026-12-29T06:32:40.000Z",
+      "id": "ar:boxingnewsonline.net/news/amir-khan-on-fury-vs-joshua-fight",
+      "type": "article",
+      "summary": "and ’s long-awaited clash failed to set the world alight, and now Amir Khan has shared his thoughts on the anticlimactic affair.",
+      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1798376529293599502/Tyson-Fury-and-Anthony-Joshua.jpg"
+    },
+    {
+      "title": "Boxe ao estilo cubano: socos de aço nos pés de um artista.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVTdBNFRCdm5Mc0dvbi1kQXhwV3BsaU8yMXNydjBfWXdxNUdSREhYcGxmOHJyWHRWN09zU2Z5WDk4MkVMcXQ1cVFKNmFtbEN5YnFlUVMxb2FVMUNtdThrUmVuODF6STZUVVA3UXhjeUJEeGZLeUZ1a0pzRnNuZjNYb24yeHJBLVhkZ1ZPRWpoanBYZ3dpLUE?oc=5",
+      "source": "Vietnam.vn",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-29T06:29:39.000Z",
+      "lang": "pt",
+      "feed": "Google News (PT)",
+      "id": "ar:news.google.com/rss/articles/cbmilgfbvv95cuxovtdbnfrcdm5mc0dvbi1kqxhwv3bsau8ymxnydjbfwxdxnudsrehycgxmohjywhrwn09zu2z5wdk4mkvmcxq1cvfknmftben5ynfluvmxb2fvmuntdthrumvuodf6stzuvva3uxhjeujeegzleuz1a0pzrnnuzjnyb24yehjblvhkz1zprwpoanbyz3dplue",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Кравцов назвал главным событием бокса 2026 года выступления с флагом и гимном",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xNUJENUpvU3RNeWNwNHUzSzRfN0NWV2tCalZ0S1VLWEVZYk1YeFlOOVUtRTFZanh2Z3pVTFI2dzFZZWE4R0pkLW9US0lJZ2FBSW41OTdxZHRHWFBoTHZVejhqQ2s?oc=5",
+      "source": "Newsroom24",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-29T06:24:59.000Z",
+      "lang": "ru",
+      "feed": "Google News (RU)",
+      "id": "ar:news.google.com/rss/articles/cbmizefvx3lxte0xnujenupvu3rnewnwnhuzszrfn0nwv2tcalz0s1vlwevzyk1yefloovutrtfzanh2z3pvtfi2dzfzzwe4r0pklw9us0ljz2fbsw41otdxzhrhwfbothzvejhqq2s",
+      "type": "article",
+      "summary": ""
+    },
     {
       "title": "Дайя Кира сохранит титул WBA перед боем за рекорд Ломаченко",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdnJLdkIxLVNGck5TLVNUXy1wRkFpOWdhMGRpQ3JRUmI5X2ZfYnhNSVd5clR1emJkaWdrVUhTQ09kekNBazl2QU1sUGFzMXFPNUFlMHRQLXZkZlBDTktuUW0wU1hxNWRkRGJlaXVZMU5tX0N5Q1dCcmJ0SnZuS002cHY5cnA0dFA5dzZlRFE3dw?oc=5",
@@ -74,14 +130,26 @@
       "summary": "プロボクシング元世界4階級制覇王者でIBF世界バンタム級5位の井岡一翔(37＝志成）が危機感を込めた言葉で必勝を誓った。31日、東京・EBARA WAVEアリーナおおたで同級10位の元WBA、WBC世界同級暫定王者レイマート・ガバリョ（…"
     },
     {
+      "title": "【ボクシング】比嘉大吾、3年ぶり勝利へ「KOを見せられるように」",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GVThDQkFJRVFpN3JPTHhoRjJmOU5QaDZiLVR2WC1LTElKLTN5OUZaSzFuRk1wYkI0WWJvVlhJLS1TUFFRU0xybzVXV2Mxc0thdG91TDZiOTJyQ0lrUkpNU2twZ2dQSnRucHpmaklHSVUwNDA0c1E?oc=5",
+      "source": "サンスポ",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-29T05:04:33.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmidkfvx3lxte5gvthdqkfjrvfpn3jpthhorjjmou5qadzilvr2wc1ltelkltn5ouzaszfurk1wyki0wwjvvlhjls1tuffru0xybzvxv2mxc0thdg91tdziotjyq0lrukpnu2twz2dqsnruchpmaklhsvuwnda0c1e",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "ボクシング 比嘉大吾、3年ぶり勝利へ「KOを見せられるように」",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWGt2VTJZS29VM1NPT3ZNZ0ZEVnQxVnJ2NnBTZ2pBd2tXejU0Tk0yMGNBZFpic1lsNXNNVTFwdklqaDdUNTV6X0pTNnBydUVXamEzMFNGZWdCeWFsNFNfRy1jejA5X1pJVDBCWmtPVS04bEljaWo2VWNFVFZNc3FQckZrajRSWnM0bXV0LTE0NC1oU3BmVU82QU41by14TTA5a2NjNNIBqgFBVV95cUxPNXBLeEFCUnlleFRrVWwyMk1fdFRZb3VCZ3NRVTNnaHctbnhBT19laE1qaWZ0YWQxdF8yS3d0LVFxdklJcWlMUGc4NUZHTzNsRXlwMWFIc21sQ1lWaDVLWHpCWUNvYVA5UzFBeWl1NUNFdklCcGhwWUVEV1pHZWJ5Qm04NXQwMjVPTTVaZV9zSUJPV2xnTzNhb2FyVVJtM0VaaHVyM0RKQWx1UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd2RkTXJDVE1SM05tbEMzMWR1MHhLXzdDMjE4dVcwM05FeVVOWE5LSWlRY2JnaS14Y3VmMEVvTzU5SjNPX2NxZlB2MnVsRU4wSHBkMVlvdmZhX2o3d3BmSE85LUdpWUM2czNyZ0wzT0FZYXZsWW1mdkVYdEhPeVAxRWZFZDVwWkhsWWU4OE5DUElKdVgxaUdhMWFyMUVDb3Z4TnQ3d2xHTHlscFZNdDl6SF9PbkdRWUnSAaoBQVVfeXFMTzVwS3hBQlJ5ZXhUa1VsMjJNX3RUWW91QmdzUVUzZ2h3LW54QU9fZWhNamlmdGFkMXRfMkt3dC1RcXZJSXFpTFBnODVGR08zbEV5cDFhSHNtbENZVmg1S1h6QllDb2FQOVMxQXlpdTVDRXZJQnBocFlFRFdaR2VieUJtODV0MDI1T001WmVfc0lCT1dsZ08zYW9hclVSbTNFWmh1cjNESkFsdVE?oc=5",
       "source": "ｄメニューニュース",
       "tag": "Fight News",
       "publishedAt": "2026-12-29T05:04:00.000Z",
       "lang": "jp",
       "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmipafbvv95cuxowgt2vtjzs29vm1npt3znz0zevnqxvnj2nnbtz2pbd2txeju0tk0ymgnbzfpic1lsnxnnvtfwdklqadduntv6x0ptnnbyduvxamezmfngzwdcewfsnfnfry1jeja5x1pjvdbcwmtpvs04beljawo2vwnfvfznc3fqckzrajrswnm0bxv0lte0nc1ou3bmvu82qu41by14tta5a2njnnibqgfbvv95cuxpnxbleefcunllefrrvwwymk1fdfrzb3vcz3nrvtnnahctbnhbt19lae1qawz0ywqxdf8ys3d0lvfxdkljcwlmugc4nuzhtznsrxlwmwfic21sq1lwadvlwhpcwunvyva5uzfbewl1nunfdklccghwwuvev1phzwj5qm04nxqwmjvpttvazv9zsujpv2xntznhb2fyvvjtm0vaahvym0rkqwx1uq",
+      "id": "ar:news.google.com/rss/articles/cbmitwfbvv95cuxpd2rktxjdve1sm05tbemzmwr1mhhlxzddmje4dvcwm05fevvowe5lswlry2jnas14y3vmmevvtzu5sjnpx2nxzlb2mnvsru4wshbkmvlvdmzhx2o3d3bmse85ludpwum2cznyz0wzt0fzyxzsww1mdkvydehpevaxrwzfzdvwwkhswwu4oe5duelkdvgxaudhmwfymuvdb3z4tnq3d2xhthlscfznddl6sf9pbkdrwunsaaobqvvfexfmtzvws3hbqlj5zxhua1vsmjjnx3ruww91qmdzuvuzz2h3lw54qu9fzwhnamlmdgfkmxrfmkt3dc1rcxzjsxfptfbnodvgr08zbev5cdfhshntbenzvmg1s1h6qlldb2fqovmxqxlpdtvdrxzjqnbocflfrfdar2vieujtodv0mdi1t001wmvfc0lct1dsz08zyw9hclvsbtnfwmh1cjneskfsdve",
       "type": "article",
       "summary": ""
     },
@@ -122,19 +190,7 @@
       "summary": ""
     },
     {
-      "title": "【ボクシング】５階級制覇を見据える井岡一翔「勝つことが自分の中では絶対」大みそかレイマート・ガバリョとＩＢＦ２位決定戦",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5acXYwYm9ROGoxU3JIY05UVkZSdFlkNzRPWDdiazVpWUVTNEdMcktGdFVsTVdRU0w4bDh6bHgxaW9nM2QycW5rN3VhNUtMMEFxLVAyZzZlNHAwY3VFSV9XZFFuQ0xPTDl6Tk9MTjgzaGFkd21pc0ptN2xob2NGZ00?oc=5",
-      "source": "Yahoo!ニュース",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-29T04:46:51.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxte5acxywym9rogoxu3jiy05uvkzsdflknzrpwddiazvpwuvtnedmcktgdfvstvdru0w4bdh6bhgxaw9nm2qycw5rn3vhnutmmefxlvayzzzlnhawy3vfsv9xzffuq0xptdl6tk9mtjgzagfkd21pc0ptn2xob2ngz00",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "【ボクシング】井岡一翔、14度目の大みそかリングに「諦めずに戦った人間がどういう景色を見られるのか証明したい」",
+      "title": "【ボクシング】井岡一翔、14度目の大みそかリングに「諦めずに闘った人間がどういう景色を見られるのか証明したい」",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOODFkcGk5Z1NYRmt2RVVlcG94UXVZcC13RTRibFl4TlctWjdDd1g0MmE4YjFmZXFldWF6Q0dvSlhseVBQSl8za1FqZVplUmtsZm5sc1A1QWhHb3dLUXF0dWc3OFU0cFpmVHVWeWN5c21PdnI2YmY4RGdIeTUyUVVyN1Y4NXVudHJ0OVhRa2c4Y0pweHlS?oc=5",
       "source": "サンスポ",
       "tag": "Fight News",
@@ -142,6 +198,18 @@
       "lang": "jp",
       "feed": "Google News (JP)",
       "id": "ar:news.google.com/rss/articles/cbmilafbvv95cuxoodfkcgk5z1nyrmt2rvvlcg94uxvzcc13rtribfl4tlctwjddd1g0mme4yjfmzxfldwf6q0dvslhsevbqsl8za1fqzvplumtszm5sc1a1qwhhb3dluxf0dwc3ofu0cfpmvhvwewn5c21pdni2ymy4rgdietuyuvvyn1y4nxvudhj0ovhra2c4y0pwehls",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Naoya Inoue sueña con romper esta marca de Julio César Chávez; fecha y hora de su próxima pelea",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQ0NfRVRoREVNYzZRZk8wdTlabnJFWlg2dzRDNHVZcUNLSFB0SmZaRU5WQVJDMHpXRHFPUkhucHJCMGt5ZWR0XzdNdWRGbEZGUXFZQmNVMGdBbFVOY0tFRjlhZ3lNejFXQjFxZ2N5ZHdWaVUxWjJPb3FLYkpiRlhpSVRvcWZGU3dLdXVaX0FfOFEwVmZSOG90SEhrWHY0WWZ6ZmFJUVl3NUp1dlJ3bzczSTBIQ0RaT2xtOXluR3cwbXJoM2RQN1B6OGhwVGQzNEhBcGx5Tk9FcWFZVThSR3JFX3BB0gHnAUFVX3lxTE1xbmx6R09QTWNpOWJYb21QY2NqbkJtU3RSY25rUlBzanRTTnZCQml0aGlMRFJPUmNuUHJOVGJ6SjJsRWluR3d5NFlIOEVmOWdtRHp2bDhxemxjVUtzR2wxZTQ2VGxyX2tOUEtVUGtzYUhldlgzNXFRa1IxbWFSNDlCU3p3TkRzb1h2LW1RRVR5ZG1YUG41dXBCRUF1ejBMTk5ZU1JfWmFTX2o0MVVlNnNycnZfcnJRZmhjWmFXclJtai11MmllNFFpeW1IOUNTSEFfMFE3WFppZ1cyX0NmR052eE90aTlwcw?oc=5",
+      "source": "El Informador",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-29T04:07:58.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmi4gfbvv95cuxpq0nfrvrorevnyzzrzk8wdtlabnjfwlg2dzrdnhvzcunlsfb0smzaru5wqvjdmhpxrhfpukhuchjcmgt5zwr0xzdndwrgbezguxfzqmnvmgdbbfvoy0tfrjlhz3lnejfxqjfxz2n5zhdwavuxwjjpb3flykpirlhpsvrvcwzgu3dldxvax0ffofewvmzsog90sehrwhy0wwz6zmfjuvl3nup1dlj3bzczstbiq0rat2xtoxlur3cwbxjom2rqn1b6oghwvgqznehbcgx5tk9fcwfzvthsr3jfx3bb0ghnaufvx3lxte1xbmx6r09qtwnpowjyb21qy2nqbkjtu3rsy25rulbzanrttnzcqml0aglmrfjpumnuuhjovgj6sjjsrwlur3d5nflioevmowdtrhp2bdhxemxjvutzr2wxztq2vgxyx2touetvugtzyuhldlgznxfra1ixbwfsndlcu3p3tkrzb1h2lw1rrvr5zg1yug41dxbcruf1ejbmtk5zu1jfwmftx2o0mvvlnnnycnzfcnjrzmhjwmfxcljtai11mmllnffpew1iountseffmfe3wfppz1cyx0nmr052ee90atlwcw",
       "type": "article",
       "summary": ""
     },
@@ -198,6 +266,18 @@
       "lang": "es",
       "feed": "Google News (ES)",
       "id": "ar:news.google.com/rss/articles/cbmixafbvv95cuxpegcyywjfney2vzh2rtbqc0i4r2lrlxzktgrnoxhisnjveufrlwftum03tkrsb0nnbzz5njbxs2hscutkodjmovdsbu83m2vuuhjsogtqr3rgtwzlehfryunyenbkvepku0zkd05lczhkagw2s2xjcmg5ukxnng9ochpuoghttvbocgfjuun0uxdonzatulywqzjvszbocmnebxpvugzyx0phn3zizy1lumw1cghyazvsrujudjnxcxh0ctfe",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "【12月31日】U-NEXT BOXING.8の対戦カード・試合順",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeU1Pd2kzT2pQWHVMSFgtYnFhang1ZUZvNndsTWs3V09Kb0F1aHVvc3FiQUZRZGxSd1czSzg4OW53Nm1fWUpOUVdCS1ZGUUFIM1g0Rnl6Z1dGNjVOaWlqS3BIR1BUMlE2NFBHc1gxc2Z0cGVxYXVzaVBvU3ZDRV9XcXpyYndaSnBvQ1dKTjgxMDB1YjlYTkZzVGxPQ3paeW5OM003Z1RfSWZhWXVNWV9iLTBzTktMb0U?oc=5",
+      "source": "Goal.com",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-29T02:00:03.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmitwfbvv95cuxqeu1pd2kzt2pqwhvmsfgtynfhang1zuzvnndstws3v09kb0f1ahvvc3fiquzrzgxsd1czszg4ow53nm1fwupouvdcs1zguufim1g0rnl6z1dgnjvoawlqs3bir1bumle2nfbhc1gxc2z0cgvxyxvzavbvu3zdrv9xcxpyyndasnbvq1dktjgxmdb1yjlytkzzvgxpq3paew5om003z1rfswzhwxvnwv9iltbztktmb0u",
       "type": "article",
       "summary": ""
     },
@@ -280,6 +360,18 @@
       "lang": "pt",
       "feed": "Google News (PT)",
       "id": "ar:news.google.com/rss/articles/cbmi5afbvv95cuxotxvxy2thoe5tunngwnbodzlfem9omdh2vm9rcejealpjyxfvchh1b05eouzfx2zluzrsbuzxq2rtzzg4m3jhumoxrepitditved0vuk0vm1kcwzzedbfsedyekricgmtnufwb1i1lw5tsjhwa1o4ykxjngnxqm9tnf9yavuyyulonnlcyzhvmznkykfvbwc3z0dtmullruvibhpzww9srkrwzxntz2i0s2lhegdzm3nimmdvu3lqd0nfms1wmeljzm5zx3focmwwaw0wu0rpbwvralzxefbgztv5akk",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Jake Paul considera retirarse del boxeo después de dos derrotas consecutivas",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQWFYN0kyeDhBUEdNUjBtSGE2c3ZQX0xFRlZBaUJxQ2FvS2ZtQTNIQ1pPcVhVeVRKNTVaLWtSWlpNZ3pMZzV6WGE0S1FVYkZTVTVlYmIzbFlYNWRNMjVRc1VWckpnVVlGOEpCMEpteUNkMVlTS0Nqb0xJOTVaYXk0amRFemxzX1VzenRoX1VjczJ2aW9EWW9tRzRaOTVibkxGd3VJeU9GVnFTdEl5NndGZl9CeXPSAawBQVVfeXFMT1dGUXdETWNXcWNsNmxna2JIdktKLVB4RnRsVEtqZnhldEtBalVsME5xdWJKYlFOVkQyNXdnLTQ4Tk40dDlMR1MyMmVkbTZ3cDN4eWFwdnRRWURfbmFEcV9WX2RXbnB4cGh4NGVqTElSakQwLWJPaFluV1BEUzRqVEF4eGhjZl9TTDcySHZ1QlhkR3NBSGV2NnQxOEpKdk9xOU1TYU8tMHVTM3VRUw?oc=5",
+      "source": "NotiFight",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-29T00:40:00.000Z",
+      "lang": "es",
+      "feed": "Google News (ES)",
+      "id": "ar:news.google.com/rss/articles/cbmitafbvv95cuxnqwfyn0kyedhbuednujbtsge2c3zqx0xfrlzbaujxq2fvs2ztqtniq1ppcvhvevrkntvalwtswlpnz3pmzzv6wge0s1fvykztvtvlymizbflynwrnmjvrc1vwckpnvvlgoepcmepteunkmvlts0nqb0xjotvayxk0amrfemxzx1vzenrox1vjczj2aw9eww9trzraotvibkxgd3vjeu9gvnftdel5nndgzl9cexpsaawbqvvfexfmt1dguxdetwnxcwnsnmxna2jidktklvb4rnrsvetqznhldetbalvsme5xdwjkylfovkqynxdnltq4tk40ddlmr1mymmvkbtz3cdn4ewfwdnrrwurfbmfecv9wx2rxbnb4cgh4ngvqtelsakqwlwjpafluv1beuzrqvef4eghjzl9ttdcyshz1qlhkr3nbsgv2nnqxoepkdk9xou1tyu8tmhvtm3vruw",
       "type": "article",
       "summary": ""
     },
@@ -424,6 +516,18 @@
       "summary": ""
     },
     {
+      "title": "那須川天心「そういう気がなくなったら多分もう辞めるときだと思う」（サンケイスポーツ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzNUpaY1hZVzVfZzNQc2x4R3VDSW1LVHFIQUxtdk9aVUxJNFk5MWJMUFlfdzhqa2I4d2dmeW5KZzdRV19zdEQzdEhiWUhwdjF5Tm5UbThYNU13ZEJ0SzhxWVg2ZkhlSXREMGU3Z0VZeHNUeVZUejJUSnp3MVZ4RzA?oc=5",
+      "source": "Yahoo!ニュース",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-28T20:21:30.000Z",
+      "lang": "jp",
+      "feed": "Google News (JP)",
+      "id": "ar:news.google.com/rss/articles/cbmif0fvx3lxtfbznupay1hzvzvfzznqc2x4r3vdsw1lvhfiquxtdk9avuxjnfk5mwjmuflfdzhqa2i4d2dmew5kzzdrv19zdeqzdehiwuhwdjf5tm5ubthynu13zej0szhxwvg2zkhlsxremgu3z0vzehnuevzuejjusnp3mvz4rza",
+      "type": "article",
+      "summary": ""
+    },
+    {
       "title": "\"Не хочется завершать карьеру\": Артур Бетербиев объяснил, почему остаётся в боксе",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbnhvSW1fcjdfMktIQ2cteHpPZXpLZkRBVFZianNBdFhaQnZzdG5fV0dyWXN3YmljMmo1LW5LaFRselNTRlRRN3FtcHpfTzVVVVU3QnhHcWhFMXhzTUZvXzd5OTJrYVBEb2FJRVhNdlZIZk01Wk1pdm0tbE5vN2luLU1aQVdtR1QtdjltQ2RQN0JKZ0YxSVBXM1duNk40cmdUVF9zeE02Rm11NFk0N1MtREp6c0cyVnFsQ0Q0dHNHd9IBxAFBVV95cUxPS3NNZUw1d1ZESzNqck5nWnZ2S0diTV9lTXVfeHFQOUtjWkpieGNkcEpPS1luNFcwcEs2aVgweE1kb01hTmlwZVBtTTdTaHh6cnd4VzBUR0czYnkyLUhVQ1FhWkxUNDZoN0Nlc2R0dEgxMXJPNzVGMWRnTmFiYzlKZ3U0UDBXWC0zSFJ2bVhMdURiOGd6bUtnSzFNUVJWbFFaMW9TaV9SRnN1N0g2c1pEOG14cnFnMUk2VzNMRHpHelAwSXJO?oc=5",
       "source": "Sportarena.kz",
@@ -468,18 +572,6 @@
       "lang": "pt",
       "feed": "Google News (PT)",
       "id": "ar:news.google.com/rss/articles/cbmiekfvx3lxte5askgxnlrmqxhitxrlddh2d280m0vlvelqr0fyb0frterowhvymdzoc2npvgxubkpfrwfwahhathzyttv0azvyzwp5m3eyd1pymhbvsmfvt3ftbxlpqnp3wnfwsgm0cmxsbmplovq3dw9ltdbod1vjemt3",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "Bia Ferreira encara recuperação de cirurgia no joelho de olho na terceira medalha olímpica no boxe",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObTJMcElLc2s0ZFhmTFdfNHQ1bGlGTEMzNm5aT1lFNEg5WHFSMWFCX0JSVF9kbUh3bHRCZlVqUVlkSDRJeHh6emk1cS1ZWnRNVnlabFRxNG1xYVh6ZlphMTNuTDVvWTBvbDYxUUpyUGMwR0NkMzlqbW9pc3cxOS1mYkxjQ1dPY3RjUVU2UGlEX2VnQ0V0RnVrVlpROG9vcHJjSEh4alRaOHdYQlBhSVhaV3J1TkU2aVdrNU0yZWh3NVdpMHFBc1V1dDI5Sk8zblh3V0JXZTBwc2xCQWc?oc=5",
-      "source": "Estadão",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-28T19:25:49.000Z",
-      "lang": "pt",
-      "feed": "Google News (PT)",
-      "id": "ar:news.google.com/rss/articles/cbmi2wfbvv95cuxobtjmcellc2s0zfhmtfdfnhq1bglgtemznm5at1lfneg5whfsmwfcx0jsvf9kbuh3bhrczlvquvlksdrjehh6emk1cs1zwnrnvnlabfrxng1xyvh6zlphmtnutdvvwtbvbdyxuupyugmwr0nkmzlqbw9pc3cxos1mykxjq1dpy3rjuvu2uglex2vnq0v0rnvrvlprog9vchjjseh4alraohdyqlbhsvhav3j1tku2avdrnu0yzwh3nvdpmhfbc1v1ddi5sk8zblh3v0jxztbwc2xcqwc",
       "type": "article",
       "summary": ""
     },
@@ -1162,18 +1254,6 @@
       "summary": ""
     },
     {
-      "title": "В Пензе прошел предновогодний турнир по боксу на призы Деда Мороза",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUkVicEZ4Vy11cEhUSVlIZkJPcC05NVlIbFhRLThGX09vOHh0US1NVzdXLU56b0xYczd3TzFQQ0phd0R2dnBhWERfRlVHdmFQU2tWOFdCWlZKYzlMaFJCU24zaXE0bElmOWgwUVE4MVA3T0ZnTlA2T1ZHTEx4STRna0JkR2dNa2o4dzV2RXhWLUtPTklKWlV5anVB?oc=5",
-      "source": "The Penza Post",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-28T09:44:00.000Z",
-      "lang": "ru",
-      "feed": "Google News (RU)",
-      "id": "ar:news.google.com/rss/articles/cbmimgfbvv95cuxnukvicez4vy11cehusvlizkjpcc05nvlibfhrlthgx09vohh0us1nvzdxlu56b0xyczd3tzfqq0phd0r2dnbhwerfrlvhdmfqu2twofdcwlzkyzlmafjcu24zaxe0belmowgwuve4mva3t0zntla2t1zhtex4strna0jkr2dna2o4dzv2rxhwlutptklkwlv5anvb",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "那須川天心「感性で動けと」村田諒太新会長のアドバイスで「心体一致」４カ月ぶりの再起戦へ",
       "url": "https://www.nikkansports.com/battle/boxing/news/202612280001670.html",
       "source": "Nikkan Sports",
@@ -1315,30 +1395,6 @@
       "summary": ""
     },
     {
-      "title": "【ボクシング】那須川天心「ボクシングだけじゃなく人間としても強くなっている実感があります」心身共に好調をアピール",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mRkM0N0dITGhTWVI3Z2hNMmdjbEhaZVc2Zy1weFROU1Q5ekNUTlI2Z0dnbllXQXNKWkhwX0pwbTktMWhoXzJSclIzOTFtNHZPRWlsSg?oc=5",
-      "source": "中日新聞Web",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-28T07:03:14.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmivefvx3lxte1mrkm0n0ditghtwvi3z2hnmmdjbehazvc2zy1wefrou1q5eknutli2z0dnbllxqxnkwkhwx0pwbtktmwhoxzjsclizotftnhzprwlssg",
-      "type": "article",
-      "summary": ""
-    },
-    {
-      "title": "【ボクシング】那須川天心が再起戦へ「生きている証しを見せたい」「まだまだ強くなる幅が見えている」…公開練習前会見の一問一答",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBvbzZpY1A3ckpvUnF3c3h4bHp3dXNBR2xpTktFcTJuMDZTNDhrbjVXMlVLOENPVVF1MlQwZEJsczVHWlZtSkxF?oc=5",
-      "source": "スポーツブル",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-28T06:51:00.000Z",
-      "lang": "jp",
-      "feed": "Google News (JP)",
-      "id": "ar:news.google.com/rss/articles/cbmir0fvx3lxtfbvbzzpy1a3ckpvunf3c3h4bhp3dxnbr2xptktfctjumdztndhrbjvxmlvloenpvvf1mlqwzejsczvhwlztskxf",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "元世界王者・村田諒太SD助言に那須川天心「すごく意思疎通」「遠回しにアホと」冗談交え効果強調",
       "url": "https://www.nikkansports.com/battle/boxing/news/202612280001156.html",
       "source": "Nikkan Sports",
@@ -1435,18 +1491,6 @@
       "summary": "プロボクシングWBA世界バンタム級1位の那須川天心（28＝帝拳）が異例の“ガチンコスパー”で“4カ月間の進化”をアピールした。"
     },
     {
-      "title": "\"Canelo\" ya no está en la élite del Boxeo",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hMHd0UzZVN0QxNGhpazk2T0M2V094R1ZxWjUzaGEtUnFHVS03dEVPRGpOV3otSGxzUGpGWm82NmM2VDZQNFpjQTNDZlhselFWdGptcHVEdzEtUXBtSldNUjhjdmFfS0VCakVjOVlyLWpkdEk0QTBmQ3ViYw?oc=5",
-      "source": "Yahoo",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-28T06:00:00.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmie0fvx3lxte9hmhd0uzzvn0qxnghpazk2t0m2v094r1zxwjuzagetunfhvs03devprgpov3otsgxzugpgwm82nmm2vdzqnfpjqtndzlhselfwdgptchvedzetuxbtsldnujhjdmffs0vcakvjovlylwpkdek0qtbmq3viyw",
-      "type": "article",
-      "summary": ""
-    },
-    {
       "title": "DAMN 👀 SHOCKING (MUST WATCH) OLEKSANDR USYK IS NOW DUCKING DAVID BENAVIDEZ ! DEMANDS LEAKED !",
       "url": "https://www.youtube.com/shorts/-uh962htfG4",
       "source": "Blue Blood Sports TV",
@@ -1539,18 +1583,6 @@
       "type": "article",
       "summary": "and ’s potential rematch could be the biggest fight of 2027, and five-division world champion has shared her thoughts on the pair’s possible second meeting.",
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1798116855516316671/Devin-Haney-and-Ryan-Garcia.jpg"
-    },
-    {
-      "title": "¡El boxeo de Tijuana está con él! Erik Morales y Jackie Nava envían mensajes a Mauricio Sulaimán",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWTlUNTNEeTZ1R2pkYXRzRnR6QWl6OEN3NWxPZFFONGFnbGs1YTZidEkzcjh6NGNweUdyZW1mYXhrNkJYbnlfZzZ4bEhwMktpY3liWUhQTHYyTXRwbFd0OXBwbW5XMlVkZkgtd1ZqanB6Yjl1UzI1eTNVMURWalFIUGd0dEp2V2h4NWZNdmRwMkJwYU4xRVJPVXEzSmhQN3p4NEZudjlNRm00bWthWlo4RnpKd1Z2c3hYSDFtNW9kQ3lhQ1p5V3FhdQ?oc=5",
-      "source": "Baja News",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-27T20:37:59.000Z",
-      "lang": "es",
-      "feed": "Google News (ES)",
-      "id": "ar:news.google.com/rss/articles/cbmiyafbvv95cuxowtluntneetz1r2pkyxrzrnr6qwl6oen3nwxpzffongfnbgs1ytzidekzcjh6ngnweudyzw1myxhrnkjybnlfzzz4behwmktpy3liwuhqthyytxrwbfd0oxbwbw5xmlvkzkgtd1zqanb6yjl1uzi1etnvmurwalfiugd0dep2v2h4nwzndmrwmkjwyu4xrvjpvxezsmhqn3p4nezudjlnrm00bwthwlo4rnpkd1z2c3hysdftnw9kq3lhq1p5v3fhdq",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Former world champion says he’ll ’embarrass’ Gervonta Davis in comeback fight: “Sign the contract”",
@@ -1835,17 +1867,6 @@
       "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1798367157792695265/fury-white-joshua.jpg"
     },
     {
-      "title": "Frank Warren delivers honest verdict on Kell Brook making a comeback to fight Chris Eubank Jr at 168lbs",
-      "url": "https://boxingnewsonline.net/news/warren-verdict-on-eubank-jr-vs-brook/",
-      "source": "Boxing News",
-      "tag": "International",
-      "publishedAt": "2026-12-27T10:14:34.000Z",
-      "id": "ar:boxingnewsonline.net/news/warren-verdict-on-eubank-jr-vs-brook",
-      "type": "article",
-      "summary": "Promoter Frank Warren has shared his thoughts on the upcoming bout between and .",
-      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1798111865208924334/Kell-Brook-and-Chris-Eubank-Jr.jpg"
-    },
-    {
       "title": "Gustavo Nunes: um campeão de boxe",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FbFhQcG5udFVUd1ozckU5TTBlVncyN1RWTXN1Rkg0dk4zZGYyTF9JVzM4aDd2UUE0b1NvTzJBY1JjMjlxdFJkTmdVUjRxY3E5OGRNdnlwS2tNYlUzQ3RQZno3WU1jX1k?oc=5",
       "source": "Algarve Vivo",
@@ -1895,17 +1916,6 @@
       "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3LnRL7jEELsdPZmDkjGGaC4nEcI=/1x4:1537x868/800x0/images/Doumbe-fait-le-show-avec-sa-poussette-2407096.jpg"
     },
     {
-      "title": "Usyk addresses the possibility of Anthony Joshua trilogy following Tyson Fury win",
-      "url": "https://boxingnewsonline.net/news/usyk-on-if-he-would-face-joshua-again/",
-      "source": "Boxing News",
-      "tag": "International",
-      "publishedAt": "2026-12-27T09:07:44.000Z",
-      "id": "ar:boxingnewsonline.net/news/usyk-on-if-he-would-face-joshua-again",
-      "type": "article",
-      "summary": "is assessing his options following a long-awaited victory over , and has been honest on whether he would be interested in a third meeting with ‘AJ.’ Joshua l…",
-      "image": "https://cdn-img.boxingnewsonline.net/uploads/content/1797511266411965646/Anthony-Joshua-and-Oleksandr-Usyk.jpg"
-    },
-    {
       "title": "Oleksandr Usyk would risk it all with return to cruiserweight",
       "url": "https://www.boxingscene.com/articles/oleksandr-usyk-would-risk-it-all-with-return-to-cruiserweight",
       "source": "BoxingScene",
@@ -1914,18 +1924,6 @@
       "id": "ar:www.boxingscene.com/articles/oleksandr-usyk-would-risk-it-all-with-return-to-cruiserweight",
       "type": "article",
       "summary": "Turning 40 in January, Oleksandr Usyk eyes undisputed at 200lbs again."
-    },
-    {
-      "title": "Basket, tennis de table et boxe au cinéma, « halftime show » et anciens champions primés pour leurs ouvrages : en 2026, la culture a joué la carte sport",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOakg0ZWhXVTRqQUFRUXZQNnZwOHpwM2R3N2lBVXNqdjEwM3F1VTVieTVHV2lxSmNXMXppQ2xzUXhVcE5tLU1IV1p0M3VxX3RrNXFfVGYtZDgwTk9CNnkzOXJ5X090M25JYnd6RGdYV0FzUkhYWW5fa0V3OFo5bDhERk9vQVpqUWdMeGRHY1hLVms3RUVwX1N1UTRJdE4wZl9iWXhEVFZpd085ZjdFMXhoTm9jTUlVVUcwcGQxS0RpekstbXl5ZTNaR1l5M0VQaHZEUE5zWWo3X2V4ZUxNRGk2OWpjSjZNQ3BnX0x4SG84WFNSNHowbzV0Vm9hSTNmeVhfNXp0ZEt1VXB0RUNvTFhRZ2hvTlM?oc=5",
-      "source": "L'Équipe",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-27T08:00:00.000Z",
-      "lang": "fr",
-      "feed": "Google News (FR)",
-      "id": "ar:news.google.com/rss/articles/cbmilajbvv95cuxoakg0zwhxvtrqqufruxzqnnzwohpwm2r3n2lbvxnqdjewm3f1vtvietvhv2lxsmnxmxppq2xzuxhvce5tlu1iv1p0m3vxx3rrnxffvgytzdgwtk9cnnkzoxj5x090m25jynd6rgdyv0fzukhyww5fa0v3ofo5bdherk9vqvpquwdmegrhy1hlvms3ruvwx1n1utrjde4wzl9iwxhevfzpd085zjdfmxhotm9jtulvvucwcgqxs0rpekstbxl5ztnar1l5m0vqahzeue5zwwo3x2v4zuxnrgk2owpjsjznq3bnx0x4sg84wfnsnhowbzv0vm9hstnmevhfnxp0zet1vxb0runvtfhrz2hvtlm",
-      "type": "article",
-      "summary": ""
     },
     {
       "title": "Saint-Brieuc a rendu un émouvant hommage à Anaclet Wamba, le septuple champion du monde de boxe « têtu comme un Breton »",
@@ -1984,6 +1982,18 @@
       "lang": "fr",
       "feed": "Google News (FR)",
       "id": "ar:news.google.com/rss/articles/cbmiuwfbvv95cuxqskc4mvr3sdizav9lvui4vefyykv1a0pgz25qtlphvnd1se1sqxq1cet4zhphujm4mtqzekduruvruxdtzdlhynhnazbxsmzor3pqck52djfps1laejjvovlitmnxafzhuevqd1mzv1b5sffenuvavmcwxzrkendozxlbeetbv2r3x1hwwm55tvrimuxynvfxdzfwq01osu50ltc5shewtuoym193lxizcefpsjfpajblwemw",
+      "type": "article",
+      "summary": ""
+    },
+    {
+      "title": "Jake Paul: derrota por nocaute para Cédric Doumbé coloca promessa de aposentadoria em xeque, mas o que ele vai fazer?",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13ekVLMGlRSmtMUURuR2tYeGxJcEJwV045OVhZT3I1MWNIUWJZUTRpbG9JY3YwVW5sLUhyM2ZkWkIweEtMSUlMLU8xWTJ2Qm80OHpFRWlfMmVZdDRueEZPT2ROc3lJcXdSSXdTdTdvem15UQ?oc=5",
+      "source": "Playmaker Brasil",
+      "tag": "Fight News",
+      "publishedAt": "2026-12-26T20:27:49.000Z",
+      "lang": "pt",
+      "feed": "Google News (PT)",
+      "id": "ar:news.google.com/rss/articles/cbmickfvx3lxte13ekvlmglrsmtmuurur2tyegxjcejwv045ovhzt3i1mwniuwjzutrpbg9jy3ywvw5sluhym2zkwkiweetmsulmlu8xwtj2qm80ohpfrwlfmmvzddrueezpt2roc3ljcxdssxdtdtdvem15uq",
       "type": "article",
       "summary": ""
     },
@@ -3832,16 +3842,6 @@
       "summary": "#BenShalom #ChrisEubankJr #KellBrook The Stomping Ground is a multi-sport network, launched by Charlie Parsons in February 2024.",
       "videoId": "McA17qcqX_c",
       "thumbnail": "https://i.ytimg.com/vi/McA17qcqX_c/hqdefault.jpg"
-    },
-    {
-      "title": "Chris Eubank Jnr and Kell Brook set for March 6 clash in Manchester",
-      "url": "https://www.boxingscene.com/articles/chris-eubank-jnr-and-kell-brook-set-for-march-6-clash-in-manchester",
-      "source": "BoxingScene",
-      "tag": "Fight News",
-      "publishedAt": "2026-12-22T16:31:59.000Z",
-      "id": "ar:www.boxingscene.com/articles/chris-eubank-jnr-and-kell-brook-set-for-march-6-clash-in-manchester",
-      "type": "article",
-      "summary": "Kell Brook ends his four year retirement to face Chris Eubank Jr, saying it's personal."
     },
     {
       "title": "Brook comes out of retirement to fight Eubank Jr at super-middleweight",
